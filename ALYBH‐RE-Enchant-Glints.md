@@ -1,10 +1,8 @@
-▫️◻️Introduction◻️▫️
+INTRODUCTION
 -
 Contains dozens of colors/styles, of course of your choice!
 
-Compatible with Minecrafrt versions 1.15+. Some versions can also work on earlier game versions with reduced effects, which cannot be fixed via resource packs alone. These effects require mods or game file modifications on earlier versions. 
-The visual effects of these resource packs may differ slightly in versions below 1.19.4.  
-After version 1.19.4, you can further customize the display effects of glint through the in-game accessibility settings, and this also applies to these resource packs.
+![Glint Preview](url)
 
 <details>
 <summary>Pack list (English)</summary>
@@ -67,15 +65,15 @@ After version 1.19.4, you can further customize the display effects of glint thr
 | 053 | [Azure Fading SGA](https://modrinth.com/project/cdyhbDU2) | - |
 | 054 | [Gold Fading SGA](https://modrinth.com/project/AIaJJbPA) | - |
 | 055 | [Rainbow Binary Code](https://modrinth.com/project/evf7KZ5q) | - |
-| 056 | [Green Binary Code]([https://modrinth.com/project/spD3zlwJ](https://modrinth.com/project/spD3zlwJ)) | - |
+| 056 | [Green Binary Code](https://modrinth.com/project/spD3zlwJ) | - |
 | 057 | [Cyan Binary Code](https://modrinth.com/project/ImhW78zW) | - |
 | 058 | [Red Binary Code](https://modrinth.com/project/uDLKiY5s) | - |
 | 059 | [Red-Green Fading Binary Code](https://modrinth.com/project/MZjuOjH4) | - |
 | 060 | [Rainbow Cosmoic Dust](https://modrinth.com/project/sORlCzei) | - |
-| 061 | Gold Sand Dust | - |
-| 062 | Red Sand Dust | - |
-| 063 | Snow Diamond Dust | - |
-| 064 | Cyan Soul Dust | - |
+| 061 | [Gold Sand Dust](https://modrinth.com/project/hmJuKAxe) | - |
+| 062 | [Red Sand Dust](https://modrinth.com/project/tcdmzARi) | - |
+| 063 | [Snow Diamond Dust](https://modrinth.com/project/Ds0KrkSb) | - |
+| 064 | [Cyan Soul Dust](https://modrinth.com/project/EmjmfWSy) | - |
 | 065 | Flint Dust | Maybe not that "funny" |
 | 066 | [Rainbow PCB Traces](https://modrinth.com/project/lfcXc5Gk) | - |
 | 067 | [Violet PCB Traces](https://modrinth.com/project/DIhmAkjf) | - |
@@ -83,14 +81,15 @@ After version 1.19.4, you can further customize the display effects of glint thr
 | 069 | [Cyan PCB Traces](https://modrinth.com/project/K2L1pjfW) | - |
 | 070 | [Green Inverted PCB Traces](https://modrinth.com/project/fB17DfrL) | - |
 
-Also, some public projects may show Related Alternatives from upper list in desc. like this:
-| Colors             | Patterns               |
-|---------------------|---------------------:|
-|A|1|
-|B|2|
 </details>
 
-🎶License
+COMPATIBILITY
+-
+Compatible with Minecrafrt versions 1.15+. Some versions can also work on earlier game versions with reduced effects, which cannot be fixed via resource packs alone. These effects require mods or game file modifications on earlier versions. 
+The visual effects of these resource packs may differ slightly in versions below 1.19.4.  
+After version 1.19.4, you can further customize the display effects of glint through the in-game accessibility settings, and this also applies to these resource packs.
+
+LINCENSE
 -
 
 <details>
