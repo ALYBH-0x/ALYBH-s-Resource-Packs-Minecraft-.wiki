@@ -1,1 +1,1 @@
-Welcome to the ALYBH-s-Resource-Packs-Minecraft- wiki!
+### ALYBH's Resource Packs (Minecraft) wiki
