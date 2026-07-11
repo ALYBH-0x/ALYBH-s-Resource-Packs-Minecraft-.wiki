@@ -2,7 +2,7 @@ INTRODUCTION
 -
 Contains dozens of colors/styles, of course of your choice!
 
-![Glint Preview](url)
+![Glint Preview](https://cdn.modrinth.com/data/RI5AZp2a/images/912687a50c93e19fec965b649e6972184d6167d0_350.webp)
 
 <details>
 <summary>Pack list (English)</summary>
