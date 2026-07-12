@@ -171,7 +171,7 @@ CONTENT LIST (内容列表)
 COMPATIBILITY (兼容性)
 -
 Compatible with Minecraft Java Edition versions 1.15+.earlier game versions, some alternative packs can also work with reduced effects, only minority of them effective, which cannot be fixed via resource packs alone. It requires mods or game file modifications on earlier versions. 
-> 适用于《Minecraft》Java 版 1.15 及以上的版本。在更低的游戏版本以及《Minecraft》基岩版中，该资源包系列虽可运行，但视觉效果会受损，仅有极少数有实际效果；旧版本环境下，仅依靠修改资源包无法解决该问题，必须安装模组或修改游戏文件。
+> 适用于《Minecraft》Java 版 1.15 及以上的版本。在更低的游戏版本以及《Minecraft》基岩版中，该资源包系列虽可运行，但视觉效果会受损，仅有极少数有实际效果；旧版本环境下，仅依靠修改资源包无法解决该问题，必须安装模组或修改游戏内部文件。这是因为这些游戏版本对光效的渲染逻辑不同，导致最后的实际显示的视觉效果只能是蓝色 -> 紫色 -> 红色之间的颜色（因为光学上紫色是红色和蓝色叠加产生的），而图案则完全不能显示，且基岩版的光效会将最后叠加的光效图案进一步像素化。
 
 The visual effects of these resource packs may differ slightly in versions below 1.19.4.  
 After version 1.19.4, you can further customize the display effects of glint through the in-game accessibility settings, and this also applies to these resource packs.
