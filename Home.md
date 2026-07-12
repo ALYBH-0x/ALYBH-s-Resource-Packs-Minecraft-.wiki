@@ -9,5 +9,5 @@ Please do not use any resource pack for purposes that have not been explicitly a
 Thank you for your cooperation, understanding, and support.
 > 如需下载或使用其中的资源包，请注意各个资源包对应的内容使用规约或许可协议。注意：不要将其用于未被明确授权的用途。如果需要确认用途是否被授权或需要获取明确的书面授权，请联系作者。感谢您的配合、理解与支持。
 
-The following are officially verified distribution channels authorized by the author. Please use these sources as your primary reference for downloading resource packs, accessing related information, and requesting support.
-> 以下是一些经过作者认证的内容分发用账号和页面的网页链接地址，请优先考虑从这些地方获取资源包和相关内容及咨询。
+The following are official distribution channels and community accounts/pages verified by the author. Please use these links as your primary source for downloading resource packs, accessing related content, seeking support, asking questions, participating in community discussions, reporting issues, and sharing feedback or suggestions.
+> 以下是一些经过作者认证的内容分发或社群交流用账号和页面的网页链接地址，请优先考虑从这些地方获取资源包和相关内容及咨询，或参与社群交流，问题反馈以及提供建议。
