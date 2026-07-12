@@ -1,17 +1,171 @@
 SUMMARY (概要)
 -
 Updates the Silverfish with a blocky, and 20% cuter design!
-Download: https://modrinth.com/project/bFOqsU0k
+> 重新设计蠹虫外观，使其更加符合方块风格，同时可爱度又提升了 20%！
+
+Modrinth: https://modrinth.com/project/bFOqsU0k  
+Planet Minecraft: https://www.planetminecraft.com/texture-pack/cute-blocky-silverfish/
+
+![Silverfish! Cute!](https://cdn.modrinth.com/data/bFOqsU0k/images/eea02ab3edc90397f24b77a6e7d5f8d545efad66.png)
 
 INTRODUCTION (介绍)
 -
+This lightweight resource pack gives the Silverfish mob a fresh, blocky makeover.
+It visually changes Silverfish with a blocky aesthetic (like an Endermite) that blends naturally into vanilla Minecraft while staying instantly recognizable. Ideal for players who want a cozier, friendlier bugs without touching any mods or game mechanics.
+> 这款轻量级资源包为蠹虫（Silverfish）带来了全新的方块化外观。它将蠹虫重新设计为类似于末影螨（Endermite）的方块风格，在保留原版《Minecraft》美术风格的同时，依然能够让玩家一眼辨认出它的身份。对于希望让这些小虫子看起来更加亲切、可爱，又不想安装任何模组或修改游戏机制的玩家来说，这是一个简单而自然的视觉美化选择。
 
+This pack includes two Silverfish Spawn Egg variants: model replacement and texture replacement. For texture-only, just locate and remove the model files in the pack. Paired with the [ETF](https://modrinth.com/project/BVzZfTc1), [CIT](https://modrinth.com/project/otVJckYQ) or OptiFine mod, silverfish can be given more unique appearances corresponding to the specific names or specific blocks they spawn in.
+> 本资源包提供两种蠹虫刷怪蛋样式，分别为**模型替换版**和**纹理替换版**。如果只需要纹理替换效果，只需删除资源包中的对应模型文件即可切换。在搭配 **Entity Texture Features（ETF）**、**CIT Resewn** 或 **OptiFine** 等模组使用时，还可以根据蠹虫的**自定义名称**或**生成所在的方块类型**为其应用不同的外观，使不同来源的蠹虫拥有更加丰富且独特的视觉表现。
 
 CONTENT LIST (内容列表)
 -
 
 COMPATIBILITY (兼容性)
 -
+- Compatible with Minecraft: Java Edition 1.6 and newer. Textures and Model of Silverfish Spawn Egg only available in 1.13 and newer in Vanilla.
+- Resource packs for versions 1.6-1.21.10 can actually be used in some later versions as well, but the model performance is somewhat poorer.
+- Certain functionalities are only available when the ETF, CIT or OptiFine mod is installed.
+> 兼容《Minecraft》Java 版 1.6 及以上版本。原版游戏中，蠹虫刷怪蛋的纹理与模型仅在 1.13 及以上版本可用。为 1.6–1.21.10 制作的资源包通常也可在部分更高版本中使用，但模型显示效果可能无法完全符合预期。部分高级功能需要安装 Entity Texture Features（ETF）、CIT Resewn 或 OptiFine 模组后才能使用。
+
+**Occupied Resources:**
+- Textures: Silverfish, Silverfish Spawn Egg, Infested status effect
+- Models: Silverfish (Vanilla built-in), Silverfish Spawn Egg
+> **占用资源**：  
+纹理：蠹虫，蠹虫刷怪蛋，寄生状态效果图标  
+模型：蠹虫（使用原版内置模型），蠹虫刷怪蛋  
 
 LINCENSE (许可协议)
 -
+Custom License in Details.  
+Users are responsible for complying with Minecraft's EULA and Terms of Service.   
+_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved).  
+<details>
+<summary>Custom License Quick Summary</summary>
+
+**This document is a non-binding summary provided for convenience only. It does not replace or modify the License. In the event of any inconsistency, the official English License shall prevail.**
+
+| Activity | Status | Notes |
+|----------|--------|-------|
+| Use the resource pack on your own devices | ✅ Allowed | Personal Learning and Non-commercial Use only. |
+| Play with the resource pack in single-player or multiplayer servers | ✅ Allowed | Client-side use is permitted. |
+| Record videos, livestreams, screenshots, or articles showcasing the resource pack | ✅ Allowed | Attribution is required. |
+| Share the **Complete Source Link** | ✅ Allowed | Sharing the official release page is always permitted. |
+| Redistribute or re-upload the original resource pack files | ❌ Not Allowed | Unless authorized in writing by the Author. |
+| Share the resource pack through cloud drives, mirrors, forums, or other download channels | ❌ Not Allowed | Share the Complete Source Link instead. |
+| Publish modified or derivative resource packs | ❌ Not Allowed | Requires Written Authorization. |
+| Bundle the resource pack into another resource pack, modpack, or downloadable product | ❌ Not Allowed | Requires Written Authorization. |
+| Use the resource pack or its assets to train, fine-tune, validate, or develop AI or machine learning models | ❌ Not Allowed | Applies to both the resource pack and its constituent assets. |
+| Use the resource pack in Commercial Contexts as defined by the License | ❌ Not Allowed | Requires Written Authorization unless an explicit exclusion applies. |
+
+---
+
+## Attribution
+
+Public demonstrations (including videos, livestreams, screenshots, articles, etc.) must include attribution.
+
+Suggested format:
+
+> "Title" by Author Name \| Source: Official Source URL
+
+For livestreams or other Continuously Distributed Content, attribution displayed once in a persistent location (such as the stream title, description, or pinned message) is generally sufficient.
+
+---
+
+## Important Exclusions
+
+The following are **not** considered prohibited Commercial Contexts under the License, provided that:
+
+- The Original Work Files are **not** distributed; and
+- Only the **Complete Source Link** is shared.
+
+Examples include:
+
+- Platform advertising revenue (e.g. YouTube or Bilibili ad revenue)
+- Viewer donations or livestream tips
+- Brand sponsorships
+- Affiliate commissions
+- Revenue generated from your own original review, showcase, or recommendation content
+
+Similarly:
+
+- Showing or demonstrating the resource pack in videos, livestreams, images, or articles **does not** constitute redistribution of the Original Work Files.
+- Minor edits to published content (such as subtitles, cropping, color correction, or audio adjustments) are **not** considered Material Editing under the License.
+
+---
+
+## Need Additional Permissions?
+
+If your intended use is not expressly permitted by the License, please contact the Author to obtain Written Authorization.
+
+---
+
+## One-Sentence Summary
+
+> You may personally use and publicly showcase the resource pack with proper attribution, and share its official source page. Unless otherwise permitted by the License or authorized in writing, you may not redistribute the resource pack files, publish derivative resource packs, use it in Commercial Contexts, or use it for AI training.
+</details>
+
+<details>
+<summary>许可证——快速参考</summary>
+
+**本文档仅为方便普通用户阅读而提供的非正式摘要，不构成许可证正文，也不会修改许可证内容。如与许可证正文存在任何冲突或歧义，以官方英文许可证为准。**
+
+| 行为 | 状态 | 说明 |
+|------|------|------|
+| 在自己的设备上使用资源包 | ✅ 允许 | 限个人学习及非商业使用。 |
+| 在单人游戏或多人服务器中使用资源包 | ✅ 允许 | 允许客户端使用。 |
+| 制作视频、直播、截图、图文等展示资源包 | ✅ 允许 | 需按照许可证要求署名。 |
+| 分享 **Complete Source Link（官方发布链接）** | ✅ 允许 | 可直接分享官方发布页面。 |
+| 上传、转载或重新分发资源包原始文件 | ❌ 不允许 | 除非取得作者书面授权。 |
+| 通过网盘、镜像站、论坛、群组等方式分享资源包文件 | ❌ 不允许 | 请改为分享官方发布链接。 |
+| 发布修改版、二创版或衍生资源包 | ❌ 不允许 | 需取得作者书面授权。 |
+| 将资源包打包进其他资源包、整合包或可下载产品 | ❌ 不允许 | 需取得作者书面授权。 |
+| 使用资源包或其中素材训练、微调、验证或开发 AI / 机器学习模型 | ❌ 不允许 | 适用于资源包及其组成素材。 |
+| 将资源包用于许可证定义的商业用途（Commercial Contexts） | ❌ 不允许 | 除许可证明确列出的例外情况外，需取得作者书面授权。 |
+
+---
+
+## 署名要求
+
+公开展示资源包（包括视频、直播、截图、图文等）时，应按照许可证要求进行署名。
+
+推荐格式：
+
+> "资源包名称" by 作者名称 \| Source: 官方发布链接
+
+对于直播等持续发布内容，一般可将署名放置于直播标题、简介、固定评论等持续可见的位置。
+
+---
+
+## 许可证中的重要例外
+
+在满足以下条件时：
+
+- **不分发 Original Work Files（资源包原始文件）**；且
+- **仅分享 Complete Source Link（官方发布链接）**；
+
+则以下情形**不属于许可证定义的 Commercial Contexts（商业用途）**：
+
+- 视频平台广告收益（如 Bilibili、YouTube 等）
+- 直播收益或观众打赏
+- 品牌合作
+- 联盟推广（Affiliate）
+- 因自己原创的评测、演示、推荐等内容获得的收益
+
+此外：
+
+- 在视频、直播、截图或图文中展示资源包，**不视为分发资源包原始文件**。
+- 添加字幕、裁切画面、调整色彩、修正音频等一般后期处理，**不属于许可证定义的 Material Editing（实质性编辑）**。
+
+---
+
+## 需要更多授权？
+
+如果你的使用方式未在许可证中明确允许，请联系作者申请书面授权（Written Authorization）。
+
+---
+
+## 一句话概括
+
+> **你可以自己使用资源包、按要求公开展示并分享官方发布链接；除许可证明确允许或获得作者书面授权外，不得分发资源包文件、发布衍生资源包、用于许可证定义的商业用途，或用于 AI 训练。**
+
+</details>
