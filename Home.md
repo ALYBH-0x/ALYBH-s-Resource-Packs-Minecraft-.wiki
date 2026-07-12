@@ -172,9 +172,9 @@ Unless otherwise stated, any resource pack that does not explicitly specify one 
 In addition, when using these resource packs with **Minecraft**, users are responsible for complying with Minecraft's **End User License Agreement (EULA)** and **Terms of Service**.
 > 本系列资源包默认采用以下两种许可协议之一，具体适用的协议以各资源包或版本的说明为准。除非另有说明，未指定许可协议的资源包，以及在相关许可协议生效前发布的版本，均视为“保留所有权利（All Rights Reserved）”。此外，在《Minecraft》中使用这些资源包时，用户有责任遵守《Minecraft 最终用户许可协议（EULA）》及《服务条款（Terms of Service）》。
 
-# CUSTOM LICENSE
+### CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)
 
-[ALYBH_ResourcePack_License](https://gist.github.com/ALYBH-0x/a667b02872c9e47b908ecd84cea759fb) 
+https://gist.github.com/ALYBH-0x/a667b02872c9e47b908ecd84cea759fb 
  
 <details>
 <summary>Custom License Quick Summary (English)</summary>
@@ -307,11 +307,10 @@ If your intended use is not expressly permitted by the License, please contact t
 
 </details>
 
+### CC BY-NC-SA 4.0
+https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 <details>
-
-# CC-BY-NC-SA 4.0
-
 <summary>CC-BY-NC-SA 4.0 (English)</summary>
 
 CC-BY-NC-SA 4.0  
@@ -331,7 +330,6 @@ In the event of any inconsistency between the English version and any translated
 </details>
 
 <details>
-
 <summary>CC-BY-NC-SA 4.0 (简体中文)</summary>
 
 CC-BY-NC-SA 4.0  
