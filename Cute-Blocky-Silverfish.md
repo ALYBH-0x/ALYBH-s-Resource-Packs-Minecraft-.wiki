@@ -21,9 +21,9 @@ APPEARANCE VARIATIONS (外观变种)
 -
 ![Variants](https://cdn.modrinth.com/data/bFOqsU0k/images/c5399dcd6eecc1d3798eb26ac7ec25e91db20935.png)
 
-This resource pack adds multiple visual variants for **Silverfish**, allowing them to blend naturally into different environments based on the block they originate from.
+This resource pack adds multiple visual variants for **Silverfish**, allowing them to blend naturally into different environments based on either the block they originate from or their custom name.
 
-Instead of always sharing the same appearance, Silverfish can now adopt textures that match their surrounding stone types. Most variants are selected automatically according to the block they spawn from, with weighted randomization to add a bit of visual variety.
+Most variants are selected automatically according to the block they spawn from, while special hidden variants can be unlocked by renaming a Silverfish with specific keywords. Weighted randomization also adds subtle visual variety among Silverfish of the same type.
 > 本资源包为蠹虫（Silverfish）添加了多种外观变种，并根据其**生成来源方块**或**实体名称**自动匹配对应的外观，使蠹虫能够更加自然地融入不同的环境。
 除了支持通过命名牌触发的特殊彩蛋外，大部分情况下，蠹虫都会根据其生成时所关联的方块类型选择符合环境的外观，并带有一定的随机权重，使同一类型的蠹虫也具有一定的外观差异。
 
@@ -53,11 +53,11 @@ When a Silverfish spawns from one of the following blocks, its appearance is sel
 
 | 生成来源 | 主要外观 | 随机分布 |
 |----------|----------|----------|
-| 石头（Stone） | 石头蠹虫 | Stone：80%<br>圆石：20% |
-| 圆石（Cobblestone） | 圆石蠹虫 | 石头：20%<br>圆石：80% |
-| 石砖（Stone Bricks） | 石砖蠹虫 | 石头：5%<br>圆石：5%<br>石砖：85%<br>裂纹石砖：5% |
-| 裂纹石砖（Cracked Stone Bricks） | 裂纹石砖蠹虫 | 石头：5%<br>圆石：5%<br>石砖：5%<br>裂纹石砖：85% |
-| 苔石系列（Mossy Stone Bricks / Mossy Cobblestone） | 苔石蠹虫 | 圆石：5%<br>石砖：5%<br>裂纹石砖：5%<br>苔石砖：40%<br>苔圆石：45% |
+| 石头（Stone） | 石头蠹虫 | 石头：80% • 圆石：20% |
+| 圆石（Cobblestone） | 圆石蠹虫 | 石头：20% • 圆石：80% |
+| 石砖（Stone Bricks） | 石砖蠹虫 | 石头：5% • 圆石：5% • 石砖：85% • 裂纹石砖：5% |
+| 裂纹石砖（Cracked Stone Bricks） | 裂纹石砖蠹虫 | 石头：5% • 圆石：5% • 石砖：5% • 裂纹石砖：85% |
+| 苔石系列（Mossy Stone Bricks / Mossy Cobblestone） | 苔石蠹虫 | 圆石：5% • 石砖：5% • 裂纹石砖：5% • 苔石砖：40% • 苔圆石：45% |
 | 深板岩系列（Deepslate） | 深板岩蠹虫 | 石头：5%<br>圆石：5%<br>石砖：5%<br>深板岩：85% |
 
 </details>
@@ -67,6 +67,7 @@ When a Silverfish spawns from one of the following blocks, its appearance is sel
 <details>
 <summary>Spoiler Warning (剧透警告)</summary>
 
+Rename a Silverfish with a name tag using any of the following keywords (case-insensitive) to unlock a hidden appearance.
 > 使用命名牌将蠹虫命名为以下任意名称（大小写不敏感），即可触发命名彩蛋隐藏外观。支持的关键词包括：
 
 - `croissant`
@@ -82,7 +83,6 @@ When a Silverfish spawns from one of the following blocks, its appearance is sel
 - `面包`
 - `クロワ`
 - `크루아상`
-- 以及其他多语言写法。
 
 The easter egg has two texture variants:
 
