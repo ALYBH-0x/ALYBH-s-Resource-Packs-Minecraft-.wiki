@@ -26,15 +26,15 @@ The following are official distribution channels and community accounts/pages ve
 		Ko-fi: https://ko-fi.com/alybh
 		AFDIAN: https://afdian.com/a/ALYBH
 
->	内容:
->		Modrinth: https://modrinth.com/user/ALYBH
->		GitHub: https://github.com/ALYBH-0x
->		哔哩哔哩: https://space.bilibili.com/3707013659888454
->		苦力怕论坛: https://klpbbs.com/space-uid-1636799.html
->		Planet Minecraft : https://www.planetminecraft.com/member/alybh/
->	社群:
->		Discord: https://discord.com/invite/kPgSFMqGF8
->		QQ 群: https://qm.qq.com/q/Ea9IOX19C
->	捐赠:
->		Ko-fi: https://ko-fi.com/alybh
->		爱发电: https://afdian.com/a/ALYBH
+	内容:
+		Modrinth: https://modrinth.com/user/ALYBH
+		GitHub: https://github.com/ALYBH-0x
+		哔哩哔哩: https://space.bilibili.com/3707013659888454
+		苦力怕论坛: https://klpbbs.com/space-uid-1636799.html
+		Planet Minecraft : https://www.planetminecraft.com/member/alybh/
+	社群:
+		Discord: https://discord.com/invite/kPgSFMqGF8
+		QQ 群: https://qm.qq.com/q/Ea9IOX19C
+	捐赠:
+		Ko-fi: https://ko-fi.com/alybh
+		爱发电: https://afdian.com/a/ALYBH
