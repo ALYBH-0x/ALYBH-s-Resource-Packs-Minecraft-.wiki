@@ -122,8 +122,8 @@ INSTALLATION GUIDE (安装说明)
 
 RELATED LINKS (相关链接)
 -
-The following are official distribution channels and community accounts/pages verified by the author. Please use these links as your primary source for downloading resource packs, accessing related content, seeking support, asking questions, participating in community discussions, reporting issues, and sharing feedback or suggestions.
-> 以下是一些经过作者认证的内容分发或社群交流用账号和页面的网页链接地址，请优先考虑从这些地方获取资源包和相关内容及咨询，或参与社群交流，问题反馈以及提供建议。
+The following are official distribution channels and community accounts/pages verified by the author. Please use these links as your primary source for downloading resource packs, accessing related content, seeking support, asking questions, participating in community discussions, reporting issues, and sharing feedback or suggestions. It is recommended that all resources be obtained through official project release channels. Unofficial mirrors and third-party packaged mirror files are not recommended, as the integrity and security of resources distributed via unofficial channels cannot be guaranteed.
+> 以下是一些经过作者认证的内容分发或社群交流用账号和页面的网页链接地址，请优先考虑从这些地方获取资源包和相关内容及咨询，或参与社群交流，问题反馈以及提供建议。建议所有资源通过官方项目发布渠道获取。不建议使用非官方镜像或第三方打包的镜像文件，因为无法保证这些渠道分发的资源完整性与安全性。
 
 **English:**  
 
