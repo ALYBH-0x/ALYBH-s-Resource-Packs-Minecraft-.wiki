@@ -1,9 +1,13 @@
 INTRODUCTION
 -
 Contains dozens of colors/styles, of course of your choice!
+Compatible with Minecraft Java Edition versions 1.15+!
+> 内含数十种配色与款式，任你挑选！兼容《Minecraft》Java版 1.15 及以上的所有版本！
 
 ![Glint Preview](https://cdn.modrinth.com/data/RI5AZp2a/images/912687a50c93e19fec965b649e6972184d6167d0_350.webp)
 
+PACK LIST
+-
 <details>
 <summary>Pack list (English)</summary>
 
@@ -74,7 +78,7 @@ Contains dozens of colors/styles, of course of your choice!
 | 062 | [Red Sand Dust](https://modrinth.com/project/tcdmzARi) | - |
 | 063 | [Snow Diamond Dust](https://modrinth.com/project/Ds0KrkSb) | - |
 | 064 | [Cyan Soul Dust](https://modrinth.com/project/EmjmfWSy) | - |
-| 065 | Flint Dust | Maybe not that "funny" |
+| 065 | [Flint Dust](https://modrinth.com/project/8O5AFKxS) | Maybe not that "funny" |
 | 066 | [Rainbow PCB Traces](https://modrinth.com/project/lfcXc5Gk) | - |
 | 067 | [Violet PCB Traces](https://modrinth.com/project/DIhmAkjf) | - |
 | 068 | [Green PCB Traces](https://modrinth.com/project/iWEFjcde) | - |
