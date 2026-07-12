@@ -19,6 +19,8 @@ The following are official distribution channels and community accounts/pages ve
 
 **English:**  
 
+	Issues Report \ Suggestions: https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/issues/new
+
 	Content:
 		Modrinth: https://modrinth.com/user/ALYBH
 		GitHub: https://github.com/ALYBH-0x
@@ -35,6 +37,8 @@ The following are official distribution channels and community accounts/pages ve
 
 
 **中文（简体）：**  
+
+	问题反馈 \ 想法建议: https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/issues/new
 
 	内容:
 		Modrinth: https://modrinth.com/user/ALYBH
