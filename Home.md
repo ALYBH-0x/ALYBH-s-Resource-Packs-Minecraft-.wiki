@@ -12,6 +12,9 @@ Thank you for your cooperation, understanding, and support.
 Also, THESE RESOURCE PACK IS FREE! If you have paid for this resource pack, please note that you may have been deceived.
 > 如需下载或使用其中的资源包（感谢！），请注意各个资源包对应的内容使用规约或许可协议。注意：不要将其用于未被明确授权的用途。如果需要确认用途是否被授权或需要获取明确的书面授权，请联系作者。感谢您的配合、理解与支持。此外，这些资源包是免费的！如果你曾为这个资源包付款，请注意你可能已上当受骗。
 
+INSTALLATION GUIDE (安装说明)
+-
+
 RELATED LINKS (相关链接)
 -
 The following are official distribution channels and community accounts/pages verified by the author. Please use these links as your primary source for downloading resource packs, accessing related content, seeking support, asking questions, participating in community discussions, reporting issues, and sharing feedback or suggestions.
