@@ -19,6 +19,7 @@ This pack includes two Silverfish Spawn Egg variants: model replacement and text
 
 CONTENT LIST (内容列表)
 -
+wip
 
 COMPATIBILITY (兼容性)
 -
@@ -36,11 +37,12 @@ COMPATIBILITY (兼容性)
 
 LINCENSE (许可协议)
 -
-Custom License in Details.  
+[Custom License](https://gist.github.com/ALYBH-0x/a667b02872c9e47b908ecd84cea759fb) 
+
 Users are responsible for complying with Minecraft's EULA and Terms of Service.   
-_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved).  
+_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved)._  
 <details>
-<summary>Custom License Quick Summary</summary>
+<summary>Custom License Quick Summary (English)</summary>
 
 **This document is a non-binding summary provided for convenience only. It does not replace or modify the License. In the event of any inconsistency, the official English License shall prevail.**
 
@@ -105,7 +107,7 @@ If your intended use is not expressly permitted by the License, please contact t
 </details>
 
 <details>
-<summary>许可证——快速参考</summary>
+<summary>许可证——快速参考 (简体中文)</summary>
 
 **本文档仅为方便普通用户阅读而提供的非正式摘要，不构成许可证正文，也不会修改许可证内容。如与许可证正文存在任何冲突或歧义，以官方英文许可证为准。**
 
