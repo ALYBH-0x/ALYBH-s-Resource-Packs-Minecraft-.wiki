@@ -52,8 +52,8 @@ CONTENT LIST (内容列表)
 |   035   | [Amethyst Gradient](https://modrinth.com/project/SCAm7vQH)        | Chrome Gradient like           |
 |   036   | [Lapis Lazuli Gradient](https://modrinth.com/project/ueibrKIY)    | Chrome Gradient like           |
 |   037   | [Netherite Gradient](https://modrinth.com/project/KhAhaYnF)       | -                              |
-|   038   | [Disco Spots](https://modrinth.com/project/k7lnPqh8)              | Red Blue and Green big Spots   |
-|   039   | [Chrome Yellow Gradient](https://modrinth.com/project/onLBrw8W)   | -                              |
+| 038   | [Disco Spots](https://modrinth.com/project/k7lnPqh8)              | Red Blue and Green big Spots   |
+| 039   | [Chrome Yellow Gradient](https://modrinth.com/project/onLBrw8W)   | -                              |
 | 040 | [Rainbow Transition Rect. Frames](https://modrinth.com/project/VXFxgCxR) | - |
 | 041 | [Purple-Red Gradient Rect. Frames](https://modrinth.com/project/1BNfPRvB) | 💜🔴 |
 | 042 | [Pink-Purple Transition Rect. Frames](https://modrinth.com/project/PtSx8bJe) | 💜✨ |
@@ -171,7 +171,7 @@ CONTENT LIST (内容列表)
 COMPATIBILITY (兼容性)
 -
 Compatible with Minecraft Java Edition versions 1.15+.earlier game versions, some alternative packs can also work with reduced effects, only minority of them effective, which cannot be fixed via resource packs alone. It requires mods or game file modifications on earlier versions. 
-> 适用于《Minecraft》Java 版 1.15 及以上的版本。该资源包系列虽可在更低游戏版本中运行，但视觉效果会受损，仅有极少数有实际效果；旧版本环境下，仅依靠修改资源包无法解决该问题，必须安装模组或修改游戏文件。
+> 适用于《Minecraft》Java 版 1.15 及以上的版本。在更低的游戏版本以及《Minecraft》基岩版中，该资源包系列虽可运行，但视觉效果会受损，仅有极少数有实际效果；旧版本环境下，仅依靠修改资源包无法解决该问题，必须安装模组或修改游戏文件。
 
 The visual effects of these resource packs may differ slightly in versions below 1.19.4.  
 After version 1.19.4, you can further customize the display effects of glint through the in-game accessibility settings, and this also applies to these resource packs.
