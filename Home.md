@@ -316,8 +316,6 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/
 CC-BY-NC-SA 4.0  
 Full license: https://creativecommons.org/licenses/by-nc-sa/4.0/  
 
-All official releases of this Work, regardless of their original publication date, are licensed under CC BY-NC-SA 4.0 as of June 23, 2026 (GMT+8).    
-
 You are free to use, modify and share this Work, provided that you attribute the original author (preferably with a source link), refrain from any commercial use, and distribute any derivative works you create under the identical license terms.  
 
 **Users are responsible for complying with Minecraft's EULA and Terms of Service. Nothing in this license shall be construed as waiving or limiting any rights held by Mojang Studios or Microsoft.** The Work is not an official Minecraft product, not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios. Nothing in this license shall be construed to grant any trademark right in the name "Minecraft", "Mojang Studios" or "Microsoft" to the licensee.
@@ -334,8 +332,6 @@ _In the event of any inconsistency between the English version and any translate
 
 CC-BY-NC-SA 4.0  
 完整许可协议：https://creativecommons.org/licenses/by-nc-sa/4.0/  
-
-自2026年6月23日（GMT+8）起，本作品的所有官方发布版本，无论其最初发布日期为何，均采用 CC BY-NC-SA 4.0 许可。
 
 你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。
 
