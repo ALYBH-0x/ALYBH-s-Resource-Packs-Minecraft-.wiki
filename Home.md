@@ -326,7 +326,7 @@ The Author reserves the right to waive legal action against compliant commercial
 It is recommended that all resources be obtained through official project release channels. Unofficial mirrors and third-party packaged mirror files are not recommended, as the integrity and security of resources distributed via unofficial channels cannot be guaranteed.  
 For commercial use or any other authorization not covered under this Agreement, please contact the Author.   
 
-In the event of any inconsistency between the English version and any translated version of this license statement, the English version shall prevail._    
+_In the event of any inconsistency between the English version and any translated version of this license statement, the English version shall prevail._    
 </details>
 
 <details>
@@ -349,6 +349,6 @@ CC-BY-NC-SA 4.0
 
 如需商业使用或任何本协议未涵盖的其他授权，请联系作者。  
 
-如英文版本与任何翻译版本之间存在不一致，以英文版本为准。_
+_如英文版本与任何翻译版本之间存在不一致，以英文版本为准。_
 
 </details>
