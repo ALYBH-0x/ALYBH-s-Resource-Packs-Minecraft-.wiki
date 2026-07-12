@@ -18,105 +18,52 @@ INSTALLATION GUIDE (安装说明)
 <details>
 <summary>English</summary>
 
-# Minecraft Resource Pack Installation Guide
+**Installation (Modrinth App)**
 
-This guide describes two methods for installing a resource pack in Minecraft: Java Edition.
-
----
-
-# Method 1 — Install via Modrinth App
-
-## Step 1. Install Modrinth App
-
-Download and install the latest version of the Modrinth App from the official website.
-
-## Step 2. Create or Select an Instance
-
-Open Modrinth App, then create a new Minecraft instance or select an existing one that matches the required Minecraft version.
-
-## Step 3. Open the Resource Packs Page
-
-Open the selected instance and navigate to the **Resource Packs** tab.
-
-## Step 4. Install the Resource Pack
-
-You can install the resource pack using either of the following methods:
-
-- Click **Add Content**, search for the resource pack on Modrinth, then click **Install**.
-- Drag and drop the downloaded **.zip** resource pack directly into the **Resource Packs** page.
-
-## Step 5. Launch Minecraft
-
-Launch the selected instance. The resource pack will be installed automatically.
-
-## Step 6. Enable the Resource Pack
-
-In Minecraft, open:
-
-**Options → Resource Packs**
-
-Move the resource pack from **Available** to **Selected**, then click **Done**.
+1. Install the latest version of the Modrinth App.
+2. Create a new Minecraft instance or select an existing one compatible with the resource pack.
+3. Open the instance and navigate to **Resource Packs**.
+4. Install the resource pack by either:
+   - Clicking **Add Content**, searching for the resource pack, and selecting **Install**.
+   - Dragging the downloaded **.zip** file directly into the Resource Packs page.
+5. Launch the instance.
+6. In Minecraft, open **Options → Resource Packs**, move the resource pack to **Selected**, then click **Done**.
 
 ---
 
-# Method 2 — Manual Installation
+**Installation (Manual)**
 
-## Step 1. Download the Resource Pack
+1. Download the resource pack and keep it in **.zip** format.
+2. Open the resource pack folder by either:
+   - **Options → Resource Packs → Open Pack Folder**
+   - Or manually locating:
 
-Download the resource pack and keep it in **.zip** format. Do not extract the archive unless instructed by the author.
+   **Windows**
+   ```text
+   %AppData%\.minecraft\resourcepacks
+   ```
 
-## Step 2. Locate the Resource Packs Folder
+   **macOS**
+   ```text
+   ~/Library/Application Support/minecraft/resourcepacks
+   ```
 
-### Option A — Open from Minecraft
+   **Linux**
+   ```text
+   ~/.minecraft/resourcepacks
+   ```
 
-Launch Minecraft and navigate to:
-
-**Options → Resource Packs → Open Pack Folder**
-
-### Option B — Locate the Folder Manually
-
-**Windows**
-
-```text
-%AppData%\.minecraft\resourcepacks
-```
-
-**macOS**
-
-```text
-~/Library/Application Support/minecraft/resourcepacks
-```
-
-**Linux**
-
-```text
-~/.minecraft/resourcepacks
-```
-
-## Step 3. Copy the Resource Pack
-
-Copy or move the downloaded **.zip** file into the **resourcepacks** folder.
-
-## Step 4. Refresh or Restart Minecraft
-
-If Minecraft is already running, return to the Resource Packs screen and refresh the list. If the resource pack does not appear, restart the game.
-
-## Step 5. Enable the Resource Pack
-
-Go to:
-
-**Options → Resource Packs**
-
-Move the installed resource pack into the **Selected** column, then click **Done**.
+3. Copy the downloaded **.zip** file into the **resourcepacks** folder.
+4. Refresh the resource pack list or restart Minecraft if necessary.
+5. Enable the resource pack via **Options → Resource Packs**.
 
 ---
 
-# Notes
+**Notes**
 
-- Keep the resource pack as a **.zip** file unless otherwise instructed.
-- Use a resource pack that matches your Minecraft version whenever possible.
-- When multiple resource packs are enabled, packs higher in the list take priority.
-- Some resource packs may require additional mods or shaders to achieve their intended visual effects.
+- Keep the resource pack as a **.zip** file unless instructed otherwise.
+- Resource packs higher in the list take priority over those below.
+- Some resource packs require additional mods or shaders for the intended visual effects.
 
 </details>
 
@@ -124,105 +71,52 @@ Move the installed resource pack into the **Selected** column, then click **Done
 <details>
 <summary>中文（简体）</summary>
 
-# Minecraft 资源包安装指南
+**通过 Modrinth App 安装**
 
-本指南介绍两种安装《Minecraft》Java 版资源包的方法。
-
----
-
-# 方法一：通过 Modrinth App 安装
-
-## 第一步：安装 Modrinth App
-
-前往 Modrinth 官方网站下载并安装最新版 Modrinth App。
-
-## 第二步：创建或选择游戏实例
-
-打开 Modrinth App，创建新的 Minecraft 实例，或选择一个符合资源包要求版本的已有实例。
-
-## 第三步：打开资源包页面
-
-进入对应的游戏实例，打开 **Resource Packs（资源包）** 页面。
-
-## 第四步：安装资源包
-
-可以使用以下任意一种方式安装资源包：
-
-- 点击 **Add Content（添加内容）**，搜索对应资源包并点击 **Install（安装）**。
-- 将下载好的资源包 **.zip** 文件直接拖放到 **Resource Packs（资源包）** 页面。
-
-## 第五步：启动游戏
-
-启动对应实例，资源包会自动安装到游戏中。
-
-## 第六步：启用资源包
-
-进入游戏：
-
-**选项 → 资源包**
-
-将资源包从**可用资源包**移动到**已选资源包**，然后点击**完成**。
+1. 下载并安装最新版 Modrinth App。
+2. 创建新的 Minecraft 实例，或选择与资源包兼容的已有实例。
+3. 打开实例，进入 **Resource Packs（资源包）** 页面。
+4. 使用以下任意一种方式安装资源包：
+   - 点击 **Add Content（添加内容）**，搜索资源包并点击 **Install（安装）**。
+   - 将下载好的 **.zip** 文件直接拖放到 **Resource Packs（资源包）** 页面。
+5. 启动游戏实例。
+6. 在游戏中进入 **选项 → 资源包**，将资源包移动到**已选资源包**，然后点击**完成**。
 
 ---
 
-# 方法二：手动安装
+**手动安装**
 
-## 第一步：下载资源包
+1. 下载资源包，并保持 **.zip** 格式。
+2. 使用以下任意一种方式打开资源包文件夹：
+   - **选项 → 资源包 → 打开资源包文件夹**
+   - 或手动定位：
 
-下载资源包，并保持 **.zip** 格式。除非作者特别说明，否则不要解压资源包。
+   **Windows**
+   ```text
+   %AppData%\.minecraft\resourcepacks
+   ```
 
-## 第二步：找到资源包文件夹
+   **macOS**
+   ```text
+   ~/Library/Application Support/minecraft/resourcepacks
+   ```
 
-### 方法 A：通过游戏打开
+   **Linux**
+   ```text
+   ~/.minecraft/resourcepacks
+   ```
 
-启动 Minecraft，进入：
-
-**选项 → 资源包 → 打开资源包文件夹**
-
-### 方法 B：手动定位文件夹
-
-**Windows**
-
-```text
-%AppData%\.minecraft\resourcepacks
-```
-
-**macOS**
-
-```text
-~/Library/Application Support/minecraft/resourcepacks
-```
-
-**Linux**
-
-```text
-~/.minecraft/resourcepacks
-```
-
-## 第三步：复制资源包
-
-将下载好的 **.zip** 文件复制或移动到 **resourcepacks** 文件夹中。
-
-## 第四步：刷新或重新启动游戏
-
-如果游戏已经启动，请返回资源包界面刷新列表；若资源包仍未显示，请重新启动游戏。
-
-## 第五步：启用资源包
-
-进入：
-
-**选项 → 资源包**
-
-将资源包移动到**已选资源包**栏中，然后点击**完成**。
+3. 将下载好的 **.zip** 文件复制或移动到 **resourcepacks** 文件夹。
+4. 刷新资源包列表，若未显示请重新启动游戏。
+5. 进入 **选项 → 资源包**，启用资源包。
 
 ---
 
-# 注意事项
+**注意事项**
 
 - 除非作者另有说明，否则请保持资源包为 **.zip** 格式。
-- 建议使用与游戏版本相对应的资源包，以获得最佳兼容性。
-- 同时启用多个资源包时，排列顺序越靠上的资源包优先级越高。
-- 部分资源包可能需要额外安装模组或着色器才能获得完整的视觉效果。
+- 多个资源包同时启用时，排列顺序越靠上优先级越高。
+- 部分资源包需要额外安装模组或着色器才能获得完整视觉效果。
 
 </details>
 
