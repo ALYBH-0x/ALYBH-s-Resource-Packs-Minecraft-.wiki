@@ -1,12 +1,13 @@
-INTRODUCTION
+INTRODUCTION (介绍)
 -
+A resource pack series for changing Glint effects.
 Contains dozens of colors/styles, of course of your choice!
 Compatible with Minecraft Java Edition versions 1.15+!
-> 内含数十种配色与款式，任你挑选！兼容《Minecraft》Java版 1.15 及以上的所有版本！
+> 改变光效效果的资源包系列。内含数十种配色与款式，任你挑选！兼容《Minecraft》Java版 1.15 及以上的版本！
 
 ![Glint Preview](https://cdn.modrinth.com/data/RI5AZp2a/images/912687a50c93e19fec965b649e6972184d6167d0_350.webp)
 
-PACK LIST
+CONTENT LIST (内容列表)
 -
 <details>
 <summary>Pack list (English)</summary>
@@ -87,17 +88,100 @@ PACK LIST
 
 </details>
 
-COMPATIBILITY
+<details>
+
+<summary>资源包列表（简体中文）</summary>
+
+| 编号    | 颜色、样式名       | 备注                           |
+|---------|:------------------:|-------------------------------:|
+|   000   | [彩虹色](https://modrinth.com/project/uyjYjzm8)              | 来自 [ALYBH-RE](https://modrinth.com/project/XXdgF0ix)             |
+|   001   | [红色](https://modrinth.com/project/Wepka5py)               | -                              |
+|   002   | [橙色](https://modrinth.com/project/nqB2wyhp)               | -                              |
+|   003   | [黄色](https://modrinth.com/project/GIzftaK5)               | -                              |
+|   004   | [黄绿色](https://modrinth.com/project/tqulKJCR)             | -                              |
+|   005   | [绿色](https://modrinth.com/project/AdRttCgL)               | -                              |
+|   006   | [碧绿色](https://modrinth.com/project/kxErzQD2)             | -                              |
+|   007   | [青色](https://modrinth.com/project/wKabDUUq)               | -                              |
+|   008   | [湛蓝色](https://modrinth.com/project/aOgSJJ5S)             | -                              |
+|   009   | [蓝色](https://modrinth.com/project/8eN9xf1S)               | -                              |
+|   010   | [紫色](https://modrinth.com/project/roLDT635)               | -                              |
+|   011   | [品红色](https://modrinth.com/project/EOedcRIS)             | -                              |
+|   012   | [玫红色](https://modrinth.com/project/QMaXe4PZ)             | -                              |
+|   013   | [霓虹色](https://modrinth.com/project/TU5SFcOv)             | 更鲜艳的 '彩虹色' (000)        |
+|   014   | [薄荷绿](https://modrinth.com/project/lEYsMYWr)             | -                              |
+|   015   | [灰色](https://modrinth.com/project/DIAuv5GK)               | -                              |
+|   016   | [粉色](https://modrinth.com/project/KjB2OCgW)               | -                              |
+|   017   | [棕色](https://modrinth.com/project/PotUbRZ4)               | -                              |
+|   018   | [薰衣草紫](https://modrinth.com/project/ZYa77ppa)           | -                              |
+|   019   | [白色/银色](https://modrinth.com/project/6vlrwdPQ)               | -                              |
+|   020   | [白色光点](https://modrinth.com/project/8WJcBPtl)           | 斑点图案                       |
+|   021   | [彩虹光点](https://modrinth.com/project/IcKGz9QV)           | 斑点图案                       |
+|   022   | [彩虹过渡](https://modrinth.com/project/80iA767F)           | -                              |
+|   023   | [霓虹过渡](https://modrinth.com/project/W8pmavPE)           | 更鲜艳的 '彩虹过渡' (022)      |
+|   024   | [红橙黄渐变](https://modrinth.com/project/arzSOyQ7)         | 红色、橙色、黄色               |
+|   025   | [黄绿渐变](https://modrinth.com/project/w7PpEeGS)           | 黄色、黄绿色、绿色             |
+|   026   | [青湛蓝渐变](https://modrinth.com/project/J7gyiMMJ)         | 青色、湛蓝色、蓝色             |
+|   027   | [蓝紫品渐变](https://modrinth.com/project/fibHtE00)         | 蓝色、紫色、品红色             |
+|   028   | [青品黄渐变](https://modrinth.com/project/gexnR8g8)         | 青色、品红色、黄色             |
+|   029   | [铜渐变](https://modrinth.com/project/YWp1kXVW)             | 金属风格渐变                   |
+|   030   | [铁渐变](https://modrinth.com/project/h6SYYE3o)             | 金属风格渐变                   |
+|   031   | [金渐变](https://modrinth.com/project/QMsKkhM9)             | 金属风格渐变                   |
+|   032   | [钻石渐变](https://modrinth.com/project/nZNWcFLU)           | 金属风格渐变                   |
+|   033   | [绿宝石渐变](https://modrinth.com/project/mwQvKXnj)         | 金属风格渐变                   |
+|   034   | [红玉渐变](https://modrinth.com/project/iSEiDLkj)           | 金属风格渐变                   |
+|   035   | [紫水晶渐变](https://modrinth.com/project/SCAm7vQH)         | 金属风格渐变                   |
+|   036   | [青金石渐变](https://modrinth.com/project/ueibrKIY)         | 金属风格渐变                   |
+|   037   | [下界合金渐变](https://modrinth.com/project/KhAhaYnF)       | -                              |
+|   038   | [迪斯科光点](https://modrinth.com/project/k7lnPqh8)         | 红、蓝、绿大光点               |
+|   039   | [铬黄渐变](https://modrinth.com/project/onLBrw8W)           | 铬金属风格渐变                              |
+|   040   | [彩虹过渡方框](https://modrinth.com/project/VXFxgCxR) | - |
+|   041   | [紫红渐变方框](https://modrinth.com/project/1BNfPRvB) | 💜🔴 |
+|   042   | [粉紫过渡方框](https://modrinth.com/project/PtSx8bJe) | 💜✨ |
+|   043   | [红橙过渡方框](https://modrinth.com/project/gtOguevo) | - |
+|   044   | [黄绿过渡方框](https://modrinth.com/project/mVQWDdrI) | - |
+|   045   | [青蓝过渡方框](https://modrinth.com/project/ed5tBq0X) | - |
+|   046   | [青品黄过渡方框](https://modrinth.com/project/uMwxks84) | - |
+|   047   | [红青渐显方框](https://modrinth.com/project/r7rqtfHu) | - |
+|   048   | [红粉爱心](https://modrinth.com/project/Nnu7n49N) | - |
+|   049   | [铜绿沙尘](https://modrinth.com/project/gBAyQ7lF) | - |
+|   050   | [彩虹脉冲符文](https://modrinth.com/project/vwH5QJDU) | - |
+|   051   | [紫色脉冲符文](https://modrinth.com/project/IrFi2Orh) | - |
+|   052   | [白色脉冲符文](https://modrinth.com/project/FLwhXw9k) | - |
+|   053   | [湛蓝渐显符文](https://modrinth.com/project/cdyhbDU2) | - |
+|   054   | [金黄渐显符文](https://modrinth.com/project/AIaJJbPA) | - |
+|   055   | [彩虹二进制代码](https://modrinth.com/project/evf7KZ5q) | - |
+|   056   | [绿色二进制代码](https://modrinth.com/project/spD3zlwJ) | - |
+|   057   | [青色二进制代码](https://modrinth.com/project/ImhW78zW) | - |
+|   058   | [红色二进制代码](https://modrinth.com/project/uDLKiY5s) | - |
+|   059   | [红绿渐显二进制代码](https://modrinth.com/project/MZjuOjH4) | - |
+|   060   | [彩虹星点粉尘](https://modrinth.com/project/sORlCzei) | - |
+|   061   | [金沙粉尘](https://modrinth.com/project/hmJuKAxe) | - |
+|   062   | [红沙粉尘](https://modrinth.com/project/tcdmzARi) | - |
+|   063   | [雪花粉尘](https://modrinth.com/project/Ds0KrkSb) | - |
+|   064   | [青色灵魂粉尘](https://modrinth.com/project/EmjmfWSy) | - |
+|   065   | [燧石粉尘](https://modrinth.com/project/8O5AFKxS) | 看英文 |
+|   066   | [彩虹电路走线](https://modrinth.com/project/lfcXc5Gk) | - |
+|   067   | [紫色电路走线](https://modrinth.com/project/DIhmAkjf) | - |
+|   068   | [绿色电路走线](https://modrinth.com/project/iWEFjcde) | - |
+|   069   | [青色电路走线](https://modrinth.com/project/K2L1pjfW) | - |
+|   070   | [绿色反相电路走线](https://modrinth.com/project/fB17DfrL) | - |
+
+</details>
+
+COMPATIBILITY (兼容性)
 -
-Compatible with Minecrafrt versions 1.15+. Some versions can also work on earlier game versions with reduced effects, which cannot be fixed via resource packs alone. These effects require mods or game file modifications on earlier versions. 
+Compatible with Minecraft Java Edition versions 1.15+. Some alternative packs can also work on earlier game versions with reduced effects, only minority of them effective, which cannot be fixed via resource packs alone. It requires mods or game file modifications on earlier versions. 
+> 适用于《Minecraft》Java 版 1.15 及以上的版本。该资源包系列虽可在更低游戏版本中运行，但视觉效果会受损，仅有极少数有实际效果；旧版本环境下，仅依靠修改资源包无法解决该问题，必须安装模组或修改游戏文件。
+
 The visual effects of these resource packs may differ slightly in versions below 1.19.4.  
 After version 1.19.4, you can further customize the display effects of glint through the in-game accessibility settings, and this also applies to these resource packs.
 
-LINCENSE
+LINCENSE (许可协议)
 -
 
 <details>
-<summary>CC-BY-NC-SA 4.0</summary>
+
+<summary>CC-BY-NC-SA 4.0 (English)</summary>
 
 CC-BY-NC-SA 4.0  
 Effective Date: 2026-06-23 (GMT+8)  
@@ -113,7 +197,33 @@ The Author reserves the right to waive legal action against compliant commercial
 It is recommended that all resources be obtained through official project release channels. Unofficial mirrors and third-party packaged mirror files are not recommended, as the integrity and security of resources distributed via unofficial channels cannot be guaranteed.  
 For commercial use or any other authorization not covered under this Agreement, please contact the Author.   
 
-_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved).  
-In the event of discrepancies between the statements contained in older versions and the above, the above shall prevail.  
+_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved).
 In the event of any inconsistency between the English version and any translated version of this license statement, the English version shall prevail._    
+</details>
+
+<details>
+
+<summary>CC-BY-NC-SA 4.0 (简体中文)</summary>
+
+CC-BY-NC-SA 4.0  
+生效日期：2026-06-23 (GMT+8)  
+完整许可协议：https://creativecommons.org/licenses/by-nc-sa/4.0/  
+
+自2026年6月23日（GMT+8）起，本作品的所有官方发布版本，无论其最初发布日期为何，均采用 CC BY-NC-SA 4.0 许可。
+
+你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。
+
+**用户有责任遵守 Minecraft 的 EULA 和 Terms of Service。本许可证不会影响 Mojang 或 Microsoft 的任何权利。**    
+本作品不是 Minecraft 官方产品，也未获得 Mojang Studios 或 Microsoft 的认可或隶属关系。Minecraft 是 Mojang Studios 的商标。本许可中的任何内容均不得解释为授予使用 "Minecraft"、"Mojang Studios" 或 "Microsoft" 名称的任何商标权。
+
+作者保留对符合条件的商业衍生作品（例如个人创作者的评测、游戏演示和教程内容）免于追究法律责任的权利。  
+但作者将对以下行为追究全部法律责任：机构性商业利用、批量重新打包、转售原作品或其衍生材料，以及任何其他形式的未经授权的资源套利行为。
+
+建议所有资源通过官方项目发布渠道获取。不建议使用非官方镜像或第三方打包的镜像文件，因为无法保证这些渠道分发的资源完整性与安全性。  
+
+如需商业使用或任何本协议未涵盖的其他授权，请联系作者。  
+
+_2026-06-23 之前：本作品以 ARR（All Rights Reserved，版权所有）方式发布。
+如英文版本与任何翻译版本之间存在不一致，以英文版本为准。_
+
 </details>
