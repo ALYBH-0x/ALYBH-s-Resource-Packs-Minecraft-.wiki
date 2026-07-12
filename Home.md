@@ -12,7 +12,7 @@ Thank you for your cooperation, understanding, and support.
 Also, THESE RESOURCE PACKS ARE FREE! If you have paid for this resource pack, please note that you may have been deceived.
 > 如需下载或使用其中的资源包（感谢！），请注意各个资源包对应的内容使用规约或许可协议。注意：不要将其用于未被明确授权的用途。如果需要确认用途是否被授权或需要获取明确的书面授权，请联系作者。感谢您的配合、理解与支持。此外，这些资源包是免费的！如果你曾为这个资源包付款，请注意你可能已上当受骗。
 
-INSTALLATION GUIDE (安装说明)
+INSTALLATION (安装说明)
 -
 
 <details>
