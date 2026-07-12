@@ -170,7 +170,7 @@ CONTENT LIST (内容列表)
 
 COMPATIBILITY (兼容性)
 -
-Compatible with Minecraft Java Edition versions 1.15+. Some alternative packs can also work on earlier game versions with reduced effects, only minority of them effective, which cannot be fixed via resource packs alone. It requires mods or game file modifications on earlier versions. 
+Compatible with Minecraft Java Edition versions 1.15+.earlier game versions, some alternative packs can also work with reduced effects, only minority of them effective, which cannot be fixed via resource packs alone. It requires mods or game file modifications on earlier versions. 
 > 适用于《Minecraft》Java 版 1.15 及以上的版本。该资源包系列虽可在更低游戏版本中运行，但视觉效果会受损，仅有极少数有实际效果；旧版本环境下，仅依靠修改资源包无法解决该问题，必须安装模组或修改游戏文件。
 
 The visual effects of these resource packs may differ slightly in versions below 1.19.4.  
