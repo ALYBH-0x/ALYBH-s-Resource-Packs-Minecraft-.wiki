@@ -1,2 +1,2 @@
-Welcome! This wiki supports 2 languages!
-欢迎！本wiki支持2种语言！
+Welcome! This wiki is used to introduce the specific contents of resource packs. Currently, two languages are supported! English text will be displayed directly, while Chinese (Simplified) text will be presented in the following format.
+> 欢迎访问！本wiki用于介绍资源包们的具体内容！目前支持2种语言！英文文本会直接显示，中文（简体）文本会以如下格式呈现！
