@@ -61,7 +61,7 @@ _Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Rese
 
 ---
 
-## Attribution
+**Attribution**
 
 Public demonstrations (including videos, livestreams, screenshots, articles, etc.) must include attribution.
 
@@ -73,7 +73,7 @@ For livestreams or other Continuously Distributed Content, attribution displayed
 
 ---
 
-## Important Exclusions
+**Important Exclusions**
 
 The following are **not** considered prohibited Commercial Contexts under the License, provided that:
 
@@ -95,13 +95,13 @@ Similarly:
 
 ---
 
-## Need Additional Permissions?
+**Need Additional Permissions?**
 
 If your intended use is not expressly permitted by the License, please contact the Author to obtain Written Authorization.
 
 ---
 
-## One-Sentence Summary
+**One-Sentence Summary**
 
 > You may personally use and publicly showcase the resource pack with proper attribution, and share its official source page. Unless otherwise permitted by the License or authorized in writing, you may not redistribute the resource pack files, publish derivative resource packs, use it in Commercial Contexts, or use it for AI training.
 </details>
@@ -126,7 +126,7 @@ If your intended use is not expressly permitted by the License, please contact t
 
 ---
 
-## 署名要求
+**署名要求**
 
 公开展示资源包（包括视频、直播、截图、图文等）时，应按照许可证要求进行署名。
 
@@ -138,7 +138,7 @@ If your intended use is not expressly permitted by the License, please contact t
 
 ---
 
-## 许可证中的重要例外
+**许可证中的重要例外**
 
 在满足以下条件时：
 
@@ -160,13 +160,13 @@ If your intended use is not expressly permitted by the License, please contact t
 
 ---
 
-## 需要更多授权？
+**需要更多授权？**
 
 如果你的使用方式未在许可证中明确允许，请联系作者申请书面授权（Written Authorization）。
 
 ---
 
-## 一句话概括
+**一句话概括**
 
 > **你可以自己使用资源包、按要求公开展示并分享官方发布链接；除许可证明确允许或获得作者书面授权外，不得分发资源包文件、发布衍生资源包、用于许可证定义的商业用途，或用于 AI 训练。**
 
