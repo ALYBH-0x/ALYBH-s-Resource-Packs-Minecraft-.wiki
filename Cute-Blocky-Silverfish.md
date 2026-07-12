@@ -58,7 +58,7 @@ When a Silverfish spawns from one of the following blocks, its appearance is sel
 | 石砖（Stone Bricks） | 石砖蠹虫 | 石头：5% • 圆石：5% • 石砖：85% • 裂纹石砖：5% |
 | 裂纹石砖（Cracked Stone Bricks） | 裂纹石砖蠹虫 | 石头：5% • 圆石：5% • 石砖：5% • 裂纹石砖：85% |
 | 苔石系列（Mossy Stone Bricks / Mossy Cobblestone） | 苔石蠹虫 | 圆石：5% • 石砖：5% • 裂纹石砖：5% • 苔石砖：40% • 苔圆石：45% |
-| 深板岩系列（Deepslate） | 深板岩蠹虫 | 石头：5%<br>圆石：5%<br>石砖：5%<br>深板岩：85% |
+| 深板岩系列（Deepslate） | 深板岩蠹虫 | 石头：5% • 圆石：5% • 石砖：5% • 深板岩：85% |
 
 </details>
 
