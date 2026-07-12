@@ -17,9 +17,60 @@ It visually changes Silverfish with a blocky aesthetic (like an Endermite) that 
 This pack includes two Silverfish Spawn Egg variants: model replacement and texture replacement. For texture-only, just locate and remove the model files in the pack. Paired with the [ETF](https://modrinth.com/project/BVzZfTc1), [CIT](https://modrinth.com/project/otVJckYQ) or OptiFine mod, silverfish can be given more unique appearances corresponding to the specific names or specific blocks they spawn in.
 > 本资源包提供两种蠹虫刷怪蛋样式，分别为**模型替换版**和**纹理替换版**。如果只需要纹理替换效果，只需删除资源包中的对应模型文件即可切换。在搭配 **Entity Texture Features（ETF）**、**CIT Resewn** 或 **OptiFine** 等模组使用时，还可以根据蠹虫的**自定义名称**或**生成所在的方块类型**为其应用不同的外观，使不同来源的蠹虫拥有更加丰富且独特的视觉表现。
 
-CONTENT LIST (内容列表)
+APPEARANCE VARIATIONS (外观变种)
 -
-wip
+![Variants](https://cdn.modrinth.com/data/bFOqsU0k/images/c5399dcd6eecc1d3798eb26ac7ec25e91db20935.png)
+
+> 本资源包为蠹虫（Silverfish）添加了多种外观变种，并根据其**生成来源方块**或**实体名称**自动匹配对应的外观，使蠹虫能够更加自然地融入不同的环境。
+除了支持通过命名牌触发的特殊彩蛋外，大部分情况下，蠹虫都会根据其生成时所关联的方块类型选择符合环境的外观，并带有一定的随机权重，使同一类型的蠹虫也具有一定的外观差异。
+
+---
+
+**常规生成变种**
+
+> 当蠹虫由对应方块生成时，会按以下规则随机选择外观。你也可以通过将其命名为对应的生成时方块的ID来更改为特定外观。
+
+<details>
+<summary>外观分布 (简体中文)</summary>
+| 生成来源 | 主要外观 | 随机分布 |
+|----------|----------|----------|
+| 石头（Stone） | 石头蠹虫 | Stone：80%<br>圆石：20% |
+| 圆石（Cobblestone） | 圆石蠹虫 | 石头：20%<br>圆石：80% |
+| 石砖（Stone Bricks） | 石砖蠹虫 | 石头：5%<br>圆石：5%<br>石砖：85%<br>裂纹石砖：5% |
+| 裂纹石砖（Cracked Stone Bricks） | 裂纹石砖蠹虫 | 石头：5%<br>圆石：5%<br>石砖：5%<br>裂纹石砖：85% |
+| 苔石系列（Mossy Stone Bricks / Mossy Cobblestone） | 苔石蠹虫 | 圆石：5%<br>石砖：5%<br>裂纹石砖：5%<br>苔石砖：40%<br>苔圆石：45% |
+| 深板岩系列（Deepslate） | 深板岩蠹虫 | 石头：5%<br>圆石：5%<br>石砖：5%<br>深板岩：85% |
+</details>
+
+---
+
+<details>
+<summary>Spoiler Warning \ 剧透警告</summary>
+
+使用命名牌将蠹虫命名为以下任意名称（大小写不敏感），即可触发命名彩蛋隐藏外观。
+
+支持的关键词包括：
+
+- `croissant`
+- `quaso`
+- `kesong`
+- `niujiao`
+- `mianbao`
+- `pastry`
+- `maggot`
+- `🥐`
+- `牛角`
+- `可颂`
+- `面包`
+- `クロワ`
+- `크루아상`
+- 以及其他多语言写法。
+
+该彩蛋外观拥有两种贴图，其中：
+
+- 可颂蠹虫：约 **97.6%**
+- 金色蠹虫：约 **2.4%**
+</details>
 
 COMPATIBILITY (兼容性)
 -
