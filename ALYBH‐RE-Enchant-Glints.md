@@ -9,6 +9,9 @@ Compatible with Minecraft Java Edition versions 1.15+!
 
 CONTENT LIST (内容列表)
 -
+The download links are listed below. Expand the section and click the corresponding text to open the release page for the selected resource pack.
+> 以下为下载链接列表，展开后直接点击文本即可跳转至所指向的资源包项目发布链接。
+
 <details>
 <summary>Pack list (English)</summary>
 
