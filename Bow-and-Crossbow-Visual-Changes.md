@@ -50,5 +50,6 @@ Resource packs that only replace textures (without modifying the same item model
 LINCENSE (许可协议)
 -
 [CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki#cc-by-nc-sa-40)
+
 _Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved)._    
 > _2026-06-23 之前：本作品以 ARR（All Rights Reserved，版权所有）方式发布。_
