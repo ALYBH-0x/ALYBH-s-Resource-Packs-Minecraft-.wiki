@@ -6,7 +6,7 @@ Compatible with other resource packs that are not occupying corresponding item m
 > 可以与其他不占用相应物品模型的资源包一起使用。
 
 Modrinth: https://modrinth.com/project/9dYSUK4X  
-Planet Minecraft: https://www.planetminecraft.com/texture-pack/cute-blocky-silverfish/
+Planet Minecraft: https://www.planetminecraft.com/texture-pack/bow-and-crossbow-visual-changes/
 
 ![Preview](https://cdn.modrinth.com/data/9dYSUK4X/images/78c89916bcd923db720830439a777dcafe4aa3c8.png)
 
@@ -49,52 +49,6 @@ Resource packs that only replace textures (without modifying the same item model
 
 LINCENSE (许可协议)
 -
-
-<details>
-
-<summary>CC-BY-NC-SA 4.0 (English)</summary>
-
-CC-BY-NC-SA 4.0  
-Effective Date: 2026-06-23 (GMT+8)  
-Full license: https://creativecommons.org/licenses/by-nc-sa/4.0/  
-
-All official releases of this Work, regardless of their original publication date, are licensed under CC BY-NC-SA 4.0 as of June 23, 2026 (GMT+8).    
-
-You are free to use, modify and share this Work, provided that you attribute the original author (preferably with a source link), refrain from any commercial use, and distribute any derivative works you create under the identical license terms.  
-
-**Users are responsible for complying with Minecraft's EULA and Terms of Service. Nothing in this license shall be construed as waiving or limiting any rights held by Mojang Studios or Microsoft.** The Work is not an official Minecraft product, not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios. Nothing in this license shall be construed to grant any trademark right in the name "Minecraft", "Mojang Studios" or "Microsoft" to the licensee.
-
-The Author reserves the right to waive legal action against compliant commercial derivative works such as individual creators' reviews, gameplay demonstrations and tutorial content. The Author will pursue full legal liability against institutional commercial exploitation, bulk repackaging, resale of the original Work or its derivative materials, and any other form of unauthorized resource arbitrage.  
-It is recommended that all resources be obtained through official project release channels. Unofficial mirrors and third-party packaged mirror files are not recommended, as the integrity and security of resources distributed via unofficial channels cannot be guaranteed.  
-For commercial use or any other authorization not covered under this Agreement, please contact the Author.   
-
-_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved).
-In the event of any inconsistency between the English version and any translated version of this license statement, the English version shall prevail._    
-</details>
-
-<details>
-
-<summary>CC-BY-NC-SA 4.0 (简体中文)</summary>
-
-CC-BY-NC-SA 4.0  
-生效日期：2026-06-23 (GMT+8)  
-完整许可协议：https://creativecommons.org/licenses/by-nc-sa/4.0/  
-
-自2026年6月23日（GMT+8）起，本作品的所有官方发布版本，无论其最初发布日期为何，均采用 CC BY-NC-SA 4.0 许可。
-
-你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。
-
-**用户有责任遵守 Minecraft 的 EULA 和 Terms of Service。本许可证不会影响 Mojang 或 Microsoft 的任何权利。**    
-本作品不是 Minecraft 官方产品，也未获得 Mojang Studios 或 Microsoft 的认可或隶属关系。Minecraft 是 Mojang Studios 的商标。本许可中的任何内容均不得解释为授予使用 "Minecraft"、"Mojang Studios" 或 "Microsoft" 名称的任何商标权。
-
-作者保留对符合条件的商业衍生作品（例如个人创作者的评测、游戏演示和教程内容）免于追究法律责任的权利。  
-但作者将对以下行为追究全部法律责任：机构性商业利用、批量重新打包、转售原作品或其衍生材料，以及任何其他形式的未经授权的资源套利行为。
-
-建议所有资源通过官方项目发布渠道获取。不建议使用非官方镜像或第三方打包的镜像文件，因为无法保证这些渠道分发的资源完整性与安全性。  
-
-如需商业使用或任何本协议未涵盖的其他授权，请联系作者。  
-
-_2026-06-23 之前：本作品以 ARR（All Rights Reserved，版权所有）方式发布。
-如英文版本与任何翻译版本之间存在不一致，以英文版本为准。_
-
-</details>
+[CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki#cc-by-nc-sa-40)
+_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved)._    
+> _2026-06-23 之前：本作品以 ARR（All Rights Reserved，版权所有）方式发布。_
