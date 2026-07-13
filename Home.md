@@ -170,7 +170,8 @@ By default, resource packs in this collection are licensed under one of the two 
 Unless otherwise stated, any resource pack that does not explicitly specify one of these licenses, as well as any version released before the corresponding license took effect, should be considered **All Rights Reserved**.
 
 In addition, when using these resource packs with **Minecraft**, users are responsible for complying with Minecraft's **End User License Agreement (EULA)** and **Terms of Service**.
-> 本系列资源包默认采用以下两种许可协议之一，具体适用的协议以各资源包或版本的说明为准。除非另有说明，未指定许可协议的资源包，以及在相关许可协议生效前发布的版本，均视为“保留所有权利（All Rights Reserved）”。此外，在《Minecraft》中使用这些资源包时，用户有责任遵守《Minecraft 最终用户许可协议（EULA）》及《服务条款（Terms of Service）》。
+> 本系列资源包默认采用以下两种许可协议之一，具体适用的协议以各资源包或版本的说明为准。除非另有说明，未指定许可协议的资源包，以及在相关许可协议生效前发布的版本，均视为“保留所有权利（All Rights Reserved）”。  
+> 此外，在《Minecraft》中使用这些资源包时，用户有责任遵守《Minecraft 最终用户许可协议（EULA）》及《服务条款（Terms of Service）》。
 
 ### CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)
 
