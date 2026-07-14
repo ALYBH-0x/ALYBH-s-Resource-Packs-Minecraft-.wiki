@@ -1,5 +1,5 @@
-SUMMARY (概要)
--
+# SUMMARY (概要)
+
 ALYBH‐REnchantment Glints (ALY式‐附魔光效)
 
 A resource pack series for changing Glint effects.
@@ -12,8 +12,8 @@ Planet Minecraft: https://www.planetminecraft.com/texture-pack/alybh-re-enchant-
 
 ![Glint Preview](https://cdn.modrinth.com/data/RI5AZp2a/images/912687a50c93e19fec965b649e6972184d6167d0_350.webp)
 
-CONTENT LIST (内容列表)
--
+# CONTENT LIST (内容列表)
+
 The download links are listed below. Expand the section and click the corresponding text to open the release page for the selected resource pack.
 > 以下为下载链接列表，展开后直接点击文本即可跳转至所指向的资源包项目发布链接。
 
@@ -176,8 +176,7 @@ The download links are listed below. Expand the section and click the correspond
 
 </details>
 
-INTRODUCTION (介绍)
--
+# INTRODUCTION (介绍)
 
 <details>
 <summary>English </summary>
@@ -249,8 +248,8 @@ Due to changes in how the game renders the glint, the visual effects of these re
 
 
 
-LINCENSE (许可协议)
--
+# LINCENSE (许可协议)
+
 [CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LINCENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE)#cc-by-nc-sa-40)
 
 Effective Date: 2026-06-23 (GMT+8)
