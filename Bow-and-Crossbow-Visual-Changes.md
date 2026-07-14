@@ -1,5 +1,8 @@
 SUMMARY (概要)
 -
+
+Bow and Crossbow Visual Changes (弓弩视角调整)
+
 Let the bow shoot resemble a crossbow in first person view or vice versa.  
 Compatible with other resource packs that are not occupying corresponding item models.
 > 让弓箭射击在第一人称视角下类似于弩，反之亦然。  
