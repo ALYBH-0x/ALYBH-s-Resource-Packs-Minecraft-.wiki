@@ -10,28 +10,62 @@ Planet Minecraft: https://www.planetminecraft.com/texture-pack/cute-blocky-silve
 
 INTRODUCTION (介绍)
 -
+
+<details>
+<summary>English </summary>
+
 This lightweight resource pack gives the Silverfish mob a fresh, blocky makeover.
 It visually changes Silverfish with a blocky aesthetic (like an Endermite) that blends naturally into vanilla Minecraft while staying instantly recognizable. Ideal for players who want a cozier, friendlier bugs without touching any mods or game mechanics.
-> 这款轻量级资源包为蠹虫（Silverfish）带来了全新的方块化外观。它将蠹虫重新设计为类似于末影螨（Endermite）的方块风格，在保留原版《Minecraft》美术风格的同时，依然能够让玩家一眼辨认出它的身份。对于希望让这些小虫子看起来更加亲切、可爱，又不想安装任何模组或修改游戏机制的玩家来说，这是一个简单而自然的视觉美化选择。
 
-This pack includes two Silverfish Spawn Egg variants: model replacement and texture replacement. For texture-only, just locate and remove the model files in the pack. Paired with the [ETF](https://modrinth.com/project/BVzZfTc1), [CIT](https://modrinth.com/project/otVJckYQ) or OptiFine mod, silverfish can be given more unique appearances corresponding to the specific names or specific blocks they spawn in.
-> 本资源包提供两种蠹虫刷怪蛋样式，分别为**模型替换版**和**纹理替换版**。如果只需要纹理替换效果，只需删除资源包中的对应模型文件即可切换。在搭配 **Entity Texture Features（ETF）**、**CIT Resewn** 或 **OptiFine** 等模组使用时，还可以根据蠹虫的**自定义名称**或**生成所在的方块类型**为其应用不同的外观，使不同来源的蠹虫拥有更加丰富且独特的视觉表现。
+This pack includes two Silverfish Spawn Egg variants: model replacement and texture replacement. For texture-only, just locate and remove the model files in the pack. Paired with the [Entity Texture Features](https://modrinth.com/project/BVzZfTc1), [CIT Resewn](https://modrinth.com/project/otVJckYQ) or [OptiFine](https://optifine.net/) mod, silverfish can be given more unique appearances corresponding to the specific names or specific blocks they spawn in.
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+这款轻量级资源包为蠹虫（Silverfish）带来了全新的方块化外观。它将蠹虫重新设计为类似于末影螨（Endermite）的方块风格，在保留原版《Minecraft》美术风格的同时，依然能够让玩家一眼辨认出它的身份。对于希望让这些小虫子看起来更加亲切、可爱，又不想安装任何模组或修改游戏机制的玩家来说，这是一个简单而自然的视觉美化选择。
+
+本资源包提供两种蠹虫刷怪蛋样式，分别为**模型替换版**和**纹理替换版**。如果只需要纹理替换效果，只需删除资源包中的对应模型文件即可切换。在搭配 **[Entity Texture Features（ETF）](https://modrinth.com/project/BVzZfTc1)**、**[CIT Resewn](https://modrinth.com/project/otVJckYQ)** 或 **[OptiFine](https://optifine.net/)** 等模组使用时，还可以根据蠹虫的**自定义名称**或**生成所在的方块类型**为其应用不同的外观，使不同来源的蠹虫拥有更加丰富且独特的视觉表现。
+
+</details>
+
+
 
 APPEARANCE VARIATIONS (外观变种)
 -
 ![Variants](https://cdn.modrinth.com/data/bFOqsU0k/images/c5399dcd6eecc1d3798eb26ac7ec25e91db20935.png)
 
+
+
+<details>
+<summary>English </summary>
+
 This resource pack adds multiple visual variants for **Silverfish**, allowing them to blend naturally into different environments based on either the block they originate from or their custom name.
 
 Most variants are selected automatically according to the block they spawn from, while special hidden variants can be unlocked by renaming a Silverfish with specific keywords. Weighted randomization also adds subtle visual variety among Silverfish of the same type.
-> 本资源包为蠹虫（Silverfish）添加了多种外观变种，并根据其**生成来源方块**或**实体名称**自动匹配对应的外观，使蠹虫能够更加自然地融入不同的环境。
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+本资源包为蠹虫（Silverfish）添加了多种外观变种，并根据其**生成来源方块**或**实体名称**自动匹配对应的外观，使蠹虫能够更加自然地融入不同的环境。
+
 除了支持通过命名牌触发的特殊彩蛋外，大部分情况下，蠹虫都会根据其生成时所关联的方块类型选择符合环境的外观，并带有一定的随机权重，使同一类型的蠹虫也具有一定的外观差异。
+
+</details>
 
 ---
 
 **Natural Variants (常规生成变种)**
 
 When a Silverfish spawns from one of the following blocks, its appearance is selected according to the distributions below. You can also force a specific variant by renaming the Silverfish to the corresponding spawn block ID.
+
 > 当蠹虫由对应方块生成时，会按以下规则随机选择外观。你也可以通过将其命名为对应的生成时方块的ID来更改为特定外观。
 
 <details>
@@ -96,19 +130,44 @@ You can also trigger these variants by spawning a Silverfish directly from a Hay
 > 此外，你也可以通过直接在干草块或金块上生成蠹虫，或将其重命名为对应的生成时方块ID来触发它们。
 </details>
 
+
+
 COMPATIBILITY (兼容性)
 -
-- Compatible with Minecraft: Java Edition 1.6 and newer. Textures and Model of Silverfish Spawn Egg only available in 1.13 and newer in Vanilla.
-- Resource packs for versions 1.6-1.21.10 can actually be used in some later versions as well, but the model performance is somewhat poorer.
-- Certain functionalities are only available when the ETF, CIT or OptiFine mod is installed.
-> 兼容《Minecraft》Java 版 1.6 及以上版本。原版游戏中，蠹虫刷怪蛋的纹理与模型仅在 1.13 及以上版本可用。为 1.6–1.21.10 制作的资源包通常也可在部分更高版本中使用，但模型显示效果可能无法完全符合预期。部分高级功能需要安装 Entity Texture Features（ETF）、CIT Resewn 或 OptiFine 模组后才能使用。
+
+<details>
+<summary>English </summary>
+
+Compatible with Minecraft: Java Edition 1.6 and newer. Textures and Model of Silverfish Spawn Egg only available in 1.13 and newer in Vanilla.
+
+Resource packs for versions 1.6-1.21.10 can actually be used in some later versions as well, but the model performance is somewhat poorer.
+
+Certain functionalities are only available when the ETF, CIT or OptiFine mod is installed.
 
 **Occupied Resources:**
 - Textures: Silverfish, Silverfish Spawn Egg, Infested status effect
 - Models: Silverfish (Vanilla built-in), Silverfish Spawn Egg
-> **占用资源**：  
-纹理：蠹虫，蠹虫刷怪蛋，寄生状态效果图标  
-模型：蠹虫（使用原版内置模型），蠹虫刷怪蛋  
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+兼容《Minecraft》Java 版 1.6 及以上版本。
+
+原版游戏中，蠹虫刷怪蛋的纹理与模型仅在 1.13 及以上版本可用。为 1.6–1.21.10 制作的资源包通常也可在部分更高版本中使用，但模型显示效果可能无法完全符合预期。
+
+部分高级功能需要安装 Entity Texture Features（ETF）、CIT Resewn 或 OptiFine 模组后才能使用。
+
+**占用资源**：  
+- 纹理：蠹虫，蠹虫刷怪蛋，寄生状态效果图标  
+- 模型：蠹虫（使用原版内置模型），蠹虫刷怪蛋  
+
+</details>
+
+
 
 LINCENSE (许可协议)
 -
