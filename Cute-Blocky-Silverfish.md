@@ -1,5 +1,7 @@
 # SUMMARY (概要)
 
+Cute Blocky Silverfish (萌萌放蠹虫)
+
 Updates the Silverfish with a blocky, and 20% cuter design!
 > 重新设计蠹虫外观，使其更加符合方块风格，同时可爱度又提升了 20%！
 
