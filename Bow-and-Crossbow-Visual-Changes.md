@@ -1,5 +1,4 @@
-SUMMARY (概要)
--
+# SUMMARY (概要)
 
 Bow and Crossbow Visual Changes (弓弩视角调整)
 
@@ -13,8 +12,7 @@ Planet Minecraft: https://www.planetminecraft.com/texture-pack/bow-and-crossbow-
 
 ![Preview](https://cdn.modrinth.com/data/9dYSUK4X/images/78c89916bcd923db720830439a777dcafe4aa3c8.png)
 
-CONTENT LIST (内容列表)
--
+# CONTENT LIST (内容列表)
 
 <details>
 <summary>English </summary>
@@ -40,8 +38,7 @@ There are 2 split packs can be used in combination or individually with early ve
 
 
 
-COMPATIBILITY (兼容性)
--
+# COMPATIBILITY (兼容性)
 
 <details>
 <summary>English </summary>
@@ -83,8 +80,8 @@ Resource packs that only replace textures (without modifying the same item model
 
 
 
-LINCENSE (许可协议)
--
+# LINCENSE (许可协议)
+
 [CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LINCENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE)#cc-by-nc-sa-40)
 
 Effective Date: 2026-06-23 (GMT+8)
