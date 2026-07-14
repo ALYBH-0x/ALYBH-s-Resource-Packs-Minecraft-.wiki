@@ -1,6 +1,8 @@
 INTRODUCTION (介绍)
 -
 
+
+
 <details>
 <summary>English </summary>
 
@@ -18,12 +20,14 @@ Also, **THESE RESOURCE PACKS ARE FREE! If you have paid for this resource pack, 
 
 </details>
 
+
+
 <details>
 <summary>中文（简体）</summary>
 
-欢迎访问！本wiki用于介绍资源包们的具体内容。目前支持两种语言。英文文本会直接显示，中文（简体）文本会以如下格式呈现。
+欢迎访问！本wiki用于介绍资源包们的具体内容。
 
-如果对记述内容的理解存在分歧，请以简体中文文本为准（许可证除外，请以英文为准）！
+目前支持两种语言。英文文本会直接显示，中文（简体）文本会以如下格式呈现。如果对记述内容的理解存在分歧，请以简体中文文本为准（许可证除外，请以英文为准）！
 
 如需下载或使用其中的资源包（感谢！），请注意各个资源包对应的内容使用规约或许可协议。注意：不要将其用于未被明确授权的用途。如果需要确认用途是否被授权或需要获取明确的书面授权，请联系作者。感谢您的配合、理解与支持。
 
@@ -31,11 +35,13 @@ Also, **THESE RESOURCE PACKS ARE FREE! If you have paid for this resource pack, 
 
 </details>
 
+
+
 INSTALLATION (安装说明)
 -
 
 <details>
-<summary>English</summary>
+<summary>English </summary>
 
 **Installation (Modrinth App)**
 
@@ -85,6 +91,7 @@ INSTALLATION (安装说明)
 - Some resource packs require additional mods or shaders for the intended visual effects.
 
 </details>
+
 
 
 <details>
@@ -139,13 +146,19 @@ INSTALLATION (安装说明)
 
 </details>
 
+
+
 RELATED LINKS (相关链接)
 -
-The following are official distribution channels and community accounts/pages verified by the author. Please use these links as your primary source for downloading resource packs, accessing related content, seeking support, asking questions, participating in community discussions, reporting issues, and sharing feedback or suggestions.  
-It is recommended that all resources be obtained through official project release channels. Unofficial mirrors and third-party packaged mirror files are not recommended, as the integrity and security of resources distributed via unofficial channels cannot be guaranteed.
-> 以下是一些经过作者认证的内容分发或社群交流用账号和页面的网页链接地址，请优先考虑从这些地方获取资源包和相关内容及咨询，或参与社群交流，问题反馈以及提供建议。建议所有资源通过官方项目发布渠道获取。不建议使用非官方镜像或第三方打包的镜像文件，因为无法保证这些渠道分发的资源完整性与安全性。
 
-**English:**  
+
+
+<details>
+<summary>English</summary>
+
+The following are official distribution channels and community accounts/pages verified by the author. Please use these links as your primary source for downloading resource packs, accessing related content, seeking support, asking questions, participating in community discussions, reporting issues, and sharing feedback or suggestions.
+
+It is recommended that all resources be obtained through official project release channels. Unofficial mirrors and third-party packaged mirror files are not recommended, as the integrity and security of resources distributed via unofficial channels cannot be guaranteed.
 
 	Issues Report \ Suggestions: https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/issues/new
 
@@ -162,9 +175,16 @@ It is recommended that all resources be obtained through official project releas
 		Ko-fi: https://ko-fi.com/alybh
 		AFDIAN: https://afdian.com/a/ALYBH
 
+</details>
 
 
-**中文（简体）：**  
+
+<details>
+<summary>中文（简体）</summary>
+
+以下是一些经过作者认证的内容分发或社群交流用账号和页面的网页链接地址，请优先考虑从这些地方获取资源包和相关内容及咨询，或参与社群交流，问题反馈以及提供建议。
+
+建议所有资源通过官方项目发布渠道获取。不建议使用非官方镜像或第三方打包的镜像文件，因为无法保证这些渠道分发的资源完整性与安全性。
 
 	问题反馈 \ 想法建议: https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/issues/new
 
@@ -180,3 +200,5 @@ It is recommended that all resources be obtained through official project releas
 	捐赠:
 		Ko-fi: https://ko-fi.com/alybh
 		爱发电: https://afdian.com/a/ALYBH
+
+</details>
