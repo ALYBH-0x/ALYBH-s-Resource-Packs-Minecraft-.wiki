@@ -114,5 +114,5 @@ LINCENSE (许可协议)
 -
 [CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LINCENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE)#custom-license-for-alybhs-resource-packs-minecraft)
 
-_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved)._
-> _在 2026-06-23 (GMT+8) 之前，本作品以 ARR（保留所有权利）发布。_  
+_Versions of this Work released before June 23, 2026 (GMT+8) are licensed under All Rights Reserved (ARR). Versions released on or after that date are licensed under the Custom License unless otherwise stated._
+> _2026 年 6 月 23 日之前发布的版本采用 "保留所有权利"（ARR）；该日期及之后发布的版本采用 Custom License（除非另有说明）。_  
