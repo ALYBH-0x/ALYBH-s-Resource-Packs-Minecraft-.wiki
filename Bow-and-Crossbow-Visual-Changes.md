@@ -12,18 +12,37 @@ Planet Minecraft: https://www.planetminecraft.com/texture-pack/bow-and-crossbow-
 
 CONTENT LIST (内容列表)
 -
+
+<details>
+<summary>English </summary>
+
 [[1.14+]Bow and Crossbow Visual Changes](https://modrinth.com/project/9dYSUK4X)  
 There are 2 split packs can be used in combination or individually with early versions support：
 - [[1.8+]Horizontal Bow](https://modrinth.com/project/HzjoCRJ2)  
 - [[1.14+]Vertical Crossbow](https://modrinth.com/project/xOoZ5LQr)  
 
-> [[1.14+] 弓与弩视觉调整（Bow and Crossbow Visual Changes）](https://modrinth.com/project/9dYSUK4X)  
-> 此外，还提供了两个可单独使用或组合使用的拆分资源包，并支持更早的游戏版本：
-> - [[1.8+] 水平弓（Horizontal Bow）](https://modrinth.com/project/HzjoCRJ2)
-> - [[1.14+] 垂直弩（Vertical Crossbow）](https://modrinth.com/project/xOoZ5LQr)
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+[[1.14+] 弓与弩视觉调整（Bow and Crossbow Visual Changes）](https://modrinth.com/project/9dYSUK4X)  
+此外，还提供了两个可单独使用或组合使用的拆分资源包，并支持更早的游戏版本：
+- [[1.8+] 水平弓（Horizontal Bow）](https://modrinth.com/project/HzjoCRJ2)
+- [[1.14+] 垂直弩（Vertical Crossbow）](https://modrinth.com/project/xOoZ5LQr)
+
+</details>
+
+
 
 COMPATIBILITY (兼容性)
 -
+
+<details>
+<summary>English </summary>
+
 The original **Bow and Crossbow Visual Changes** pack is designed for **Minecraft: Java Edition 1.14 and later**.  
 For earlier versions or individual support, the project is split into two standalone packs:
 - **Horizontal Bow** supports **Minecraft: Java Edition 1.8+**.  
@@ -36,16 +55,30 @@ This resource pack achieves its visual changes by replacing the corresponding it
 On Minecraft: Java Edition 1.8, the resource pack uses the legacy item model format. As a result, the visual appearance may differ slightly from newer versions.
 
 Resource packs that only replace textures (without modifying the same item models) are generally fully compatible and can be used alongside this pack without affecting the intended visual appearance.
-> 原版 **Bow and Crossbow Visual Changes** 资源包适用于 **《Minecraft》Java 版 1.14 及以上版本**。  
-> 对于更早的游戏版本和单独选择，该项目拆分为两个可独立使用的资源包：
-> - **Horizontal Bow** 支持 **《Minecraft》Java 版 1.8 及以上版本**。  
-> - **Vertical Crossbow** 支持 **《Minecraft》Java 版 1.14 及以上版本**。 
- 
-> 在 **《Minecraft》Java 版 1.14 及以上版本**中，这两个拆分资源包彼此完全兼容，可同时启用，以实现与完整资源包基本相同的效果。
 
-> 本资源包通过替换对应的**物品模型（Item Models）**实现视觉效果，因此会占用相应的物品模型文件，可能与其他修改相同物品模型的资源包不兼容。  
-> 在 **《Minecraft》Java 版 1.8** 中，本资源包采用旧版物品模型格式，因此视觉效果与较新版本相比会存在轻微差异。  
-> 仅修改**纹理（Textures）**、而不修改相同物品模型的资源包通常与本资源包完全兼容，可同时使用，而不会影响预期的视觉效果。
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+原版 **Bow and Crossbow Visual Changes** 资源包适用于 **《Minecraft》Java 版 1.14 及以上版本**。  
+对于更早的游戏版本和单独选择，该项目拆分为两个可独立使用的资源包：
+- **Horizontal Bow** 支持 **《Minecraft》Java 版 1.8 及以上版本**。  
+- **Vertical Crossbow** 支持 **《Minecraft》Java 版 1.14 及以上版本**。 
+ 
+在 **《Minecraft》Java 版 1.14 及以上版本**中，这两个拆分资源包彼此完全兼容，可同时启用，以实现与完整资源包基本相同的效果。
+
+本资源包通过替换对应的**物品模型（Item Models）**实现视觉效果，因此会占用相应的物品模型文件，可能与其他修改相同物品模型的资源包不兼容。
+
+在 **《Minecraft》Java 版 1.8** 中，本资源包采用旧版物品模型格式，因此视觉效果与较新版本相比会存在轻微差异。
+
+仅修改**纹理（Textures）**、而不修改相同物品模型的资源包通常与本资源包完全兼容，可同时使用，而不会影响预期的视觉效果。
+
+</details>
+
+
 
 LINCENSE (许可协议)
 -
