@@ -1,18 +1,35 @@
 INTRODUCTION (介绍)
 -
+
+<details>
+<summary>English </summary>
+
 **Welcome!**  
-This wiki provides detailed information about the contents of the resource packs.  
+This wiki provides detailed information about the contents of the resource packs.
+
 Currently, it supports two languages. English content is displayed normally, while Simplified Chinese content is presented in the format shown below.
 In the event of any discrepancy or ambiguity in the documentation, the Simplified Chinese version shall take precedence **(except for the license, for which the English version prevails)**.
-> 欢迎访问！本wiki用于介绍资源包们的具体内容。目前支持两种语言。英文文本会直接显示，中文（简体）文本会以如下格式呈现。  
-> 如果对记述内容的理解存在分歧，请以简体中文文本为准（许可证除外，请以英文为准）！
 
 If you wish to download or use any of the resource packs (Thank you!), please make sure to review and comply with the applicable terms of use or license for each pack.  
 Please do not use any resource pack for purposes that have not been explicitly authorized. If you are unsure whether your intended use is permitted, or if you require explicit written permission, please contact the author.  
 Thank you for your cooperation, understanding, and support.  
+
 Also, **THESE RESOURCE PACKS ARE FREE! If you have paid for this resource pack, please note that you may have been deceived.**
-> 如需下载或使用其中的资源包（感谢！），请注意各个资源包对应的内容使用规约或许可协议。注意：不要将其用于未被明确授权的用途。如果需要确认用途是否被授权或需要获取明确的书面授权，请联系作者。感谢您的配合、理解与支持。  
-> **此外，这些资源包是免费的！如果你曾为这些资源包付款，请注意你可能已上当受骗。**
+
+</details>
+
+<details>
+<summary>中文（简体）</summary>
+
+欢迎访问！本wiki用于介绍资源包们的具体内容。目前支持两种语言。英文文本会直接显示，中文（简体）文本会以如下格式呈现。
+
+如果对记述内容的理解存在分歧，请以简体中文文本为准（许可证除外，请以英文为准）！
+
+如需下载或使用其中的资源包（感谢！），请注意各个资源包对应的内容使用规约或许可协议。注意：不要将其用于未被明确授权的用途。如果需要确认用途是否被授权或需要获取明确的书面授权，请联系作者。感谢您的配合、理解与支持。
+
+**此外，这些资源包是免费的！如果你曾为这些资源包付款，请注意你可能已上当受骗。**
+
+</details>
 
 INSTALLATION (安装说明)
 -
