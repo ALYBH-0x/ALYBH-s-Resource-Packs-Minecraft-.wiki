@@ -1,5 +1,5 @@
-LINCENSE (许可协议)
--
+# LINCENSE (许可协议)
+
 By default, resource packs in this collection are licensed under one of the two licenses listed below. The applicable license for each resource pack or version is specified in its accompanying documentation.
 
 Unless otherwise stated, any resource pack that does not explicitly specify one of these licenses, as well as any version released before the corresponding license took effect, should be considered **All Rights Reserved**.
