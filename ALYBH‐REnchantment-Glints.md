@@ -200,8 +200,8 @@ All effects are implemented entirely through resource packs, with no changes to 
 
 
 
-COMPATIBILITY (兼容性)
--
+# COMPATIBILITY (兼容性)
+
 Compatible with Minecraft: Java Edition 1.15 and later.  
 A small number of resource packs may also work on other game versions, but with reduced visual fidelity (see below for details).
 > 适用于《Minecraft》Java 版 1.15 及以上的版本。少部分资源包也能兼容其他游戏版本，但效果欠佳（详见下文细节）。
