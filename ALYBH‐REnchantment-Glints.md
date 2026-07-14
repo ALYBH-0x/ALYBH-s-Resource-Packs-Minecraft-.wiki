@@ -196,6 +196,7 @@ A small number of resource packs may also work on other game versions, but with 
 <details>
 
 <summary>Details (English) </summary>
+
 On older versions of Minecraft: Java Edition and on Minecraft: Bedrock Edition, resource packs in this collection can still be loaded, but their visual effects are degraded. Only a few color substitutions—most notably blue → purple → red—can produce results that are reasonably close to the intended appearance.
 
 This limitation cannot be resolved simply by modifying the texture files, as these versions use a fundamentally different enchantment glint rendering pipeline. Achieving comparable results on those versions generally requires the use of mods, shader modifications, or changes to the game's internal files.
@@ -215,6 +216,7 @@ Due to changes in how the game renders the glint, the visual effects of these re
 <details>
 
 <summary>细节 (简体中文) </summary>
+
 在较低版本的《Minecraft》Java 版以及《Minecraft》基岩版中，本系列资源包虽然可以正常加载，但视觉效果会有所受损，仅有少数情况下能够实现较为符合预期的颜色替换效果（例如蓝色 -> 紫色 -> 红色之间的换色）。
 
 这一问题无法仅通过修改资源包中的纹理文件解决，因为这些版本采用了与支持版本不同的光效渲染逻辑。如需在这些版本中获得类似效果，通常需要借助模组、修改着色器或修改游戏内部文件等方式实现。
