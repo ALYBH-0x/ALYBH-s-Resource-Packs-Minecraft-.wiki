@@ -97,6 +97,8 @@ When a Silverfish spawns from one of the following blocks, its appearance is sel
 
 ---
 
+## Special Variants (特殊生成变种)
+
 <details>
 <summary>Spoiler Warning (剧透警告)</summary>
 
