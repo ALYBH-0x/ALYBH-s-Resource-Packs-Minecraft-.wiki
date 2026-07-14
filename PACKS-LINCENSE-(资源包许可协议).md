@@ -16,7 +16,7 @@ In addition, when using these resource packs with **Minecraft**, users are respo
 
 
 
-### CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)
+## CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)
 
 https://gist.github.com/ALYBH-0x/a667b02872c9e47b908ecd84cea759fb 
 
@@ -173,7 +173,7 @@ CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)
 
 
 
-### CC BY-NC-SA 4.0
+## CC BY-NC-SA 4.0
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 
