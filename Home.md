@@ -1,5 +1,4 @@
-INTRODUCTION (介绍)
--
+# INTRODUCTION (介绍)
 
 <details>
 <summary>English </summary>
@@ -37,8 +36,7 @@ Also, **THESE RESOURCE PACKS ARE FREE! If you have paid for this resource pack, 
 
 
 
-INSTALLATION (安装说明)
--
+# INSTALLATION (安装说明)
 
 <details>
 <summary>English </summary>
@@ -148,8 +146,7 @@ INSTALLATION (安装说明)
 
 
 
-RELATED LINKS (相关链接)
--
+# RELATED LINKS (相关链接)
 
 
 
