@@ -191,18 +191,12 @@ Compatible with Minecraft: Java Edition 1.15 and later.
 A small number of resource packs may also work on other game versions, but with reduced visual fidelity (see below for details).
 > 适用于《Minecraft》Java 版 1.15 及以上的版本。少部分资源包也能兼容其他游戏版本，但效果欠佳（详见下文细节）。
 
+
+
 <details>
 
 <summary>Details (English) </summary>
 On older versions of Minecraft: Java Edition and on Minecraft: Bedrock Edition, resource packs in this collection can still be loaded, but their visual effects are degraded. Only a few color substitutions—most notably blue → purple → red—can produce results that are reasonably close to the intended appearance.
-
-This limitation cannot be resolved simply by modifying the texture files, as these versions use a fundamentally different enchantment glint rendering pipeline. Achieving comparable results on those versions generally requires the use of mods, shader modifications, or changes to the game's internal files.
-
-When these resource packs are used directly on unsupported versions, the recoloring effect is significantly weakened and the intended texture patterns can no longer be rendered correctly. In practice, only transitions between blue, purple, and red preserve the desired appearance reasonably well. Using other colors, or drawing detailed patterns on the texture, will usually produce results that are barely noticeable or significantly different from the intended design.
-
-This is because, in these versions, the enchantment glint color is determined by the game's internal rendering pipeline and is fixed to a purple tint. Instead of being rendered directly as an image, the glint texture is used as a color multiplier during the blending process. Its RGB channels only influence the intensity of each color channel in the final output, rather than defining the final colors themselves. As a result, the original colors and fine details of the texture cannot be faithfully reproduced. Since the fixed glint color consists primarily of red and blue with only a very small amount of green, blue, purple, and red are preserved relatively well, while colors such as green, yellow, and cyan suffer from noticeable color shifts and brightness loss.
-
-Additionally, Minecraft: Bedrock Edition applies further sampling to the enchantment glint during rendering, making fine texture details more prone to blurring or pixelation and further reducing the visibility of custom patterns.On older versions of Minecraft: Java Edition and on Minecraft: Bedrock Edition, resource packs in this collection can still be loaded, but their visual effects are degraded. Only a few color substitutions—most notably blue → purple → red—can produce results that are reasonably close to the intended appearance.
 
 This limitation cannot be resolved simply by modifying the texture files, as these versions use a fundamentally different enchantment glint rendering pipeline. Achieving comparable results on those versions generally requires the use of mods, shader modifications, or changes to the game's internal files.
 
@@ -216,10 +210,12 @@ Due to changes in how the game renders the glint, the visual effects of these re
 
 </details>
 
+
+
 <details>
 
 <summary>细节 (简体中文) </summary>
-> 在较低版本的《Minecraft》Java 版以及《Minecraft》基岩版中，本系列资源包虽然可以正常加载，但视觉效果会有所受损，仅有少数情况下能够实现较为符合预期的颜色替换效果（例如蓝色 -> 紫色 -> 红色之间的换色）。
+在较低版本的《Minecraft》Java 版以及《Minecraft》基岩版中，本系列资源包虽然可以正常加载，但视觉效果会有所受损，仅有少数情况下能够实现较为符合预期的颜色替换效果（例如蓝色 -> 紫色 -> 红色之间的换色）。
 
 这一问题无法仅通过修改资源包中的纹理文件解决，因为这些版本采用了与支持版本不同的光效渲染逻辑。如需在这些版本中获得类似效果，通常需要借助模组、修改着色器或修改游戏内部文件等方式实现。
 
@@ -232,6 +228,8 @@ Due to changes in how the game renders the glint, the visual effects of these re
 由于游戏对光效效果的调整，该资源包的视觉效果会在 1.19.4 以下的版本出现部分差异。在游戏版本 1.19.4 及以上，可以通过修改游戏内的辅助功能设置来进一步自定义游戏内显示的光效强度以及动画速度，这同样也会适用于此类资源包。
 
 </details>
+
+
 
 LINCENSE (许可协议)
 -
