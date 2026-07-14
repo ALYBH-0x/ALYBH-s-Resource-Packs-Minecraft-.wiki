@@ -12,6 +12,30 @@ Planet Minecraft: https://www.planetminecraft.com/texture-pack/alybh-re-enchant-
 
 ![Glint Preview](https://cdn.modrinth.com/data/RI5AZp2a/images/912687a50c93e19fec965b649e6972184d6167d0_350.webp)
 
+# INTRODUCTION (介绍)
+
+<details>
+<summary>English </summary>
+
+This resource pack series refreshes Minecraft's glint by replacing the original glint textures, delivering a fresh visual experience while preserving the vanilla-like aesthetic, all without requiring any mods. In addition to the default effect, the collection includes a variety of alternative glint styles, allowing you to customize the appearance to suit your personal preference.
+
+All effects are implemented entirely through resource packs, with no changes to the game's mechanics. Easy to install and highly compatible, these resource packs serve as a seamless visual enhancement to the vanilla enchantment glint, giving enchanted items and equipment a more vibrant, dynamic, and visually appealing appearance.
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+本资源包系列通过替换游戏内的光效（Glint）纹理，为《Minecraft》带来焕然一新又不失原版风格的光效，无需安装任何模组即可直接使用。此外，本资源包还提供了多种不同风格的光效替代方案，方便玩家根据个人喜好自由搭配，打造更加个性化的视觉体验。
+
+所有效果均基于资源包实现，不会修改游戏机制，安装简单、兼容性良好，可作为原版光效的美化替换，为装备、物品等带来更加鲜艳、生动且富有层次感的视觉表现。
+
+</details>
+
+
+
 # CONTENT LIST (内容列表)
 
 The download links are listed below. Expand the section and click the corresponding text to open the release page for the selected resource pack.
@@ -173,28 +197,6 @@ The download links are listed below. Expand the section and click the correspond
 |   068   | [绿色电路走线](https://modrinth.com/project/iWEFjcde) | - |
 |   069   | [青色电路走线](https://modrinth.com/project/K2L1pjfW) | - |
 |   070   | [绿色反相电路走线](https://modrinth.com/project/fB17DfrL) | - |
-
-</details>
-
-# INTRODUCTION (介绍)
-
-<details>
-<summary>English </summary>
-
-This resource pack series refreshes Minecraft's glint by replacing the original glint textures, delivering a fresh visual experience while preserving the vanilla-like aesthetic, all without requiring any mods. In addition to the default effect, the collection includes a variety of alternative glint styles, allowing you to customize the appearance to suit your personal preference.
-
-All effects are implemented entirely through resource packs, with no changes to the game's mechanics. Easy to install and highly compatible, these resource packs serve as a seamless visual enhancement to the vanilla enchantment glint, giving enchanted items and equipment a more vibrant, dynamic, and visually appealing appearance.
-
-</details>
-
-
-
-<details>
-<summary>中文（简体）</summary>
-
-本资源包系列通过替换游戏内的光效（Glint）纹理，为《Minecraft》带来焕然一新又不失原版风格的光效，无需安装任何模组即可直接使用。此外，本资源包还提供了多种不同风格的光效替代方案，方便玩家根据个人喜好自由搭配，打造更加个性化的视觉体验。
-
-所有效果均基于资源包实现，不会修改游戏机制，安装简单、兼容性良好，可作为原版光效的美化替换，为装备、物品等带来更加鲜艳、生动且富有层次感的视觉表现。
 
 </details>
 
