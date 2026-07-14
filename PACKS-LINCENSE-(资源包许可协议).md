@@ -83,6 +83,12 @@ Similarly:
 
 ---
 
+**Minecraft Statement**
+
+When using these resource packs in Minecraft, **Users are responsible for complying with Minecraft's EULA and Terms of Service. Nothing in this license shall be construed as waiving or limiting any rights held by Mojang Studios or Microsoft.** The Work is not an official Minecraft product, not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios. Nothing in this license shall be construed to grant any trademark right in the name "Minecraft", "Mojang Studios" or "Microsoft" to the licensee.
+
+---
+
 **Need Additional Permissions?**
 
 If your intended use is not expressly permitted by the License, please contact the Author to obtain Written Authorization.
@@ -149,6 +155,13 @@ CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)
 
 - 在视频、直播、截图或图文中展示资源包，**不视为分发资源包原始文件**。
 - 添加字幕、裁切画面、调整色彩、修正音频等一般后期处理，**不属于许可证定义的 Material Editing（实质性编辑）**。
+
+---
+
+**Minecraft声明**
+
+在《Minecraft》中使用这些资源包时，**用户有责任遵守 Minecraft 的 EULA 和 Terms of Service。本许可证中的任何内容均不得解释为放弃或限制 Mojang Studios 或 Microsoft 所享有的任何权利。**    
+本作品不是 Minecraft 官方产品，也未获得 Mojang Studios 或 Microsoft 的认可或隶属关系。Minecraft 是 Mojang Studios 的商标。本许可中的任何内容均不得解释为授予使用 "Minecraft"、"Mojang Studios" 或 "Microsoft" 名称的任何商标权。
 
 ---
 
