@@ -1,5 +1,7 @@
 SUMMARY (概要)
 -
+ALYBH‐REnchantment Glints (ALY式‐附魔光效)
+
 A resource pack series for changing Glint effects.
 Contains dozens of colors/styles, of course of your choice!
 Compatible with Minecraft Java Edition versions 1.15+!
@@ -185,11 +187,11 @@ COMPATIBILITY (兼容性)
 -
 Compatible with Minecraft: Java Edition 1.15 and later.  
 A small number of resource packs may also work on other game versions, but with reduced visual fidelity (see below for details).
-> 适用于《Minecraft》Java 版 1.15 及以上的版本。少部分资源包也能兼容其他游戏版本，但效果欠佳（详见下文）。
+> 适用于《Minecraft》Java 版 1.15 及以上的版本。少部分资源包也能兼容其他游戏版本，但效果欠佳（详见下文细节）。
 
 <details>
 
-<summary>Details (技术细节) </summary>
+<summary>Details (English) </summary>
 On older versions of Minecraft: Java Edition and on Minecraft: Bedrock Edition, resource packs in this collection can still be loaded, but their visual effects are degraded. Only a few color substitutions—most notably blue → purple → red—can produce results that are reasonably close to the intended appearance.
 
 This limitation cannot be resolved simply by modifying the texture files, as these versions use a fundamentally different enchantment glint rendering pipeline. Achieving comparable results on those versions generally requires the use of mods, shader modifications, or changes to the game's internal files.
@@ -207,62 +209,21 @@ When these resource packs are used directly on unsupported versions, the recolor
 This is because, in these versions, the enchantment glint color is determined by the game's internal rendering pipeline and is fixed to a purple tint. Instead of being rendered directly as an image, the glint texture is used as a color multiplier during the blending process. Its RGB channels only influence the intensity of each color channel in the final output, rather than defining the final colors themselves. As a result, the original colors and fine details of the texture cannot be faithfully reproduced. Since the fixed glint color consists primarily of red and blue with only a very small amount of green, blue, purple, and red are preserved relatively well, while colors such as green, yellow, and cyan suffer from noticeable color shifts and brightness loss.
 
 Additionally, Minecraft: Bedrock Edition applies further sampling to the enchantment glint during rendering, making fine texture details more prone to blurring or pixelation and further reducing the visibility of custom patterns.
+
+Due to changes in how the game renders the glint, the visual effects of these resource packs may vary slightly in Minecraft versions before 1.19.4. In Minecraft 1.19.4 and later, you can further customize the glint's intensity and animation speed through the in-game Accessibility settings, and these settings also affect this resource pack series.
+
+</details>
+
+<details>
+
+<summary>细节 (简体中文) </summary>
 > 在较低版本的《Minecraft》Java 版以及《Minecraft》基岩版中，本系列资源包虽然可以正常加载，但视觉效果会有所受损，仅有少数情况下能够实现较为符合预期的颜色替换效果（例如蓝色 -> 紫色 -> 红色之间的换色）。这一问题无法仅通过修改资源包中的纹理文件解决，因为这些版本采用了与支持版本不同的光效渲染逻辑。如需在这些版本中获得类似效果，通常需要借助模组、修改着色器或修改游戏内部文件等方式实现。直接在这些版本中使用此类资源包时，光效的换色效果会明显减弱，难以达到预期，而绘制在纹理上的图案也无法正常显示。实际上，仅蓝色、紫色与红色之间的颜色替换能够较好地保留效果；若使用其他颜色，或在纹理中绘制复杂图案，则最终呈现的效果往往不明显，甚至与预期完全不符。这是因为这些版本中的光效颜色由游戏内部渲染管线决定，为固定的紫色。光效纹理不会像支持的版本那样直接作为最终显示的图像，而是作为颜色乘数参与颜色混合，其 RGB 通道仅用于影响各颜色通道的最终强度，因此无法完整表达纹理本身的颜色和细节。由于该固定紫色主要由红色与蓝色组成，仅包含极少量绿色，因此蓝色、紫色与红色能够相对较好地保留，而绿色、黄色、青色等其他颜色则会发生明显偏色或亮度损失。  
 此外，《Minecraft》基岩版的附魔光效渲染流程还会对最终的光效纹理进行进一步的采样处理，使纹理细节更容易出现模糊或像素化现象，因此图案的表现效果会进一步下降。
 
-</details>
+由于游戏对光效效果的调整，该资源包的视觉效果会在 1.19.4 以下的版本出现部分差异。在游戏版本 1.19.4 及以上，可以通过修改游戏内的辅助功能设置来进一步自定义游戏内显示的光效强度以及动画速度，这同样也会适用于此类资源包。
 
-Due to changes in how the game renders the glint, the visual effects of these resource packs may vary slightly in Minecraft versions before 1.19.4. In Minecraft 1.19.4 and later, you can further customize the glint's intensity and animation speed through the in-game Accessibility settings, and these settings also affect this resource pack series.
-> 由于游戏对光效效果的调整，该资源包的视觉效果会在 1.19.4 以下的版本出现部分差异。在游戏版本 1.19.4 及以上，可以通过修改游戏内的辅助功能设置来进一步自定义游戏内显示的光效强度以及动画速度，这同样也会适用于此类资源包。
+</details>
 
 LINCENSE (许可协议)
 -
-
-<details>
-
-<summary>CC-BY-NC-SA 4.0 (English)</summary>
-
-CC-BY-NC-SA 4.0  
-Effective Date: 2026-06-23 (GMT+8)  
-Full license: https://creativecommons.org/licenses/by-nc-sa/4.0/  
-
-All official releases of this Work, regardless of their original publication date, are licensed under CC BY-NC-SA 4.0 as of June 23, 2026 (GMT+8).    
-
-You are free to use, modify and share this Work, provided that you attribute the original author (preferably with a source link), refrain from any commercial use, and distribute any derivative works you create under the identical license terms.  
-
-**Users are responsible for complying with Minecraft's EULA and Terms of Service. Nothing in this license shall be construed as waiving or limiting any rights held by Mojang Studios or Microsoft.** The Work is not an official Minecraft product, not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios. Nothing in this license shall be construed to grant any trademark right in the name "Minecraft", "Mojang Studios" or "Microsoft" to the licensee.
-
-The Author reserves the right to waive legal action against compliant commercial derivative works such as individual creators' reviews, gameplay demonstrations and tutorial content. The Author will pursue full legal liability against institutional commercial exploitation, bulk repackaging, resale of the original Work or its derivative materials, and any other form of unauthorized resource arbitrage.  
-It is recommended that all resources be obtained through official project release channels. Unofficial mirrors and third-party packaged mirror files are not recommended, as the integrity and security of resources distributed via unofficial channels cannot be guaranteed.  
-For commercial use or any other authorization not covered under this Agreement, please contact the Author.   
-
-_Prior to 2026-06-23 (GMT+8), this work was published under ARR (All Rights Reserved).
-In the event of any inconsistency between the English version and any translated version of this license statement, the English version shall prevail._    
-</details>
-
-<details>
-
-<summary>CC-BY-NC-SA 4.0 (简体中文)</summary>
-
-CC-BY-NC-SA 4.0  
-生效日期：2026-06-23 (GMT+8)  
-完整许可协议：https://creativecommons.org/licenses/by-nc-sa/4.0/  
-
-自2026年6月23日（GMT+8）起，本作品的所有官方发布版本，无论其最初发布日期为何，均采用 CC BY-NC-SA 4.0 许可。
-
-你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。
-
-**用户有责任遵守 Minecraft 的 EULA 和 Terms of Service。本许可证不会影响 Mojang 或 Microsoft 的任何权利。**    
-本作品不是 Minecraft 官方产品，也未获得 Mojang Studios 或 Microsoft 的认可或隶属关系。Minecraft 是 Mojang Studios 的商标。本许可中的任何内容均不得解释为授予使用 "Minecraft"、"Mojang Studios" 或 "Microsoft" 名称的任何商标权。
-
-作者保留对符合条件的商业衍生作品（例如个人创作者的评测、游戏演示和教程内容）免于追究法律责任的权利。  
-但作者将对以下行为追究全部法律责任：机构性商业利用、批量重新打包、转售原作品或其衍生材料，以及任何其他形式的未经授权的资源套利行为。
-
-建议所有资源通过官方项目发布渠道获取。不建议使用非官方镜像或第三方打包的镜像文件，因为无法保证这些渠道分发的资源完整性与安全性。  
-
-如需商业使用或任何本协议未涵盖的其他授权，请联系作者。  
-
-_2026-06-23 之前：本作品以 ARR（All Rights Reserved，版权所有）方式发布。
-如英文版本与任何翻译版本之间存在不一致，以英文版本为准。_
-
-</details>
+[CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LINCENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE)#cc-by-nc-sa-40)
