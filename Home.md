@@ -160,6 +160,7 @@ The following are official distribution channels and community accounts/pages ve
 
 It is recommended that all resources be obtained through official project release channels. Unofficial mirrors and third-party packaged mirror files are not recommended, as the integrity and security of resources distributed via unofficial channels cannot be guaranteed.
 
+   ```text
 	Issues Report \ Suggestions: https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/issues/new
 
 	Content:
@@ -174,6 +175,7 @@ It is recommended that all resources be obtained through official project releas
 	Donation:
 		Ko-fi: https://ko-fi.com/alybh
 		AFDIAN: https://afdian.com/a/ALYBH
+   ```
 
 </details>
 
@@ -186,6 +188,7 @@ It is recommended that all resources be obtained through official project releas
 
 建议所有资源通过官方项目发布渠道获取。不建议使用非官方镜像或第三方打包的镜像文件，因为无法保证这些渠道分发的资源完整性与安全性。
 
+   ```text
 	问题反馈 \ 想法建议: https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/issues/new
 
 	内容:
@@ -200,5 +203,6 @@ It is recommended that all resources be obtained through official project releas
 	捐赠:
 		Ko-fi: https://ko-fi.com/alybh
 		爱发电: https://afdian.com/a/ALYBH
+   ```
 
 </details>
