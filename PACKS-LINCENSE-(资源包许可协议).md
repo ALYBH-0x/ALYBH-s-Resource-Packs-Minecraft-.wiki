@@ -98,7 +98,7 @@ If your intended use is not expressly permitted by the License, please contact t
 
 
 <details>
-<summary>许可证——快速参考 (简体中文)</summary>
+<summary>自定义许可证——快速参考 (简体中文)</summary>
 
 CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)  
 完整许可协议：Full license: https://gist.github.com/ALYBH-0x/a667b02872c9e47b908ecd84cea759fb  
