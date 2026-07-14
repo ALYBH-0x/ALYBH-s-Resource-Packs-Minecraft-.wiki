@@ -62,7 +62,7 @@ Most variants are selected automatically according to the block they spawn from,
 
 ---
 
-**Natural Variants (常规生成变种)**
+## Natural Variants (常规生成变种)
 
 When a Silverfish spawns from one of the following blocks, its appearance is selected according to the distributions below. You can also force a specific variant by renaming the Silverfish to the corresponding spawn block ID.
 
