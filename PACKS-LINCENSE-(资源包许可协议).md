@@ -133,6 +133,7 @@ CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)
 推荐格式：
 
 > "资源包名称" by 作者名称 \| Source: 官方发布链接
+
 对于直播等持续发布内容，一般可将署名放置于直播标题、简介、固定评论等持续可见的位置。
 
 ---
@@ -202,6 +203,8 @@ Suggested format:
 
 > "Title" by Author Name \| Source: Official Source URL
 
+All modified or derivative versions must retain a complete attribution chain, ensuring that users can identify who made each subsequent modification to the Work.
+
 For livestreams or other Continuously Distributed Content, attribution displayed once in a persistent location (such as the stream title, description, or pinned message) is generally sufficient.
 
 ---
@@ -252,6 +255,8 @@ CC-BY-NC-SA 4.0
 推荐格式：
 
 > "资源包名称" by 作者名称 \| 来源: 官方发布链接
+
+所有衍生修改版本，必须保留完整署名链，告知使用者 “这份作品经过谁二次修改”。
 
 对于直播等持续发布内容，一般可将署名放置于直播标题、简介、固定评论等持续可见的位置。
 
