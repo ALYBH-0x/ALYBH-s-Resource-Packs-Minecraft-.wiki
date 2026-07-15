@@ -57,6 +57,7 @@ Public demonstrations (including videos, livestreams, screenshots, articles, etc
 Suggested format:
 
 > "Title" by Author Name \| Source: Official Source URL
+
 For livestreams or other Continuously Distributed Content, attribution displayed once in a persistent location (such as the stream title, description, or pinned message) is generally sufficient.
 
 ---
@@ -193,6 +194,18 @@ You are free to use, modify and share this Work, provided that you attribute the
 
 ---
 
+**Attribution**
+
+Public demonstrations (including videos, livestreams, screenshots, articles, etc.) must include attribution.
+
+Suggested format:
+
+> "Title" by Author Name \| Source: Official Source URL
+
+For livestreams or other Continuously Distributed Content, attribution displayed once in a persistent location (such as the stream title, description, or pinned message) is generally sufficient.
+
+---
+
 **Minecraft Statement**
 
 When using these resource packs in Minecraft, **Users are responsible for complying with Minecraft's EULA and Terms of Service. Nothing in this license shall be construed as waiving or limiting any rights held by Mojang Studios or Microsoft.** The Work is not an official Minecraft product, not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios. Nothing in this license shall be construed to grant any trademark right in the name "Minecraft", "Mojang Studios" or "Microsoft" to the licensee.
@@ -231,6 +244,16 @@ CC-BY-NC-SA 4.0
 **一句话概括**
 
 你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。
+
+---
+
+**署名要求**
+
+推荐格式：
+
+> "资源包名称" by 作者名称 \| 来源: 官方发布链接
+
+对于直播等持续发布内容，一般可将署名放置于直播标题、简介、固定评论等持续可见的位置。
 
 ---
 
