@@ -191,7 +191,7 @@ Full license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 **One-Sentence Summary**
 
-You are free to use, modify and share this Work, provided that you attribute the original author (preferably with a source link), refrain from any commercial use, and distribute any derivative works you create under the identical license terms.  
+> You are free to use, modify and share this Work, provided that you attribute the original author (preferably with a source link), refrain from any commercial use, and distribute any derivative works you create under the identical license terms.  
 
 ---
 
@@ -246,7 +246,7 @@ CC-BY-NC-SA 4.0
 
 **一句话概括**
 
-你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。
+> 你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。
 
 ---
 
