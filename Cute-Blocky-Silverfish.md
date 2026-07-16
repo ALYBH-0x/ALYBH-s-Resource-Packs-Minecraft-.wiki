@@ -18,7 +18,7 @@ Planet Minecraft: https://www.planetminecraft.com/texture-pack/cute-blocky-silve
 This lightweight resource pack gives the Silverfish mob a fresh, blocky makeover.
 It visually changes Silverfish with a blocky aesthetic (like an Endermite) that blends naturally into vanilla Minecraft while staying instantly recognizable. Ideal for players who want a cozier, friendlier bugs without touching any mods or game mechanics.
 
-This pack includes two Silverfish Spawn Egg variants: **model replacement** and **texture replacement**. For texture-only, just locate and remove the model files in the pack. Paired with the [Entity Texture Features](https://modrinth.com/project/BVzZfTc1), [CIT Resewn](https://modrinth.com/project/otVJckYQ) or [OptiFine](https://optifine.net/) mod, silverfish can be given more unique appearances corresponding to the specific names or specific blocks they spawn in.
+This pack includes two Silverfish Spawn Egg variants: **model replacement** and **texture replacement**. For texture-only, just locate and remove the model files in the pack. Paired with the [Entity Texture Features](https://modrinth.com/project/BVzZfTc1), [CIT Resewn](https://modrinth.com/project/otVJckYQ) or [OptiFine](https://optifine.net/) mod, silverfish can be given more unique appearances corresponding to the **specific names** or **specific blocks they spawn in**.
 
 </details>
 
@@ -27,7 +27,7 @@ This pack includes two Silverfish Spawn Egg variants: **model replacement** and 
 <details>
 <summary>中文（简体）</summary>
 
-这款轻量级资源包为蠹虫（Silverfish）带来了全新的方块化外观。它将蠹虫重新设计为类似于末影螨（Endermite）的方块风格，在保留原版《Minecraft》美术风格的同时，依然能够让玩家一眼辨认出它的身份。对于希望让这些小虫子看起来更加亲切、可爱，又不想安装任何模组或修改游戏机制的玩家来说，这是一个简单而自然的视觉美化选择。
+这款轻量级资源包为蠹虫（Silverfish）带来了全新的方块化外观。它将蠹虫重新设计为类似于末影螨（Endermite）的方块风格，在保留原版《Minecraft》风格的同时，依然能够让玩家一眼辨认出它的身份。对于希望让这些小虫子看起来更加亲切、可爱，又不想安装任何模组或修改游戏机制的玩家来说，这是一个简单而自然的视觉美化选择。
 
 本资源包提供两种蠹虫刷怪蛋样式，分别为**模型替换版**和**纹理替换版**。如果只需要纹理替换效果，只需删除资源包中的对应模型文件即可切换。在搭配 **[Entity Texture Features（ETF）](https://modrinth.com/project/BVzZfTc1)**、**[CIT Resewn](https://modrinth.com/project/otVJckYQ)** 或 **[OptiFine](https://optifine.net/)** 等模组使用时，还可以根据蠹虫的**自定义名称**或**生成所在的方块类型**为其应用不同的外观，使不同来源的蠹虫拥有更加丰富且独特的视觉表现。
 
@@ -48,7 +48,7 @@ Note: This feature only works when paired with mods such as **[Entity Texture Fe
 <details>
 <summary>English </summary>
 
-This resource pack adds multiple visual variants for **Silverfish**, allowing them to blend naturally into different environments based on either the block they originate from or their custom name.
+This resource pack adds multiple visual variants for **Silverfish**, allowing them to blend naturally into different environments based on either **the block they spawn from** or **their custom name**.
 
 Most variants are selected automatically according to the block they spawn from, while special hidden variants can be unlocked by renaming a Silverfish with specific keywords. Weighted randomization also adds subtle visual variety among Silverfish of the same type.
 
@@ -59,7 +59,7 @@ Most variants are selected automatically according to the block they spawn from,
 <details>
 <summary>中文（简体）</summary>
 
-本资源包为蠹虫（Silverfish）添加了多种外观变种，并根据其**生成来源方块**或**实体名称**自动匹配对应的外观，使蠹虫能够更加自然地融入不同的环境。
+本资源包为 **蠹虫（Silverfish）** 添加了多种外观变种，并根据其**生成来源方块**或**实体名称**自动匹配对应的外观，使蠹虫能够更加自然地融入不同的环境。
 
 除了支持通过命名牌触发的特殊彩蛋外，大部分情况下，蠹虫都会根据其生成时所关联的方块类型选择符合环境的外观，并带有一定的随机权重，使同一类型的蠹虫也具有一定的外观差异。
 
@@ -71,7 +71,7 @@ Most variants are selected automatically according to the block they spawn from,
 
 When a Silverfish spawns from one of the following blocks, its appearance is selected according to the distributions below. You can also force a specific variant by renaming the Silverfish to the corresponding spawn block ID.
 
-> 当蠹虫由对应方块生成时，会按以下规则随机选择外观。你也可以通过将其命名为对应的生成时方块的ID来更改为特定外观。
+> 当蠹虫从对应方块处生成时，会按以下规则随机选择外观。你也可以通过将其命名为对应的生成时方块的ID来更改为特定外观。
 
 <details>
 <summary>Appearance Distribution (English)</summary>
