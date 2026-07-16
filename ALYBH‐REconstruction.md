@@ -107,7 +107,7 @@ The following packs can be used independently without requiring any other packs:
 The following packs require the corresponding base resource pack:
 
 - **Emissive** requires **Essential** or **Entity**.
-- **512x Parallax Maps** requires **Essential** or **Entity**.
+- **512x Parallax Maps** requires **Essential**.
 
 **Known Incompatibilities**
 
@@ -135,7 +135,7 @@ The following packs require the corresponding base resource pack:
 以下资源包需要以对应的基础资源包作为前置：
 
 - **Emissive** 需要 **Essential** 或 **Entity**。
-- **512x Parallax Maps** 需要 **Essential** 或 **Entity**。
+- **512x Parallax Maps** 需要 **Essential**。
 
 **已知兼容性问题**
 
