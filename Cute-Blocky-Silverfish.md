@@ -5,8 +5,8 @@
 Updates the Silverfish with a blocky, and 20% cuter design!
 > 重新设计蠹虫外观，使其更加符合方块风格，同时可爱度又提升了 20%！
 
-Modrinth: https://modrinth.com/project/bFOqsU0k  
-Planet Minecraft: https://www.planetminecraft.com/texture-pack/cute-blocky-silverfish/
+- Modrinth: https://modrinth.com/project/bFOqsU0k  
+- Planet Minecraft: https://www.planetminecraft.com/texture-pack/cute-blocky-silverfish/
 
 ![Silverfish! Cute!](https://cdn.modrinth.com/data/bFOqsU0k/images/eea02ab3edc90397f24b77a6e7d5f8d545efad66.png)
 
