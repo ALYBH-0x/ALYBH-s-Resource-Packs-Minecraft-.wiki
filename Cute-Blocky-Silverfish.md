@@ -145,7 +145,7 @@ You can also trigger these variants by spawning a Silverfish directly from a Hay
 
 When using **CIT Resewn*** or **OptiFine** mod, **Silverfish Spawn Egg** can also load variant appearances corresponding to block IDs via renaming, and these naming rules are largely consistent with the relevant entity texture variants.
 
-> 在搭配 **CIT Resewn*** 或 **OptiFine** 模组时，**蠹虫刷怪蛋** 也可以通过重命名的方式加载对应方块ID的变种外观，这些命名规则与对应的实体纹理变种基本一致。
+> 在搭配 **CIT Resewn** 或 **OptiFine** 模组时，**蠹虫刷怪蛋** 也可以通过重命名的方式加载对应方块ID的变种外观，这些命名规则与对应的实体纹理变种基本一致。
 
 
 
