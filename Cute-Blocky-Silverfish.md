@@ -87,6 +87,8 @@ When a Silverfish spawns from one of the following blocks, its appearance is sel
 
 </details>
 
+
+
 <details>
 <summary>外观分布 (简体中文)</summary>
 
@@ -137,15 +139,14 @@ You can also trigger these variants by spawning a Silverfish directly from a Hay
 > 此外，你也可以通过直接在干草块或金块上生成蠹虫，或将其重命名为对应的生成时方块ID来触发它们。
 </details>
 
-
-
 ---
 
-## CIT item models Variants (CIT 物品模型变种)
+## Item Model Variants (CIT 物品模型变种)
 
-When using CIT mods, silverfish spawn eggs can also load variant appearances corresponding to block IDs via renaming, and these naming rules are largely consistent with the relevant entity texture variants.
+When using **CIT** or **OptiFine** mod, **Silverfish Spawn Egg** can also load variant appearances corresponding to block IDs via renaming, and these naming rules are largely consistent with the relevant entity texture variants.
 
-> 在搭配 CIT 模组时，蠹虫刷怪蛋也可以通过重命名的方式加载对应方块ID的变种外观，这些命名规则与对应的实体纹理变种基本一致。
+> 在搭配 **CIT** 或 **OptiFine** 模组时，**蠹虫刷怪蛋** 也可以通过重命名的方式加载对应方块ID的变种外观，这些命名规则与对应的实体纹理变种基本一致。
+
 
 
 # COMPATIBILITY (兼容性)
@@ -153,7 +154,7 @@ When using CIT mods, silverfish spawn eggs can also load variant appearances cor
 <details>
 <summary>English </summary>
 
-Compatible with Minecraft: Java Edition 1.6 and newer. Textures and Model of Silverfish Spawn Egg only available in 1.13 and newer in Vanilla.
+Compatible with **Minecraft: Java Edition 1.6 and newer**. Textures and Model of Silverfish Spawn Egg only available in 1.13 and newer in Vanilla.
 
 Resource packs for versions 1.6-1.21.10 can actually be used in some later versions as well, but the model performance is somewhat poorer.
 
@@ -170,9 +171,9 @@ Certain functionalities are only available when the ETF, CIT or OptiFine mod is 
 <details>
 <summary>中文（简体）</summary>
 
-兼容《Minecraft》Java 版 1.6 及以上版本。
+兼容**《Minecraft》Java 版 1.6 及以上版本**。原版游戏中，蠹虫刷怪蛋的纹理与模型仅在 1.13 及以上版本可用。
 
-原版游戏中，蠹虫刷怪蛋的纹理与模型仅在 1.13 及以上版本可用。为 1.6–1.21.10 制作的资源包通常也可在部分更高版本中使用，但模型显示效果可能无法完全符合预期。
+为 1.6–1.21.10 制作的资源包通常也可在部分更高版本中使用，但模型显示效果可能无法完全符合预期。
 
 部分高级功能需要安装 Entity Texture Features（ETF）、CIT Resewn 或 OptiFine 模组后才能使用。
 
