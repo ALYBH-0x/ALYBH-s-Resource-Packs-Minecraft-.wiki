@@ -2,8 +2,8 @@
 
 **Bow and Crossbow Visual Changes (弓弩视角调整)**
 
-Let the bow shoot resemble a crossbow in first person view or vice versa.  
-Compatible with other resource packs that are not occupying corresponding item models.
+Makes the bow behave visually like a crossbow in first-person view, and vice versa.  
+Compatible with resource packs that do not replace the same item models.
 > 让弓箭射击在第一人称视角下类似于弩，反之亦然。  
 > 可以与其他不占用相应物品模型的资源包一起使用。
 
@@ -20,7 +20,7 @@ Compatible with other resource packs that are not occupying corresponding item m
 
 [[1.14+]Bow and Crossbow Visual Changes](https://modrinth.com/project/9dYSUK4X)  
 
-There are 2 split packs can be used in combination or individually with early versions support：
+Two standalone packs are also available. They can be used together or separately and support earlier Minecraft versions:
 
 - [[1.8+]Horizontal Bow](https://modrinth.com/project/HzjoCRJ2)  
 - [[1.14+]Vertical Crossbow](https://modrinth.com/project/xOoZ5LQr)  
@@ -49,11 +49,11 @@ There are 2 split packs can be used in combination or individually with early ve
 <summary>English </summary>
 
 The original **Bow and Crossbow Visual Changes** pack is designed for **Minecraft: Java Edition 1.14 and later**.  
-For earlier versions or individual support, the project is split into two standalone packs:
+For earlier Minecraft versions or individual use, the project is split into two standalone packs:
 - **Horizontal Bow** supports **Minecraft: Java Edition 1.8+**.  
 - **Vertical Crossbow** supports **Minecraft: Java Edition 1.14+**.  
 
-On **Minecraft: Java Edition 1.14 and later**, the two split packs are fully compatible with each other and can be used together as an alternative to the complete pack.
+On **Minecraft: Java Edition 1.14 and later**, the two split packs are fully compatible with each other and can be used together to achieve nearly the same result as the complete pack.
 
 This resource pack achieves its visual changes by replacing the **corresponding item models**, and therefore occupies those item model files. It may be incompatible with other resource packs that modify the same models.
 
@@ -69,7 +69,7 @@ Resource packs that **only replace textures** (without modifying the same item m
 <summary>中文（简体）</summary>
 
 原版 **Bow and Crossbow Visual Changes** 资源包适用于 **《Minecraft》Java 版 1.14 及以上版本**。  
-对于更早的游戏版本和单独选择，该项目拆分为两个可独立使用的资源包：
+对于更早的游戏版本，或按需单独使用，该项目拆分为两个可独立使用的资源包：
 - **Horizontal Bow** 支持 **《Minecraft》Java 版 1.8 及以上版本**。  
 - **Vertical Crossbow** 支持 **《Minecraft》Java 版 1.14 及以上版本**。 
  
@@ -85,7 +85,7 @@ Resource packs that **only replace textures** (without modifying the same item m
 
 
 
-# LINCENSE (许可协议)
+# LICENSE (许可协议)
 
 [CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LINCENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE)#cc-by-nc-sa-40)
 
