@@ -12,16 +12,14 @@ Retaining the vanilla-like colors, all block and item textures have been redrawn
 
 # INTRODUCTION (介绍)
 
-wip
-
 <details>
 <summary>English </summary>
 
-
+This resource pack retains the original game color scheme and redraws all textures for blocks and items to deliver a unique visual experience. It comes with multiple optional add-on packs that you can freely add or replace, supporting glowing textures, parallax effects, 3D models and more. These add-ons can also be used separately if relevant requirements are met.
 
 </details>
 
-This resource pack retains the original game color scheme and redraws all textures for blocks and items to deliver a unique visual experience. It comes with multiple optional add-on packs that you can freely add or replace, supporting glowing textures, parallax effects, 3D models and more. These add-ons can also be used separately if relevant requirements are met.
+
 
 <details>
 <summary>中文（简体）</summary>
