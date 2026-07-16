@@ -8,6 +8,7 @@ Retaining the vanilla-like colors, all block and item textures have been redrawn
 
 - Modrinth: https://modrinth.com/project/XXdgF0ix
 - Planet Minecraft: https://www.planetminecraft.com/texture-pack/1-6-1-21-1-alybh-reconstruction/
+- KLPBBS: https://klpbbs.com/thread-131760-1-1.html
 
 # INTRODUCTION (介绍)
 
