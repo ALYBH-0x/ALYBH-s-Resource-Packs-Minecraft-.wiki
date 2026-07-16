@@ -27,7 +27,7 @@ Mainly features relief-style 3D models for **Minecraft: Java Edition 1.13 and ne
 # CONTENT LIST (内容列表)
 
 <details>
-<summary>Content List</summary>
+<summary>Content List (内容列表) </summary>
 
 | Name/Type   | ...\ models             | ... \ textures                                             |
 |-------------|:--------------------------:|-------------------------------------------------------------:|
@@ -63,7 +63,7 @@ Mainly features relief-style 3D models for **Minecraft: Java Edition 1.13 and ne
 
 # COMPATIBILITY (兼容性)
 
-> Compatible with **Minecraft: Java Edition 1.13 and newer**.
+Compatible with **Minecraft: Java Edition 1.13 and newer**.
 
 > 兼容 **《Minecraft》Java 版 1.13 及以上版本** 。
 
