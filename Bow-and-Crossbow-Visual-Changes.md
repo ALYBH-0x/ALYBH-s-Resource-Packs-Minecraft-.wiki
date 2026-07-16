@@ -7,8 +7,9 @@ Compatible with other resource packs that are not occupying corresponding item m
 > 让弓箭射击在第一人称视角下类似于弩，反之亦然。  
 > 可以与其他不占用相应物品模型的资源包一起使用。
 
-Modrinth: https://modrinth.com/project/9dYSUK4X  
-Planet Minecraft: https://www.planetminecraft.com/texture-pack/bow-and-crossbow-visual-changes/
+- Modrinth: https://modrinth.com/project/9dYSUK4X  
+- Planet Minecraft: https://www.planetminecraft.com/texture-pack/bow-and-crossbow-visual-changes/
+- KLPBBS: https://klpbbs.com/thread-150211-1-1.html
 
 ![Preview](https://cdn.modrinth.com/data/9dYSUK4X/images/78c89916bcd923db720830439a777dcafe4aa3c8.png)
 
