@@ -1,4 +1,4 @@
-# LINCENSE (许可协议)
+# LICENSE (许可协议)
 
 By default, resource packs in this collection are licensed under one of the two licenses listed below. The applicable license for each resource pack or version is specified in its accompanying documentation.
 
