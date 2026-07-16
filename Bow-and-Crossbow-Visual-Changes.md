@@ -18,7 +18,9 @@ Planet Minecraft: https://www.planetminecraft.com/texture-pack/bow-and-crossbow-
 <summary>English </summary>
 
 [[1.14+]Bow and Crossbow Visual Changes](https://modrinth.com/project/9dYSUK4X)  
+
 There are 2 split packs can be used in combination or individually with early versions support：
+
 - [[1.8+]Horizontal Bow](https://modrinth.com/project/HzjoCRJ2)  
 - [[1.14+]Vertical Crossbow](https://modrinth.com/project/xOoZ5LQr)  
 
@@ -30,7 +32,9 @@ There are 2 split packs can be used in combination or individually with early ve
 <summary>中文（简体）</summary>
 
 [[1.14+] 弓与弩视觉调整（Bow and Crossbow Visual Changes）](https://modrinth.com/project/9dYSUK4X)  
+
 此外，还提供了两个可单独使用或组合使用的拆分资源包，并支持更早的游戏版本：
+
 - [[1.8+] 水平弓（Horizontal Bow）](https://modrinth.com/project/HzjoCRJ2)
 - [[1.14+] 垂直弩（Vertical Crossbow）](https://modrinth.com/project/xOoZ5LQr)
 
@@ -48,13 +52,13 @@ For earlier versions or individual support, the project is split into two standa
 - **Horizontal Bow** supports **Minecraft: Java Edition 1.8+**.  
 - **Vertical Crossbow** supports **Minecraft: Java Edition 1.14+**.  
 
-On Minecraft **1.14 and later**, the two split packs are fully compatible with each other and can be used together as an alternative to the complete pack.
+On **Minecraft: Java Edition 1.14 and later**, the two split packs are fully compatible with each other and can be used together as an alternative to the complete pack.
 
-This resource pack achieves its visual changes by replacing the corresponding item models, and therefore occupies those item model files. It may be incompatible with other resource packs that modify the same models.
+This resource pack achieves its visual changes by replacing the **corresponding item models**, and therefore occupies those item model files. It may be incompatible with other resource packs that modify the same models.
 
-On Minecraft: Java Edition 1.8, the resource pack uses the legacy item model format. As a result, the visual appearance may differ slightly from newer versions.
+On **Minecraft: Java Edition 1.8**, the resource pack uses the legacy item model format. As a result, the visual appearance may differ slightly from newer versions.
 
-Resource packs that only replace textures (without modifying the same item models) are generally fully compatible and can be used alongside this pack without affecting the intended visual appearance.
+Resource packs that **only replace textures** (without modifying the same item models) are generally fully compatible and can be used alongside this pack without affecting the intended visual appearance.
 
 </details>
 
@@ -70,7 +74,7 @@ Resource packs that only replace textures (without modifying the same item model
  
 在 **《Minecraft》Java 版 1.14 及以上版本**中，这两个拆分资源包彼此完全兼容，可同时启用，以实现与完整资源包基本相同的效果。
 
-本资源包通过替换对应的**物品模型（Item Models）**实现视觉效果，因此会占用相应的物品模型文件，可能与其他修改相同物品模型的资源包不兼容。
+本资源包通过替换对应的 **物品模型（Item Models）** 实现视觉效果，因此会占用相应的物品模型文件，可能与其他修改相同物品模型的资源包不兼容。
 
 在 **《Minecraft》Java 版 1.8** 中，本资源包采用旧版物品模型格式，因此视觉效果与较新版本相比会存在轻微差异。
 
