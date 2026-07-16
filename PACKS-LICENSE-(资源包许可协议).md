@@ -84,12 +84,6 @@ Similarly:
 
 ---
 
-**Minecraft Statement**
-
-When using these resource packs in Minecraft, **Users are responsible for complying with Minecraft's EULA and Terms of Service. Nothing in this license shall be construed as waiving or limiting any rights held by Mojang Studios or Microsoft.** The Work is not an official Minecraft product, not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios. Nothing in this license shall be construed to grant any trademark right in the name "Minecraft", "Mojang Studios" or "Microsoft" to the licensee.
-
----
-
 **Need Additional Permissions?**
 
 If your intended use is not expressly permitted by the License, please contact the Author to obtain Written Authorization.
@@ -160,13 +154,6 @@ CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)
 
 ---
 
-**Minecraft声明**
-
-在《Minecraft》中使用这些资源包时，**用户有责任遵守 Minecraft 的 EULA 和 Terms of Service。本许可证中的任何内容均不得解释为放弃或限制 Mojang Studios 或 Microsoft 所享有的任何权利。**    
-本作品不是 Minecraft 官方产品，也未获得 Mojang Studios 或 Microsoft 的认可或隶属关系。Minecraft 是 Mojang Studios 的商标。本许可中的任何内容均不得解释为授予使用 "Minecraft"、"Mojang Studios" 或 "Microsoft" 名称的任何商标权。
-
----
-
 **需要更多授权？**
 
 如果你的使用方式未在许可证中明确允许，请联系作者申请书面授权（Written Authorization）。
@@ -206,12 +193,6 @@ Suggested format:
 All modified or derivative versions must retain a complete attribution chain, ensuring that users can identify who made each subsequent modification to the Work.
 
 For livestreams or other Continuously Distributed Content, attribution displayed once in a persistent location (such as the stream title, description, or pinned message) is generally sufficient.
-
----
-
-**Minecraft Statement**
-
-When using these resource packs in Minecraft, **Users are responsible for complying with Minecraft's EULA and Terms of Service. Nothing in this license shall be construed as waiving or limiting any rights held by Mojang Studios or Microsoft.** The Work is not an official Minecraft product, not approved by or associated with Mojang Studios or Microsoft. Minecraft is a trademark of Mojang Studios. Nothing in this license shall be construed to grant any trademark right in the name "Minecraft", "Mojang Studios" or "Microsoft" to the licensee.
 
 ---
 
@@ -262,13 +243,6 @@ CC-BY-NC-SA 4.0
 
 ---
 
-**Minecraft声明**
-
-在《Minecraft》中使用这些资源包时，**用户有责任遵守 Minecraft 的 EULA 和 Terms of Service。本许可证中的任何内容均不得解释为放弃或限制 Mojang Studios 或 Microsoft 所享有的任何权利。**    
-本作品不是 Minecraft 官方产品，也未获得 Mojang Studios 或 Microsoft 的认可或隶属关系。Minecraft 是 Mojang Studios 的商标。本许可中的任何内容均不得解释为授予使用 "Minecraft"、"Mojang Studios" 或 "Microsoft" 名称的任何商标权。
-
----
-
 **执行政策**
 
 作者保留对符合条件的商业衍生作品（例如个人创作者的评测、游戏演示和教程内容）决定不追究法律责任的权利。  
@@ -287,3 +261,15 @@ CC-BY-NC-SA 4.0
 如需商业使用或任何本协议未涵盖的其他授权，请联系作者。  
 
 </details>
+
+
+
+# Minecraft 声明
+
+**当本作品作为 Minecraft 的资源包使用时，用户还应遵守 Minecraft 的《最终用户许可协议（EULA）》及《服务条款（Terms of Service）》。该要求仅适用于本作品与 Minecraft 相关的使用行为，不影响本作品自身的著作权归属，也不影响本许可证对本作品授予的许可。**
+
+本许可证中的任何内容均不得解释为放弃、限制或以其他方式影响 Mojang Studios 或 Microsoft 就 Minecraft 所享有的任何权利。
+
+本作品为独立创作，并非 Minecraft 官方产品，亦未获得 Mojang Studios 或 Microsoft 的认可、授权、赞助或其他关联。
+
+Minecraft 为 Mojang Studios 的商标。本许可证中的任何内容均不得解释为授予被许可人使用 **“Minecraft”**、**“Mojang Studios”**、**“Microsoft”** 或 Mojang Studios、Microsoft 所拥有其他商标的任何权利，但适用法律另有规定的除外。
