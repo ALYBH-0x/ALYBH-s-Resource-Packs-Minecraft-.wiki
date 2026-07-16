@@ -4,7 +4,7 @@
 
 Retaining the vanilla-like colors, all block and item textures have been redrawn for a fresh visual experience.
 
-> 在保留原版风格色调的基础上，所有方块与物品贴图均已重新绘制，带来焕然一新的视觉效果。
+> 在保留类原版风格色调的基础上，所有方块与物品贴图均已重新绘制，带来焕然一新的视觉效果。
 
 - Modrinth: https://modrinth.com/project/XXdgF0ix
 - Planet Minecraft: https://www.planetminecraft.com/texture-pack/1-6-1-21-1-alybh-reconstruction/
@@ -15,7 +15,7 @@ Retaining the vanilla-like colors, all block and item textures have been redrawn
 <details>
 <summary>English </summary>
 
-This resource pack retains the original game color scheme and redraws all textures for blocks and items to deliver a unique visual experience. It comes with multiple optional add-on packs that you can freely add or replace, supporting glowing textures, parallax effects, 3D models and more. These add-ons can also be used separately if relevant requirements are met.
+This resource pack retains the original game color scheme and redraws textures for blocks, items, and other game assets to deliver a unique visual experience. It comes with multiple optional add-on packs that you can freely add or replace, supporting glowing textures, parallax effects, 3D models and more. These add-ons can also be used separately if relevant requirements are met.
 
 </details>
 
@@ -39,7 +39,21 @@ The download links are listed below. Expand the section and click the correspond
 <details>
 <summary>English </summary>
 
+**Main Resource Pack**: Main resource pack [ALYBH-REconstruction](https://modrinth.com/project/XXdgF0ix). Includes all contents listed below.
 
+| Pack / Project | Contents | Minimum Supported Version |
+|----------------|----------|---------------------------|
+| [Essential](https://modrinth.com/project/jENldH2N) | Core textures including Blocks, Items, GUI, Particles, Misc, Armor, and more. | 1.6+ |
+| [Entity](https://modrinth.com/project/z03jsnwL) | Mob textures that complement the Essential Pack. | 1.6+ |
+| [Models](https://modrinth.com/project/BgAaemDA) | 3D models for Blocks and Items. | 1.13+ |
+| Emissive | Emissive textures based on OptiFine. | 1.13+ |
+| 512x Parallax Maps | Visual enhancements based on the labPBR specification. | 1.13+ |
+
+**Additional Packs**: Optional add-on resource packs.
+| Pack / Project | Contents | Minimum Supported Version |
+|----------------|----------|---------------------------|
+| [Shield to Banner Pattern](https://modrinth.com/project/ZjjnSUaf) | Changes shield patterns to match banner patterns. | 1.8+ |
+| [PVP-Lite](https://modrinth.com/project/UjVnPaxc) | Visual modifications designed for PvP gameplay. | 1.6+ |
 
 </details>
 
@@ -48,7 +62,22 @@ The download links are listed below. Expand the section and click the correspond
 <details>
 <summary>中文（简体）</summary>
 
+**主资源包（Main Resource Pack）**：主资源包 [ALYBH-REconstruction](https://modrinth.com/project/XXdgF0ix)。包含以下所有内容：
 
+| 项目名称 | 项目内容 | 支持的最低版本 |
+|----------|----------|----------------|
+| [Essential](https://modrinth.com/project/jENldH2N) | 核心纹理资源，包含方块、物品、GUI、粒子、杂项、盔甲等内容。 | 1.6+ |
+| [Entity](https://modrinth.com/project/z03jsnwL) | 生物纹理，用于补充 Essential 资源包中的生物资源。 | 1.6+ |
+| [Models](https://modrinth.com/project/BgAaemDA) | 为方块与物品提供 3D 模型。 | 1.13+ |
+| Emissive | 基于 OptiFine 的自发光纹理。 | 1.13+ |
+| 512x Parallax Maps | 基于 labPBR 规范的视差贴图，增强视觉效果。 | 1.13+ |
+
+**附加资源包（Additional Packs）**：可选安装的附加资源包。
+
+| 项目名称 | 项目内容 | 支持的最低版本 |
+|----------|----------|----------------|
+| [Shield to Banner Pattern](https://modrinth.com/project/ZjjnSUaf) | 将盾牌图案替换为与旗帜一致的图案。 | 1.8+ |
+| [PVP-Lite](https://modrinth.com/project/UjVnPaxc) | 针对 PvP 的视觉效果优化与调整。 | 1.6+ |
 
 </details>
 
@@ -56,12 +85,33 @@ The download links are listed below. Expand the section and click the correspond
 
 # COMPATIBILITY (兼容性)
 
-wip
+Most resource packs are compatible with **Minecraft: Java Edition 1.6 through 1.21.1**. Some packs require **Minecraft: Java Edition 1.13 or later** due to features or name rules introduced in newer versions.
+
+> 大部分资源包兼容 **《Minecraft》Java版 1.6 至 1.21.1**，其中部分资源包由于使用了较新的特性或命名规则，因此最低支持版本为 **《Minecraft》Java版 1.13** 及以上。
 
 <details>
 <summary>English </summary>
 
+**Independent Packs**
 
+The following packs can be used independently without requiring any other packs:
+
+- Essential
+- Entity
+- Models
+- Shield to Banner Pattern
+- PVP-Lite
+
+**Dependencies**
+
+The following packs require the corresponding base resource pack:
+
+- **Emissive** requires **Essential** or **Entity**.
+- **512x Parallax Maps** requires **Essential** or **Entity**.
+
+**Known Incompatibilities**
+
+- Some textures in **PVP-Lite** are **not compatible** with the **Models** pack. If both packs are enabled, the Models pack should generally be placed higher in the resource pack order, but some visual conflicts may still occur.
 
 </details>
 
@@ -70,13 +120,32 @@ wip
 <details>
 <summary>中文（简体）</summary>
 
+**可独立使用**
 
+以下资源包均可单独使用，无需依赖其他资源包：
+
+- Essential
+- Entity
+- Models
+- Shield to Banner Pattern
+- PVP-Lite
+
+**依赖关系**
+
+以下资源包需要以对应的基础资源包作为前置：
+
+- **Emissive** 需要 **Essential** 或 **Entity**。
+- **512x Parallax Maps** 需要 **Essential** 或 **Entity**。
+
+**已知兼容性问题**
+
+- **PVP-Lite** 中的部分纹理与 **Models** 资源包**不兼容**。同时启用两者时，建议将 **Models** 放置在更高的资源包优先级，但部分视觉冲突仍可能存在。
 
 </details>
 
 
 
-# LINCENSE (许可协议)
+# LICENSE (许可协议)
 
 [CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LINCENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE)#custom-license-for-alybhs-resource-packs-minecraft)
 
