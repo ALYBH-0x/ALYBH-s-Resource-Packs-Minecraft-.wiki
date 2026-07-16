@@ -264,7 +264,15 @@ CC-BY-NC-SA 4.0
 
 
 
-# Minecraft 声明
+# MINECRAFT NOTICE (Minecraft 声明)
+
+**When the Work is used with Minecraft, users must also comply with Minecraft's End User License Agreement (EULA) and Terms of Service. This requirement applies only to the use of the Work with Minecraft and does not alter the copyright ownership of the Work or the licensing granted under this License.**
+
+Nothing in this License shall be construed as waiving, limiting, or otherwise affecting any rights held by Mojang Studios or Microsoft with respect to Minecraft.
+
+The Work is an independent creation and is **not** an official Minecraft product. It is **not approved by, endorsed by, sponsored by, or otherwise affiliated with** Mojang Studios or Microsoft.
+
+Minecraft is a trademark of Mojang Studios. Nothing in this License shall be construed as granting any trademark rights to use the names **"Minecraft"**, **"Mojang Studios"**, **"Microsoft"**, or any other trademarks owned by Mojang Studios or Microsoft, except as permitted by applicable law.
 
 **当本作品作为 Minecraft 的资源包使用时，用户还应遵守 Minecraft 的《最终用户许可协议（EULA）》及《服务条款（Terms of Service）》。该要求仅适用于本作品与 Minecraft 相关的使用行为，不影响本作品自身的著作权归属，也不影响本许可证对本作品授予的许可。**
 
