@@ -8,8 +8,9 @@ Compatible with Minecraft Java Edition versions 1.15+!
 
 > 改变光效效果的资源包系列。内含数十种配色与款式，任你挑选！兼容《Minecraft》Java版 1.15 及以上的版本！
 
-Modrinth: https://modrinth.com/collection/lR5x3kC0  
-Planet Minecraft: https://www.planetminecraft.com/texture-pack/alybh-re-enchant-glints/
+- Modrinth: https://modrinth.com/collection/lR5x3kC0
+- Planet Minecraft: https://www.planetminecraft.com/texture-pack/alybh-re-enchant-glints/
+- KLPBBS: https://klpbbs.com/thread-150701-1-1.html
 
 ![Glint Preview](https://cdn.modrinth.com/data/RI5AZp2a/images/912687a50c93e19fec965b649e6972184d6167d0_350.webp)
 
