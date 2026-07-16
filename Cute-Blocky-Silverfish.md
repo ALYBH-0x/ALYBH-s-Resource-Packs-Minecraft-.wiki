@@ -171,7 +171,7 @@ Certain functionalities are only available when the ETF, CIT or OptiFine mod is 
 <details>
 <summary>中文（简体）</summary>
 
-兼容**《Minecraft》Java 版 1.6 及以上版本**。原版游戏中，蠹虫刷怪蛋的纹理与模型仅在 1.13 及以上版本可用。
+兼容 **《Minecraft》Java 版 1.6 及以上版本** 。原版游戏中，蠹虫刷怪蛋的纹理与模型仅在 1.13 及以上版本可用。
 
 为 1.6–1.21.10 制作的资源包通常也可在部分更高版本中使用，但模型显示效果可能无法完全符合预期。
 
