@@ -5,6 +5,7 @@ ALYBH‐REnchantment Glints (ALY式‐附魔光效)
 A resource pack series for changing Glint effects.
 Contains dozens of colors/styles, of course of your choice!
 Compatible with Minecraft Java Edition versions 1.15+!
+
 > 改变光效效果的资源包系列。内含数十种配色与款式，任你挑选！兼容《Minecraft》Java版 1.15 及以上的版本！
 
 Modrinth: https://modrinth.com/collection/lR5x3kC0  
@@ -28,7 +29,7 @@ All effects are implemented entirely through resource packs, with no changes to 
 <details>
 <summary>中文（简体）</summary>
 
-本资源包系列通过替换游戏内的光效（Glint）纹理，为《Minecraft》带来焕然一新又不失原版风格的光效，无需安装任何模组即可直接使用。此外，本资源包还提供了多种不同风格的光效替代方案，方便玩家根据个人喜好自由搭配，打造更加个性化的视觉体验。
+本资源包系列通过替换游戏内的光效（Glint）纹理，为《Minecraft》带来焕然一新又不失原版风格的光效，无需安装任何模组即可直接使用。此外，本资源包系列还提供了多种不同风格的光效替代方案，方便玩家根据个人喜好自由搭配，打造更加个性化的视觉体验。
 
 所有效果均基于资源包实现，不会修改游戏机制，安装简单、兼容性良好，可作为原版光效的美化替换，为装备、物品等带来更加鲜艳、生动且富有层次感的视觉表现。
 
@@ -39,6 +40,7 @@ All effects are implemented entirely through resource packs, with no changes to 
 # CONTENT LIST (内容列表)
 
 The download links are listed below. Expand the section and click the corresponding text to open the release page for the selected resource pack.
+
 > 以下为下载链接列表，展开后直接点击文本即可跳转至所指向的资源包项目发布链接。
 
 <details>
@@ -206,7 +208,12 @@ The download links are listed below. Expand the section and click the correspond
 
 Compatible with Minecraft: Java Edition 1.15 and later.  
 A small number of resource packs may also work on other game versions, but with reduced visual fidelity (see below for details).
+
 > 适用于《Minecraft》Java 版 1.15 及以上的版本。少部分资源包也能兼容其他游戏版本，但效果欠佳（详见下文细节）。
+
+Due to changes in how the game renders the glint, the visual effects of these resource packs may vary slightly in Minecraft versions before 1.19.4. In Minecraft 1.19.4 and later, you can further customize the glint's intensity and animation speed through the in-game Accessibility settings, and these settings also affect this resource pack series.
+
+> 由于游戏对光效效果的调整，该资源包的视觉效果会在 1.19.4 以下的版本出现部分差异。在游戏版本 1.19.4 及以上，可以通过修改游戏内的辅助功能设置来进一步自定义游戏内显示的光效强度以及动画速度，这同样也会适用于此类资源包。
 
 
 
@@ -223,8 +230,6 @@ When these resource packs are used directly on unsupported versions, the recolor
 This is because, in these versions, the enchantment glint color is determined by the game's internal rendering pipeline and is fixed to a purple tint. Instead of being rendered directly as an image, the glint texture is used as a color multiplier during the blending process. Its RGB channels only influence the intensity of each color channel in the final output, rather than defining the final colors themselves. As a result, the original colors and fine details of the texture cannot be faithfully reproduced. Since the fixed glint color consists primarily of red and blue with only a very small amount of green, blue, purple, and red are preserved relatively well, while colors such as green, yellow, and cyan suffer from noticeable color shifts and brightness loss.
 
 Additionally, Minecraft: Bedrock Edition applies further sampling to the enchantment glint during rendering, making fine texture details more prone to blurring or pixelation and further reducing the visibility of custom patterns.
-
-Due to changes in how the game renders the glint, the visual effects of these resource packs may vary slightly in Minecraft versions before 1.19.4. In Minecraft 1.19.4 and later, you can further customize the glint's intensity and animation speed through the in-game Accessibility settings, and these settings also affect this resource pack series.
 
 </details>
 
@@ -243,8 +248,6 @@ Due to changes in how the game renders the glint, the visual effects of these re
 这是因为这些版本中的光效颜色由游戏内部渲染管线决定，为固定的紫色。光效纹理不会像支持的版本那样直接作为最终显示的图像，而是作为颜色乘数参与颜色混合，其 RGB 通道仅用于影响各颜色通道的最终强度，因此无法完整表达纹理本身的颜色和细节。由于该固定紫色主要由红色与蓝色组成，仅包含极少量绿色，因此蓝色、紫色与红色能够相对较好地保留，而绿色、黄色、青色等其他颜色则会发生明显偏色或亮度损失。
 
 此外，《Minecraft》基岩版的附魔光效渲染流程还会对最终的光效纹理进行进一步的采样处理，使纹理细节更容易出现模糊或像素化现象，因此图案的表现效果会进一步下降。
-
-由于游戏对光效效果的调整，该资源包的视觉效果会在 1.19.4 以下的版本出现部分差异。在游戏版本 1.19.4 及以上，可以通过修改游戏内的辅助功能设置来进一步自定义游戏内显示的光效强度以及动画速度，这同样也会适用于此类资源包。
 
 </details>
 
