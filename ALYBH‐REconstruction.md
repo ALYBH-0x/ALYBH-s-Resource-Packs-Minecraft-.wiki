@@ -12,21 +12,9 @@ Retaining the vanilla-like colors, all block and item textures have been redrawn
 
 # INTRODUCTION (介绍)
 
-<details>
-<summary>English </summary>
-
 This resource pack retains the original game color scheme and redraws textures for blocks, items, and other game assets to deliver a unique visual experience. It comes with multiple optional add-on packs that you can freely add or replace, supporting glowing textures, parallax effects, 3D models and more. These add-ons can also be used separately if relevant requirements are met.
 
-</details>
-
-
-
-<details>
-<summary>中文（简体）</summary>
-
-这款资源包沿用游戏原版配色，重新绘制了方块、物品等各类纹理，带来不一样的视觉感受。包内附带多款附加材质包，可自行添加替换，能实现发光纹理、视差、3D 模型等效果。这些附加包满足对应条件时，也可拆分出来单独使用。
-
-</details>
+> 这款资源包沿用游戏原版配色，重新绘制了方块、物品等各类纹理，带来不一样的视觉感受。包内附带多款附加材质包，可自行添加替换，能实现发光纹理、视差、3D 模型等效果。这些附加包满足对应条件时，也可拆分出来单独使用。
 
 
 
