@@ -87,7 +87,7 @@ Resource packs that **only replace textures** (without modifying the same item m
 
 # LICENSE (许可协议)
 
-[CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LINCENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE)#cc-by-nc-sa-40)
+[CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LICENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE))
 
 Effective Date: 2026-06-23 (GMT+8)
 > 生效日期：2026 年 6 月 23 日（GMT+8）
