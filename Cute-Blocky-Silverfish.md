@@ -39,6 +39,8 @@ This pack includes two Silverfish Spawn Egg variants: **model replacement** and 
 
 ![Variants](https://cdn.modrinth.com/data/bFOqsU0k/images/c5399dcd6eecc1d3798eb26ac7ec25e91db20935.png)
 
+Note: This feature only works when paired with mods such as **[Entity Texture Features (ETF)](https://modrinth.com/project/BVzZfTc1)**, **[CIT Resewn](https://modrinth.com/project/otVJckYQ)** or **[OptiFine](https://optifine.net/)**.
+
 > 注：该部分内容需要搭配 **[Entity Texture Features（ETF）](https://modrinth.com/project/BVzZfTc1)**、**[CIT Resewn](https://modrinth.com/project/otVJckYQ)** 或 **[OptiFine](https://optifine.net/)** 等模组使用时才能实现。
 
 
@@ -135,6 +137,15 @@ You can also trigger these variants by spawning a Silverfish directly from a Hay
 > 此外，你也可以通过直接在干草块或金块上生成蠹虫，或将其重命名为对应的生成时方块ID来触发它们。
 </details>
 
+
+
+---
+
+## CIT item models Variants (CIT 物品模型变种)
+
+When using CIT mods, silverfish spawn eggs can also load variant appearances corresponding to block IDs via renaming, and these naming rules are largely consistent with the relevant entity texture variants.
+
+> 在搭配 CIT 模组时，蠹虫刷怪蛋也可以通过重命名的方式加载对应方块ID的变种外观，这些命名规则与对应的实体纹理变种基本一致。
 
 
 # COMPATIBILITY (兼容性)
