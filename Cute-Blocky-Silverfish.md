@@ -18,7 +18,7 @@ Planet Minecraft: https://www.planetminecraft.com/texture-pack/cute-blocky-silve
 This lightweight resource pack gives the Silverfish mob a fresh, blocky makeover.
 It visually changes Silverfish with a blocky aesthetic (like an Endermite) that blends naturally into vanilla Minecraft while staying instantly recognizable. Ideal for players who want a cozier, friendlier bugs without touching any mods or game mechanics.
 
-This pack includes two Silverfish Spawn Egg variants: model replacement and texture replacement. For texture-only, just locate and remove the model files in the pack. Paired with the [Entity Texture Features](https://modrinth.com/project/BVzZfTc1), [CIT Resewn](https://modrinth.com/project/otVJckYQ) or [OptiFine](https://optifine.net/) mod, silverfish can be given more unique appearances corresponding to the specific names or specific blocks they spawn in.
+This pack includes two Silverfish Spawn Egg variants: **model replacement** and **texture replacement**. For texture-only, just locate and remove the model files in the pack. Paired with the [Entity Texture Features](https://modrinth.com/project/BVzZfTc1), [CIT Resewn](https://modrinth.com/project/otVJckYQ) or [OptiFine](https://optifine.net/) mod, silverfish can be given more unique appearances corresponding to the specific names or specific blocks they spawn in.
 
 </details>
 
@@ -38,6 +38,8 @@ This pack includes two Silverfish Spawn Egg variants: model replacement and text
 # APPEARANCE VARIATIONS (外观变种)
 
 ![Variants](https://cdn.modrinth.com/data/bFOqsU0k/images/c5399dcd6eecc1d3798eb26ac7ec25e91db20935.png)
+
+> 注：该部分内容需要搭配 **[Entity Texture Features（ETF）](https://modrinth.com/project/BVzZfTc1)**、**[CIT Resewn](https://modrinth.com/project/otVJckYQ)** 或 **[OptiFine](https://optifine.net/)** 等模组使用时才能实现。
 
 
 
