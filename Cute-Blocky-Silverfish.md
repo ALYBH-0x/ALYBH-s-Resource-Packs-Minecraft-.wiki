@@ -158,7 +158,7 @@ Compatible with **Minecraft: Java Edition 1.6 and newer**. Textures and Model of
 
 Resource packs for versions 1.6-1.21.10 can actually be used in some later versions as well, but the model performance is somewhat poorer.
 
-Certain functionalities are only available when the ETF, CIT or OptiFine mod is installed.
+Certain functionalities are only available when the **Entity Texture Features (ETF)**, **CIT** or **OptiFine** mod is installed.
 
 **Occupied Resources:**
 - Textures: Silverfish, Silverfish Spawn Egg, Infested status effect
@@ -175,7 +175,7 @@ Certain functionalities are only available when the ETF, CIT or OptiFine mod is 
 
 为 1.6–1.21.10 制作的资源包通常也可在部分更高版本中使用，但模型显示效果可能无法完全符合预期。
 
-部分高级功能需要安装 Entity Texture Features（ETF）、CIT Resewn 或 OptiFine 模组后才能使用。
+部分高级功能需要安装 **Entity Texture Features（ETF）** 、**CIT Resewn** 或 **OptiFine** 模组后才能使用。
 
 **占用资源**：  
 - 纹理：蠹虫，蠹虫刷怪蛋，寄生状态效果图标  
