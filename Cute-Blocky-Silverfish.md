@@ -187,7 +187,7 @@ Certain functionalities are only available when the **Entity Texture Features (E
 
 # LICENSE (许可协议)
 
-[CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LINCENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE)#custom-license-for-alybhs-resource-packs-minecraft)
+[CUSTOM LICENSE FOR ALYBH’S RESOURCE PACKS (MINECRAFT)](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LICENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE))
 
 Effective Date: 2026-06-23 (GMT+8)
 > 生效日期：2026 年 6 月 23 日（GMT+8）
