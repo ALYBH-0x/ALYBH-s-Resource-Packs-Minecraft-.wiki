@@ -1,6 +1,6 @@
 # SUMMARY (概要)
 
-**ALYBH-REconstruction (ALY式-重构)**
+**💠ALYBH-REconstruction (ALY式-重构)**
 
 Retaining the vanilla-like colors, all block and item textures have been redrawn for a fresh visual experience.
 
