@@ -1,6 +1,6 @@
 # SUMMARY (概要)
 
-**Bow and Crossbow Visual Changes (弓弩视角调整)**
+**🏹Bow and Crossbow Visual Changes (弓弩视角调整)**
 
 Makes the bow behave visually like a crossbow in first-person view, and vice versa.  
 Compatible with resource packs that do not replace the same item models.
