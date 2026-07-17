@@ -1,6 +1,6 @@
 # SUMMARY (概要)
 
-**ALYBH‐REnchantment Glints (ALY式‐附魔光效)**
+**✨ALYBH‐REnchantment Glints (ALY式‐附魔光效)**
 
 A resource pack series for changing Glint effects. Contains dozens of colors/styles, of your choice! Compatible with Minecraft: Java Edition 1.15 and newer.
 
