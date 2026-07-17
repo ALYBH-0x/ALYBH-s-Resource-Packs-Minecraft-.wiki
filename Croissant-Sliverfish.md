@@ -1,6 +1,6 @@
 # SUMMARY (概要)
 
-**Croissant Sliverfish (可颂蠹虫)**
+**🥐Croissant Sliverfish (可颂蠹虫)**
 
 Replaces the Silverfish with adorable croissant-themed textures and models, adding a humorous and bakery-inspired twist to your game.
 > 将蠹虫替换为可爱的可颂主题纹理与模型，为游戏增添充满烘焙风格的幽默趣味。
