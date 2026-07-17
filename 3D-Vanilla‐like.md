@@ -1,6 +1,6 @@
 # SUMMARY (概要)
 
-**3D Vanilla-like (3D原版风)**
+**📦3D Vanilla-like (3D原版风)**
 
 Mainly relief-style 3D models for **Minecraft: Java Edition 1.13 and newer**, designed around vanilla-style textures that are easy to modify and highly compatible. Best suited for vanilla and vanilla-style resource packs.
 
