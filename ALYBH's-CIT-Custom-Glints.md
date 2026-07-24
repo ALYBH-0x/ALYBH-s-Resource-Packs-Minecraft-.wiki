@@ -2,7 +2,7 @@
 
 **✨ALYBH's CIT Custom Glints (ALYHB的 CIT 自定义附魔光效)**
 
-Customize your Glint effect with CIT (Custom Item Textures)! Adapted form ALYBH-REnchantment Glints! Compatible with Minecraft: Java Edition 1.13 and newer.
+Customize your Glint effect with CIT (Custom Item Textures)! Adapted form ALYBH-REnchantment Glints! Compatible with Minecraft: Java Edition 1.13 and newer!
 
 > 通过 CIT (Custom Item Textures，自定义物品纹理) 来提供可自定义光效的资源包！改编自 ALYBH-REnchantment Glints！兼容《Minecraft》Java版 1.13 及以上的版本！
 
@@ -58,11 +58,11 @@ For players in **Survival Mode**, **Adventure Mode** and other game modes where 
 
 For users of **commands** or **NBT editors,** these naming conventions that change the Glint effects can also be applied to **item Lore**, to avoid making item's custom Name too long.
 
-> 对于使用**指令**或**NBT编辑器**的玩家，这套更改光效光效的命名规则同样可以应用在 **物品的Lore（自定义文本信息）** 上，避免物品自定义名称过于冗长。
+> 对于使用**指令**或**NBT编辑器**的玩家，这套更改光效光效的命名规则同样可以应用在 **物品的Lore（自定义文本信息）** 上，以避免物品自定义名称过于冗长。
 
-If you created an ideal and likable Glint combination with this resource pack but the ALYBH-REnchantment Glints resource pack series is **not included**, you can consider using **feedback** to encourage the author to consider adding it (if possible).
+If you created an ideal and likable Glint combination with this resource pack but the [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) resource pack series is **not included**, you can consider using **feedback** to encourage the author to consider adding it (if possible).
 
-> 如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进 ALYBH-REnchantment Glints 系列资源包，可以通过**反馈**提议作者在条件允许的情况下考虑将其补充添加。
+> 如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包，可以通过**反馈**提议作者在条件允许的情况下考虑将其补充添加。
 
 # CONTENT LIST (内容列表)
 
@@ -76,7 +76,7 @@ Below is the list of available Glint effects in this resource pack, including th
 ## COLOR LIST (颜色列表)
 
 <details>
-<summary>List (列表) </summary>
+<summary>List of Base Color (基础色列表) </summary>
 
 | S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
 | ---- | ------------------ | -- | -------------------------- | ---------------------- |
