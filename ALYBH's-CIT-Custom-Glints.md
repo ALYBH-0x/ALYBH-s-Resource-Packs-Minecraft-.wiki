@@ -78,7 +78,7 @@ Below is the list of available Glint effects in this resource pack, including th
 <details>
 <summary>List (列表) </summary>
 
-| S.N. (编号) | Name (名称) | Layer (层) | Naming Conventions (命名规则) | Comments (注释信息) |
+| S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
 | ---- | ------------------ | -- | -------------------------- | ---------------------- |
 | b0 | 名称 | 0 | 命名规则 | - |
 | b1 | 名称 | 0 | 命名规则 | - |
