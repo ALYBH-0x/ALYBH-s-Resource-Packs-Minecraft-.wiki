@@ -70,7 +70,8 @@ Below is the list of available Glint effects in this resource pack, including th
 
 > 以下是该资源包中可用的光效列表，包含了它的编号、名称、层、可用的特定命名规则和注释信息。
 
-
+<details>
+<summary>List (列表) </summary>
 
 ## COLOR LIST (颜色列表)
 
@@ -149,6 +150,9 @@ Below is the list of available Glint effects in this resource pack, including th
 <summary>中文（简体）</summary>
 
 </details>
+
+</details>
+
 
 
 
