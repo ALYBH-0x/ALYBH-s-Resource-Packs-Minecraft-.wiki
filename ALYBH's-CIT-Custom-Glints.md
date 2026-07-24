@@ -44,8 +44,46 @@ The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](ht
 
 本资源包内的光效基于 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包制作而成，视觉风格与整体品质和该系列高度相近。如果你不想使用依赖模组的资源包，或是希望将默认光效纹理替换成本包可实现的同类效果，该系列都可以满足你的需求。
 
-> 如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进上述系列资源包，可以通过**反馈**提议作者在条件允许的情况下将其补充添加。
+> 如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进上述系列资源包，可以通过**反馈**提议作者在条件允许的情况下考虑将其补充添加。
 
 </details>
 
 
+
+# COMPATIBILITY (兼容性)
+
+<details>
+<summary>English </summary>
+
+Compatible with **Minecraft Java Edition 1.13 and newer**.
+
+**Requires a CIT-supporting (Espeically CIT Enchantment) mod such as CIT Resewn or OptiFine.**
+
+Since this pack **doesn't modify any original textures and only leverages CIT mod features**, it is fully compatible with [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) and other similar Glint replacement texture packs. They don't share or overwrite each other's file structures, so they can coexist and work together seamlessly.
+
+Also, its file structures and textures properties are designd to compatible with [ALYBH's CIT Recolored Enchantment Glints](https://modrinth.com/project/1gDvF76D)
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+兼容 **《Minecraft》Java 版 1.13 及以上** 的版本。
+
+**需要安装支持 CIT（尤其支持CIT附魔功能）的模组，例如 CIT Resewn 或 OptiFine。**
+
+由于本资源包**未修改任何原版纹理，仅调用CIT模组的功能** ，因此可与 [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) 以及其他同类替换光效的资源包完全兼容。各资源包不会共用或互相覆盖文件结构，能够共存并流畅协同运行。
+
+同时，其文件结构与纹理属性经过设计，可兼容 [ALYBH's CIT Recolored Enchantment Glints](https://modrinth.com/project/1gDvF76D)
+
+
+</details>
+
+# LICENSE (许可协议)
+
+[CC BY-NC-SA 4.0](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/PACKS-LICENSE-(%E8%B5%84%E6%BA%90%E5%8C%85%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE))
+
+Effective Date: 2026-07-24 (GMT+8)
+> 生效日期：2026 年 7 月 24 日（GMT+8）
