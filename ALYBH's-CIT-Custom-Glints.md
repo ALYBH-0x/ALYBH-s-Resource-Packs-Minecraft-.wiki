@@ -2,9 +2,9 @@
 
 **✨ALYBH's CIT Custom Glints (ALYHB的 CIT 自定义附魔光效)**
 
-Customize your Glint effect with CIT (Custom Item Textures)! Adapted form [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints)! Compatible with Minecraft: Java Edition 1.13 and newer.
+Customize your Glint effect with CIT (Custom Item Textures)! Adapted form ALYBH-REnchantment Glints! Compatible with Minecraft: Java Edition 1.13 and newer.
 
-> 通过 CIT (Custom Item Textures，自定义物品纹理) 来提供可自定义光效的资源包！改编自 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints)！兼容《Minecraft》Java版 1.13 及以上的版本！
+> 通过 CIT (Custom Item Textures，自定义物品纹理) 来提供可自定义光效的资源包！改编自 ALYBH-REnchantment Glints！兼容《Minecraft》Java版 1.13 及以上的版本！
 
 - Modrinth: https://modrinth.com/project/G4hTOm0P
 
@@ -15,17 +15,17 @@ Customize your Glint effect with CIT (Custom Item Textures)! Adapted form [ALYBH
 <details>
 <summary>English </summary>
 
-It is a Minecraft resource pack that delivers fully customizable Glint effects through CIT (Custom Item Textures) functionality.
+It is a Minecraft resource pack that delivers fully customizable Glint effects through **CIT (Custom Item Textures)** functionality.
 
-Instead of settling for the default Glint, players can rename items following specific naming conventions to create unique, personalized Glint effects — and it works not only on held items and inventory icons, but also on armor.
+Instead of settling for the default Glint, players can **rename items following specific naming conventions** to create unique, personalized Glint effects — and it works not only on held items and inventory icons, but also on armor.
 
-With support for multiple combination modes and advanced customization tweaks, this pack is perfect for players who love personalizing their gear, enjoy aesthetic-focused resource packs, or simply want their equipment to shine exactly the way they imagine.
+With support for **multiple combination modes** and **advanced customization tweaks**, this pack is perfect for players who love personalizing their gear, enjoy aesthetic-focused resource packs, or simply want their equipment to shine exactly the way they imagine.
 
-For users of commands or NBT editors, these naming conventions that change the Glint effects can also be applied to item Lore, to avoid making item's custom Name too long.
+For users of **commands** or **NBT editors,** these naming conventions that change the Glint effects can also be applied to **item Lore**, to avoid making item's custom Name too long.
 
-The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) resource pack series, which means the visual style and overall quality are very close to that collection. If you prefer not to use a mod-dependent resource pack, or if you'd like to replace the default Glint textures with something similar to what this pack can achieve, the series has you covered.
+The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) resource pack series, which means the visual style and overall quality are very close to that collection. If you prefer **not to use a mod-dependent resource pack**, or if you'd like to **replace the default Glint textures** with something similar to what this pack can achieve, the series has you covered.
 
-> If you created an ideal and likable Glint combination with this resource pack but the resource pack series is not included, you can consider using feedback to encourage the author to consider adding it (if possible).
+> If you created an ideal and likable Glint combination with this resource pack but the resource pack series is **not included**, you can consider using **feedback** to encourage the author to consider adding it (if possible).
 
 </details>
 
@@ -34,9 +34,17 @@ The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](ht
 <details>
 <summary>中文（简体）</summary>
 
-本资源包系列通过 **替换游戏内的光效（Glint）纹理，为《Minecraft》带来焕然一新又不失原版风格的光效**，无需安装任何模组即可直接使用。此外，本资源包系列还提供了多种不同风格的光效替代方案，方便玩家根据个人喜好自由搭配，打造更加个性化的视觉体验。
+这是一款《Minecraft》资源包，通过**CIT (Custom Item Textures)** 功能实现可完全自定义的光效。
 
-所有效果均基于资源包实现，不会修改游戏机制，安装简单、兼容性良好，可作为原版光效的美化替换，为装备、物品等带来更加鲜艳、生动且富有层次感的视觉表现。
+玩家无需局限于默认光效，只需**按照特定命名规则对物品重命名**，即可打造独一无二、个性化的Glint光效——该效果不仅作用于手持物品与物品栏图标，盔甲同样能够生效。
+
+资源包支持**多种组合模式**以及**高级自定义微调设置**，非常适合喜爱装备个性化改造、偏好颜值向资源包，或是单纯希望装备呈现出自己设想中理想闪耀效果的玩家。
+
+对于使用**指令**或**NBT编辑器**的用户，这套更改光效光效的命名规则同样可以应用在 **物品的Lore（自定义文本信息）** 上，避免物品自定义名称过于冗长。
+
+本资源包内的光效基于 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包制作而成，视觉风格与整体品质和该系列高度相近。如果你不想使用依赖模组的资源包，或是希望将默认光效纹理替换成本包可实现的同类效果，该系列都可以满足你的需求。
+
+> 如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进上述系列资源包，可以通过**反馈**提议作者在条件允许的情况下将其补充添加。
 
 </details>
 
