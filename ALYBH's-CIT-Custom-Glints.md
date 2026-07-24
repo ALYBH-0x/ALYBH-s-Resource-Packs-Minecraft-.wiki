@@ -50,6 +50,94 @@ The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](ht
 
 
 
+# CONTENT LIST (内容列表)
+
+Below is the list of available Glint effects in this resource pack, including their IDs, names, layers, applicable specific naming conventions and comments.
+
+> 以下是该资源包中可用的光效列表，包含了它的编号、名称、层、可用的特定命名规则和注释信息。
+
+
+
+## COLOR LIST (颜色列表)
+
+<details>
+<summary>English </summary>
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+</details>
+
+
+
+## PATTERN LIST (图案列表)
+
+<details>
+<summary>English </summary>
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+</details>
+
+
+
+## DECORATION LIST (装饰列表)
+
+<details>
+<summary>English </summary>
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+</details>
+
+
+
+## EFFECT LIST (效果列表)
+
+<details>
+<summary>English </summary>
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+</details>
+
+
+
+## EXTRA LIST (额外列表)
+
+<details>
+<summary>English </summary>
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+</details>
+
+
+
 # COMPATIBILITY (兼容性)
 
 <details>
