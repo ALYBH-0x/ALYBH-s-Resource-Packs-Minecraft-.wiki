@@ -83,16 +83,16 @@ Below is the list of available Glint effects in this resource pack, including th
 | b0 | Red (红) | 0 | #red#, #r# | - |
 | b1 | Orange (橙) | 0 | #orange#, #oran# | - |
 | b2 | Yellow (黄) | 0 | #yellow#, #y# | - |
-| b3 | Lime (黄绿) | 0 | #lime#, #yellowgreen#, #limegreen# | - |
+| b3 | Lime (黄绿, 青柠绿) | 0 | #lime#, #yellowgreen#, #limegreen# | - |
 | b4 | Green (绿) | 0 | #green#, #g# | - |
 | b5 | Jade (翠绿) | 0 | #jade#, #jadegreen#, #jadeg#, #turquoisegreen#, #turqgreen#, #turqg# | - |
 | b6 | Turquoise (松石绿) | 0 | #turquoise#, #turq# | - |
 | b7 | Cyan (青) | 0 | #cyan#, #teal# | - |
-| b8 | Azure (天蓝) | 0 | #azure#, #azureblue# | - |
+| b8 | Azure (湛蓝, 天蓝) | 0 | #azure#, #azureblue# | - |
 | b9 | Blue (蓝) | 0 | #blue#, #b# | - |
-| b10 | Violet (蓝紫) | 0 | #violet#, #vio# | - |
+| b10 | Violet (蓝紫, 紫罗兰) | 0 | #violet#, #vio# | - |
 | b11 | Purple (紫) | 0 | #purple#, #purp# | - |
-| b12 | Magenta (品红) | 0 | #magenta#, #m# | - |
+| b12 | Magenta (品红, 洋红) | 0 | #magenta#, #m# | - |
 | b13 | Rose (玫瑰红) | 0 | #rose#, #rosered# | - |
 | b14 | White (白) | 0 | #white#, #w# | - |
 | b15 | Gainsboro (庚斯博罗灰) | 0 | #gainsboro#, #gain# | - |
@@ -101,6 +101,24 @@ Below is the list of available Glint effects in this resource pack, including th
 | b18 | Brown (棕) | 0 | #brown#, #darkorange# | - |
 | b19 | Pink (粉红) | 0 | #pink#, #lightred# | - |
 | b20 | Lavender (薰衣草紫) | 0 | #lavender#, #lave# | - |
+
+</details>
+
+<summary>List of Gradient Color (渐变色列表) </summary>
+
+| S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
+| g0 | Red-Orange-Yellow | (红-橙-黄) | #roy#, #redorangeyellow# | - |
+| g1 | Yellow-Lime-Green | (黄-柠-绿) | #ylg#, #yellowlimegreen# | - |
+| g2 | Cyan-Azure-Blue (青-湛-蓝) | 0 | #cab#, #cyanazureblue# | - |
+| g3 | Blue-Purple-Magenta (蓝-紫-品) | 0 | #bpm#, #bluepurplemagenta# | - |
+| g4 | Red-Green-Blue (红-绿-蓝) | 0 | #rgb#, #redgreenblue# | Horizontal Gradient (水平方向渐变) |
+| g5 | Cyan-Magenta-Yellow (青-品-黄) | 0 | #cmy#, #cyanmagentayellow# | - |
+| g6 | Rainbow (彩虹) | 0 | #rainbow# | - |
+| g7 | NeonRainbow (霓虹彩虹) | 0 | #neon#, #neonrainbow# | - |
+| g8 | Copper (铜) | 0 | #copper#, #bronze# | - |
+| g9 | Silver (银) | 0 | #silver# | - |
+| g10 | Gold (金) | 0 | #gold#, #golden# | - |
 
 </details>
 
