@@ -42,27 +42,35 @@ The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](ht
 
 
 
-## USAGE (使用方法)
+# USAGE (使用方法)
+
+<details>
+<summary>English </summary>
 
 This resource pack determines which specific Glint effect to apply by detecting designated text content within either the item's **name tag (nbt.display.Name)** or **custom lore text (nbt.display.Lore.*)** stored in the **item NBT attributes**. This allows you to enable the custom Glint feature by editing these two NBT tags. 
 
-> 该资源包通过识别位于**物品 NBT 属性**中的 **名称（nbt.display.Name）** 或 **自定义文本信息（nbt.display.Lore.*）** 的特定文本内容来决定如何使用光效效果，这意味着你可以通过修改这两个 NBT 属性来启用自定义光效功能。
-
-![Renaming items using an anvil](https://cdn.modrinth.com/data/G4hTOm0P/images/257f6d70832009ba129aaaea324ac491c4062a7b.png)
-
 For players in **Survival Mode**, **Adventure Mode** and other game modes where **commands are disabled**, you can customize the effects simply by **renaming items using an anvil**.
-
-> 对于**生存模式**、**冒险模式**等**无法启用指令功能**的玩家而言，可以使用铁砧重命名物品进行自定义。
-
-![Changed Glint effects with item Lore](https://cdn.modrinth.com/data/G4hTOm0P/images/309813dd003c177995066fbccb63df81977174e7_350.webp)
 
 For users of **commands** or **NBT editors,** these naming conventions that change the Glint effects can also be applied to **item Lore**, to avoid making item's custom Name too long.
 
-> 对于使用**指令**或**NBT编辑器**的玩家，这套更改光效光效的命名规则同样可以应用在 **物品的Lore（自定义文本信息）** 上，以避免物品自定义名称过于冗长。
-
 If you created an ideal and likable Glint combination with this resource pack but the [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) resource pack series is **not included**, you can consider using **feedback** to encourage the author to consider adding it (if possible).
 
-> 如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包，可以通过**反馈**提议作者在条件允许的情况下考虑将其补充添加。
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+该资源包通过识别位于**物品 NBT 属性**中的 **名称（nbt.display.Name）** 或 **自定义文本信息（nbt.display.Lore.*）** 的特定文本内容来决定如何使用光效效果，这意味着你可以通过修改这两个 NBT 属性来启用自定义光效功能。
+
+对于**生存模式**、**冒险模式**等**无法启用指令功能**的玩家而言，可以使用铁砧重命名物品进行自定义。
+
+对于使用**指令**或**NBT编辑器**的玩家，这套更改光效光效的命名规则同样可以应用在 **物品的Lore（自定义文本信息）** 上，以避免物品自定义名称过于冗长。
+
+如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包，可以通过**反馈**提议作者在条件允许的情况下考虑将其补充添加。
+
+</details>
 
 
 
