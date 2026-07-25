@@ -250,7 +250,14 @@ Below is the list of available Glint effects in this resource pack, including th
 
 </details>
 
-
+| 部件编号 | 名称 | 层 | 命名规则 | 注释信息 |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
+| p0 | 二进制 | 15 | #binary#, #binarycode#, #code# | - |
+| p1 | 泡泡 | 15 | #bubble# | - |
+| p2 | 方框 | 15 | #frame#, #rect#, #rectframe#, #rectangle#, #rectangleframe# | - |
+| p3 | 心形 | 15 | #heart#, #love# | - |
+| p4 | PCB 走线 | 15 | #pcb#, #pcbtrace#, #pcbtraces# | - |
+| p5 | SGA 符号 | 15 | #sga#, #standardgalacticalphabet# | - |
 
 ## DECORATION LIST (装饰列表)
 
