@@ -119,6 +119,20 @@ Below is the list of available Glint effects in this resource pack, including th
 </details>
 
 <details>
+<summary>English </summary>
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+</details>
+
+
+
+<details>
 <summary>List of Gradient Color (渐变色列表) </summary>
 
 | S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
@@ -138,6 +152,20 @@ Below is the list of available Glint effects in this resource pack, including th
 </details>
 
 <details>
+<summary>English </summary>
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+</details>
+
+
+
+<details>
 <summary>List of Special Color (特殊色列表) </summary>
 
 | S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
@@ -147,10 +175,32 @@ Below is the list of available Glint effects in this resource pack, including th
 
 </details>
 
+<details>
+<summary>English </summary>
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+</details>
+
+
+
 ## PATTERN LIST (图案列表)
 
 <details>
 <summary>English </summary>
+
+| Part Number | Name | Layer | Conventions | Comments |
+| p0 | Binary | 15 | #binary#, #binarycode#, #code# | - |
+| p1 | Bubble | 15 | #bubble# | - |
+| p2 | Rect. Frame | 15 | #frame#, #rect#, #rectframe#, #rectangle#, #rectangleframe# | - |
+| p3 | Heart | 15 | #heart#, #love# | - |
+| p4 | PCB Traces | 15 | #pcb#, #pcbtrace#, #pcbtraces# | - |
+| p5 | SGA | 15 | #sga#, #standardgalacticalphabet# | - |
 
 </details>
 
