@@ -158,31 +158,43 @@ Below is the list of available Glint effects in this resource pack, including th
 <details>
 <summary>List of Gradient Color (渐变色列表) </summary>
 
-| S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
-| ---- | ------------------ | -- | -------------------------- | ---------------------- |
-| g0 | Red-Orange-Yellow (红-橙-黄) | 0 | #roy#, #redorangeyellow# | - |
-| g1 | Yellow-Lime-Green (黄-柠-绿) | 0 | #ylg#, #yellowlimegreen# | - |
-| g2 | Cyan-Azure-Blue (青-湛-蓝) | 0 | #cab#, #cyanazureblue# | - |
-| g3 | Blue-Purple-Magenta (蓝-紫-品) | 0 | #bpm#, #bluepurplemagenta# | - |
-| g4 | Red-Green-Blue (红-绿-蓝) | 0 | #rgb#, #redgreenblue# | Horizontal Gradient (水平方向渐变) |
-| g5 | Cyan-Magenta-Yellow (青-品-黄) | 0 | #cmy#, #cyanmagentayellow# | - |
-| g6 | Rainbow (彩虹) | 0 | #rainbow# | - |
-| g7 | NeonRainbow (霓虹彩虹) | 0 | #neon#, #neonrainbow# | - |
-| g8 | Copper (铜) | 0 | #copper#, #bronze# | - |
-| g9 | Silver (银) | 0 | #silver# | - |
-| g10 | Gold (金) | 0 | #gold#, #golden# | - |
-
-</details>
-
 <details>
 <summary>English </summary>
 
+| Part Number | Name | Layer | Conventions | Comments |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
+| g0 | Red-Orange-Yellow | 0 | #roy#, #redorangeyellow# | - |
+| g1 | Yellow-Lime-Green | 0 | #ylg#, #yellowlimegreen# | - |
+| g2 | Cyan-Azure-Blue | 0 | #cab#, #cyanazureblue# | - |
+| g3 | Blue-Purple-Magenta | 0 | #bpm#, #bluepurplemagenta# | - |
+| g4 | Red-Green-Blue | 0 | #rgb#, #redgreenblue# | Horizontal Gradient |
+| g5 | Cyan-Magenta-Yellow | 0 | #cmy#, #cyanmagentayellow# | - |
+| g6 | Rainbow | 0 | #rainbow# | - |
+| g7 | NeonRainbow | 0 | #neon#, #neonrainbow# | - |
+| g8 | Copper | 0 | #copper#, #bronze# | - |
+| g9 | Silver | 0 | #silver# | - |
+| g10 | Gold | 0 | #gold#, #golden# | - |
+
 </details>
-
-
 
 <details>
 <summary>中文（简体）</summary>
+
+| 部件编号 | 名称 | 层 | 命名规则 | 注释信息 |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
+| g0 | 红-橙-黄 | 0 | #roy#, #redorangeyellow# | - |
+| g1 | 黄-柠-绿 | 0 | #ylg#, #yellowlimegreen# | - |
+| g2 | 青-湛-蓝 | 0 | #cab#, #cyanazureblue# | - |
+| g3 | 蓝-紫-品 | 0 | #bpm#, #bluepurplemagenta# | - |
+| g4 | 红-绿-蓝 | 0 | #rgb#, #redgreenblue# | 水平方向渐变 |
+| g5 | 青-品-黄 | 0 | #cmy#, #cyanmagentayellow# | - |
+| g6 | 彩虹 | 0 | #rainbow# | - |
+| g7 | 霓虹彩虹 | 0 | #neon#, #neonrainbow# | - |
+| g8 | 铜 | 0 | #copper#, #bronze# | - |
+| g9 | 银 | 0 | #silver# | - |
+| g10 | 金 | 0 | #gold#, #golden# | - |
+
+</details>
 
 </details>
 
@@ -191,22 +203,25 @@ Below is the list of available Glint effects in this resource pack, including th
 <details>
 <summary>List of Special Color (特殊色列表) </summary>
 
-| S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
-| ---- | ------------------ | -- | -------------------------- | ---------------------- |
-| s0 | None | 0 | #none# | To disable Color Glints (用于禁用颜色光效) |
-| s1 | ChromeYellow | 0 | #chromeyellow#, #chroy# | Unexpectedly popular so... (意外地受欢迎所以加了) |
-
-</details>
-
 <details>
 <summary>English </summary>
 
+| S.Number | Name | Layer | Conventions | Comments |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
+| s0 | None | 0 | #none# | To disable Color Glints |
+| s1 | ChromeYellow | 0 | #chromeyellow#, #chroy# | Unexpectedly popular so... |
+
 </details>
-
-
 
 <details>
 <summary>中文（简体）</summary>
+
+| 部件编号 | 名称 | 层 | 命名规则 | 注释信息 |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
+| s0 | 无色 | 0 | #none# | 用于禁用颜色光效 |
+| s1 | 铬黄渐变 | 0 | #chromeyellow#, #chroy# | 意外地受欢迎所以加了 |
+
+</details>
 
 </details>
 
