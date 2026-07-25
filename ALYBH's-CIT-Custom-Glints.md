@@ -95,7 +95,7 @@ Below is the list of available Glint effects in this resource pack, including th
 <details>
 <summary>English </summary>
 
-| S.Number | Name | Layer | Conventions | Comments |
+| Part Number | Name | Layer | Conventions | Comments |
 | ---- | ------------------ | -- | -------------------------- | ---------------------- |
 | b0 | Red | 0 | #red#, #r# | - |
 | b1 | Orange | 0 | #orange#, #oran# | - |
@@ -124,7 +124,7 @@ Below is the list of available Glint effects in this resource pack, including th
 <details>
 <summary>中文（简体）</summary>
 
-| 编号 | 名称 | 层 | 命名规则 | 注释信息 |
+| 部件编号 | 名称 | 层 | 命名规则 | 注释信息 |
 | ---- | ------------------ | -- | -------------------------- | ---------------------- |
 | b0 | 红 | 0 | #red#, #r# | - |
 | b1 | 橙 | 0 | #orange#, #oran# | - |
@@ -295,7 +295,7 @@ Below is the list of available Glint effects in this resource pack, including th
 
 Compatible with **Minecraft Java Edition 1.13 and newer**.
 
-**Requires a CIT-supporting (Espeically CIT Resewn's CIT Enchantment) mod such as CIT Resewn.**
+**Requires a CIT-supporting (Espeically CIT Resewn's CIT Enchantment) mod such as [CIT Resewn](https://modrinth.com/project/otVJckYQ).**
 
 Since this pack **doesn't modify any original textures and only leverages CIT mod features**, it is fully compatible with [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) and other similar Glint replacement texture packs. They don't share or overwrite each other's file structures, so they can coexist and work together seamlessly.
 
@@ -310,7 +310,7 @@ Also, its file structures and textures properties are designd to compatible with
 
 兼容 **《Minecraft》Java 版 1.13 及以上** 的版本。
 
-**需要安装支持 CIT（尤其是支持 CIT Resewn 的 CIT 附魔功能）的模组，例如 CIT Resewn 。**
+**需要安装支持 CIT（尤其是支持 CIT Resewn 的 CIT 附魔功能）的模组，例如 [CIT Resewn](https://modrinth.com/project/otVJckYQ) 。**
 
 由于本资源包**未修改任何原版纹理，仅调用CIT模组的功能** ，因此可与 [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) 以及其他同类替换光效的资源包完全兼容。各资源包不会共用或互相覆盖文件结构，能够共存并流畅协同运行。
 
