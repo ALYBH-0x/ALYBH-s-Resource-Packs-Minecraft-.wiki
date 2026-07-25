@@ -21,7 +21,7 @@ Instead of settling for the default Glint, players can **rename items following 
 
 With support for **multiple combination modes** and **advanced customization tweaks**, this pack is perfect for players who love personalizing their gear, enjoy aesthetic-focused resource packs, or simply want their equipment to shine exactly the way they imagine.
 
-The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) resource pack series, which means the visual style and overall quality are very close to that collection. If you prefer **not to use a mod-dependent resource pack**, or if you'd like to **replace the default Glint textures** with something similar to what this pack can achieve, the series has you covered.
+> The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) resource pack series, which means the visual style and overall quality are very close to that collection. If you prefer **not to use a mod-dependent resource pack**, or if you'd like to **replace the default Glint textures** with something similar to what this pack can achieve, the series has you covered.
 
 </details>
 
@@ -32,11 +32,11 @@ The Glint effects in this pack are built upon the [ALYBH-REnchantment Glints](ht
 
 这是一款《Minecraft》资源包，通过**CIT (Custom Item Textures)** 功能实现可完全自定义的光效。
 
-玩家无需局限于默认光效，只需**按照特定命名规则对物品重命名**，即可打造独一无二、个性化的Glint光效——该效果不仅作用于手持物品与物品栏图标，盔甲同样能够生效。
+玩家无需局限于默认光效，只需**按照特定命名规则对物品重命名**，即可打造独一无二、个性化的光效——该效果不仅作用于手持物品与物品栏图标，盔甲同样能够生效。
 
-资源包支持**多种组合模式**以及**高级自定义微调设置**，非常适合喜爱装备个性化改造、偏好颜值向资源包，或是单纯希望装备呈现出自己设想中理想闪耀效果的玩家。
+资源包支持**多种组合模式**以及**高级自定义微调设置**，非常适合喜爱装备个性化改造、偏好以审美观点为中心的资源包，或是单纯希望装备呈现出自己设想中理想光效效果的玩家。
 
-本资源包内的光效基于 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包制作而成，视觉风格与整体品质和该系列高度相近。如果你不想使用依赖模组的资源包，或是希望将默认光效纹理替换成本包可实现的同类效果，该系列都可以满足你的需求。
+> 本资源包内的光效基于 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包制作而成，视觉风格与整体品质和该系列高度相近。如果你不想使用依赖模组的资源包，或是希望将默认光效纹理替换成本包可实现的同类效果，该系列都可以满足你的需求。
 
 </details>
 
@@ -53,7 +53,7 @@ For players in **Survival Mode**, **Adventure Mode** and other game modes where 
 
 For users of **commands** or **NBT editors,** these naming conventions that change the Glint effects can also be applied to **item Lore**, to avoid making item's custom Name too long.
 
-If you created an ideal and likable Glint combination with this resource pack but the [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) resource pack series is **not included**, you can consider using **feedback** to encourage the author to consider adding it (if possible).
+> If you created an ideal and likable Glint combination with this resource pack but the [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) resource pack series is **not included**, you can consider using **feedback** to encourage the author to consider adding it (if possible).
 
 </details>
 
@@ -68,7 +68,7 @@ If you created an ideal and likable Glint combination with this resource pack bu
 
 对于使用**指令**或**NBT编辑器**的玩家，这套更改光效光效的命名规则同样可以应用在 **物品的Lore（自定义文本信息）** 上，以避免物品自定义名称过于冗长。
 
-如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包，可以通过**反馈**提议作者在条件允许的情况下考虑将其补充添加。
+> 如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包，可以通过**反馈**提议作者在条件允许的情况下考虑将其补充添加。
 
 </details>
 
