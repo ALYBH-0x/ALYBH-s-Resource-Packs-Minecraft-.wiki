@@ -64,6 +64,8 @@ If you created an ideal and likable Glint combination with this resource pack bu
 
 > 如果你借助本资源包搭配出了心仪满意且受欢迎的光效组合，但该组合并未被收录进 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包，可以通过**反馈**提议作者在条件允许的情况下考虑将其补充添加。
 
+
+
 # CONTENT LIST (内容列表)
 
 Below is the list of available Glint effects in this resource pack, including their IDs, names, layers, applicable specific naming conventions and comments.
@@ -104,6 +106,7 @@ Below is the list of available Glint effects in this resource pack, including th
 
 </details>
 
+<details>
 <summary>List of Gradient Color (渐变色列表) </summary>
 
 | S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
@@ -122,7 +125,15 @@ Below is the list of available Glint effects in this resource pack, including th
 
 </details>
 
+<details>
+<summary>List of Special Color (特殊色列表) </summary>
 
+| S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
+| s0 | None | 0 | #none# | To disable Color Glints (用于禁用颜色光效) |
+| s1 | ChromeYellow | 0 | #chromeyellow#, #chroy# | Unexpectedly popular so... (意外地受欢迎所以加了) |
+
+</details>
 
 ## PATTERN LIST (图案列表)
 
