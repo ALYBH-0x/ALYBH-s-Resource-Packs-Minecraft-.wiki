@@ -76,9 +76,13 @@ For users of **commands** or **NBT editors,** these naming conventions that chan
 
 # CONTENT LIST (内容列表)
 
-Below is the list of available Glint effects in this resource pack, including their IDs, names, layers, applicable specific naming conventions and comments.
+Below is the list of available Glint effects in this resource pack, including their IDs, names, layers, applicable specific naming conventions and comments. 
+
+**Only one** texture on the same layer can take effect (the priority depends on its position in the file structure), while textures on different layers can take effect simultaneously, with textures on **higher layers being displayed in the foreground**.
 
 > 以下是该资源包中可用的光效列表，包含了它的编号、名称、层、可用的特定命名规则和注释信息。
+
+> 相同层的纹理只能有**其中一个**生效（优先级取决于它在文件结构中的位置），不同层的纹理可以同时生效，且**层越高的纹理显示越靠前**。
 
 <details>
 <summary>List (列表) </summary>
@@ -119,8 +123,8 @@ Below is the list of available Glint effects in this resource pack, including th
 
 | S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
 | ---- | ------------------ | -- | -------------------------- | ---------------------- |
-| g0 | Red-Orange-Yellow | (红-橙-黄) | #roy#, #redorangeyellow# | - |
-| g1 | Yellow-Lime-Green | (黄-柠-绿) | #ylg#, #yellowlimegreen# | - |
+| g0 | Red-Orange-Yellow (红-橙-黄) | 0 | #roy#, #redorangeyellow# | - |
+| g1 | Yellow-Lime-Green (黄-柠-绿) | 0 | #ylg#, #yellowlimegreen# | - |
 | g2 | Cyan-Azure-Blue (青-湛-蓝) | 0 | #cab#, #cyanazureblue# | - |
 | g3 | Blue-Purple-Magenta (蓝-紫-品) | 0 | #bpm#, #bluepurplemagenta# | - |
 | g4 | Red-Green-Blue (红-绿-蓝) | 0 | #rgb#, #redgreenblue# | Horizontal Gradient (水平方向渐变) |
