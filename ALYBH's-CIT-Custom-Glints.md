@@ -92,6 +92,9 @@ Below is the list of available Glint effects in this resource pack, including th
 <details>
 <summary>List of Base Color (基础色列表) </summary>
 
+<details>
+<summary>English </summary>
+
 | S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
 | ---- | ------------------ | -- | -------------------------- | ---------------------- |
 | b0 | Red (红) | 0 | #red#, #r# | - |
@@ -119,16 +122,36 @@ Below is the list of available Glint effects in this resource pack, including th
 </details>
 
 <details>
-<summary>English </summary>
-
-</details>
-
-
-
-<details>
 <summary>中文（简体）</summary>
 
+| S.Number (编号) | Name (名称) | Layer (层) | Conventions (命名规则) | Comments (注释信息) |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
+| b0 | Red (红) | 0 | #red#, #r# | - |
+| b1 | Orange (橙) | 0 | #orange#, #oran# | - |
+| b2 | Yellow (黄) | 0 | #yellow#, #y# | - |
+| b3 | Lime (黄绿, 青柠绿) | 0 | #lime#, #yellowgreen#, #limegreen# | - |
+| b4 | Green (绿) | 0 | #green#, #g# | - |
+| b5 | Jade (翠绿) | 0 | #jade#, #jadegreen#, #jadeg#, #turquoisegreen#, #turqgreen#, #turqg# | - |
+| b6 | Turquoise (松石绿) | 0 | #turquoise#, #turq# | - |
+| b7 | Cyan (青) | 0 | #cyan#, #teal# | - |
+| b8 | Azure (湛蓝, 天蓝) | 0 | #azure#, #azureblue# | - |
+| b9 | Blue (蓝) | 0 | #blue#, #b# | - |
+| b10 | Violet (蓝紫, 紫罗兰) | 0 | #violet#, #vio# | - |
+| b11 | Purple (紫) | 0 | #purple#, #purp# | - |
+| b12 | Magenta (品红, 洋红) | 0 | #magenta#, #m# | - |
+| b13 | Rose (玫瑰红) | 0 | #rose#, #rosered# | - |
+| b14 | White (白) | 0 | #white#, #w# | - |
+| b15 | Gainsboro (庚斯博罗灰) | 0 | #gainsboro#, #gain# | - |
+| b16 | LightGray (浅灰) | 0 | #lightgray#, #lg# | - |
+| b17 | Gray (灰) | 0 | #gray#, #darksilver# | - |
+| b18 | Brown (棕) | 0 | #brown#, #darkorange# | - |
+| b19 | Pink (粉红) | 0 | #pink#, #lightred# | - |
+| b20 | Lavender (薰衣草紫) | 0 | #lavender#, #lave# | - |
+
 </details>
+
+</details>
+
 
 
 
@@ -195,6 +218,7 @@ Below is the list of available Glint effects in this resource pack, including th
 <summary>English </summary>
 
 | Part Number | Name | Layer | Conventions | Comments |
+| ---- | ------------------ | -- | -------------------------- | ---------------------- |
 | p0 | Binary | 15 | #binary#, #binarycode#, #code# | - |
 | p1 | Bubble | 15 | #bubble# | - |
 | p2 | Rect. Frame | 15 | #frame#, #rect#, #rectframe#, #rectangle#, #rectangleframe# | - |
