@@ -79,9 +79,9 @@ For users of **commands** or **NBT editors,** these naming conventions that chan
 <details>
 <summary>English</summary>
 
-**Before enabling this resource pack, make sure you have installed all prerequisites listed in the _Compatibility_ section of this page.**
+**Before enabling this resource pack, make sure you have installed all prerequisites listed in the _COMPATIBILITY_ section of this page.**
 
-This resource pack applies custom Glint effects by detecting specific naming rules. Therefore, you should first familiarize yourself with the available naming rules and what they represent. The **Contents** section of this page lists all available components, such as colors, patterns, and more. When using the pack for the first time, you may want to keep this Wiki handy for reference.
+This resource pack applies custom Glint effects by detecting specific naming rules. Therefore, you should first familiarize yourself with the available naming rules and what they represent. The **CONTENTS LISTS** section of this page lists all available components, such as colors, patterns, and more. When using the pack for the first time, you may want to keep this Wiki handy for reference.
 
 In addition to using individual components, you can freely combine multiple available components to create your own Glint effects. However, keep in mind that **only one texture from the same layer can take effect** (its priority depends on its position within the file structure). Textures from **different layers** can all be applied simultaneously, with no restriction on their order or quantity, and **textures on higher layers will always be rendered above those on lower layers**.
 
