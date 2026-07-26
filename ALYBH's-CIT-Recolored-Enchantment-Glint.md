@@ -8,6 +8,8 @@ This pack uses CIT (Custom Item Textures) to assign Glint colors. It helps you q
 
 - Modrinth: https://modrinth.com/project/1gDvF76D
 
+![Preview](https://cdn.modrinth.com/data/1gDvF76D/images/a17f7449f576d412d67b0b9e8243fb6e3dc2b504_350.webp)
+
 
 
 # INTRODUCTION (介绍)
