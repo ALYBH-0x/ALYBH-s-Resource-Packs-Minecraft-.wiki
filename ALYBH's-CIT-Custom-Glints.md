@@ -81,11 +81,11 @@ For users of **commands** or **NBT editors,** these naming conventions that chan
 
 **Before enabling this resource pack, make sure you have installed all prerequisites listed in the _COMPATIBILITY_ section of this page.**
 
-This resource pack applies custom Glint effects by detecting specific naming rules. Therefore, you should first familiarize yourself with the available naming rules and what they represent. The **CONTENTS LIST** section of this page lists all available components, such as colors, patterns, and more. When using the pack for the first time, you may want to keep this Wiki handy for reference.
+This resource pack applies custom Glint effects by detecting specific naming conventions. Therefore, you should first familiarize yourself with the available naming conventions and what they represent. The **CONTENTS LIST** section of this page lists all available components, such as colors, patterns, and more. When using the pack for the first time, you may want to keep this Wiki handy for reference.
 
 In addition to using individual components, you can freely combine multiple available components to create your own Glint effects. However, keep in mind that **only one texture from the same layer can take effect** (its priority depends on its position within the file structure). Textures from **different layers** can all be applied simultaneously, with no restriction on their order or quantity, and **textures on higher layers will always be rendered above those on lower layers**.
 
-For example, the following naming rule applies an **Azure** Glint color texture together with the **Bubble** pattern texture and the **Dust** decorative texture:
+For example, the following naming convention applies an **Azure** Glint color texture together with the **Bubble** pattern texture and the **Dust** decorative texture:
 
 	#azure#bubble#dust#
 
@@ -95,7 +95,7 @@ You can edit the custom Glint combination applied to an item in either of the fo
 
 2. Add custom **Lore** to the item using **commands** or an **NBT editor**.
 
-These naming rules are **case-insensitive** and **position-independent**. You can place them anywhere you like, such as at the beginning or end of the item's name, or on any line of its Lore, for example:
+These naming conventions are **case-insensitive** and **position-independent**. You can place them anywhere you like, such as at the beginning or end of the item's name, or on any line of its Lore, for example:
 
 	Item Name#azure#bubble#dust#
 
