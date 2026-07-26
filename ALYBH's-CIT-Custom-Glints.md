@@ -421,7 +421,7 @@ Compatible with **Minecraft Java Edition 1.13 and newer**.
 
 Since this pack **doesn't modify any original textures and only leverages CIT mod features**, it is fully compatible with [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) and other similar Glint replacement texture packs. They don't share or overwrite each other's file structures, so they can coexist and work together seamlessly.
 
-Also, its file structures and textures properties are designd to compatible with [ALYBH's CIT Recolored Enchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH's-CIT-Recolored-Enchantment-Glint)
+Also, its file structures and textures properties are designd to compatible with [ALYBH's CIT Recolored Enchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH's-CIT-Recolored-Enchantment-Glints).
 
 </details>
 
@@ -436,7 +436,7 @@ Also, its file structures and textures properties are designd to compatible with
 
 由于本资源包**未修改任何原版纹理，仅调用CIT模组的功能** ，因此可与 [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) 以及其他同类替换光效的资源包完全兼容。各资源包不会共用或互相覆盖文件结构，能够共存并流畅协同运行。
 
-同时，其文件结构与纹理属性经过设计，可兼容 [ALYBH's CIT Recolored Enchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH's-CIT-Recolored-Enchantment-Glint)
+同时，其文件结构与纹理属性经过设计，可兼容 [ALYBH's CIT Recolored Enchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH's-CIT-Recolored-Enchantment-Glints)。
 
 
 </details>
