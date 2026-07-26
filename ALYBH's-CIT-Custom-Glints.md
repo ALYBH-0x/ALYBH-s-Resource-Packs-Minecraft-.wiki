@@ -89,6 +89,12 @@ For example, the following naming rule applies an **Azure** Glint color texture 
 
 	#azure#bubble#dust#
 
+You can edit the custom Glint combination applied to an item in either of the following ways. Of course, you are also free to use any other method you prefer (such as directly editing the data or using a compatible mod).
+
+1. Rename the item using an **Anvil**. You can also change the item's name using **commands** or an **NBT editor**.
+
+2. Add custom **Lore** to the item using **commands** or an **NBT editor**.
+
 These naming rules are **case-insensitive** and **position-independent**. You can place them anywhere you like, such as at the beginning or end of the item's name, or on any line of its Lore, for example:
 
 	Item Name#azure#bubble#dust#
@@ -105,20 +111,14 @@ These naming rules are **case-insensitive** and **position-independent**. You ca
 
 	Custom Lore Line 1
 	Custom Lore Line 2
-	#azure#bubble#dust#
+	#azure##bubble#dust#
 
 ***
 
 	Custom Lore Line 1
-	#azure#bubble#dust#
+	#bubble#dust#
 	Custom Lore Line 3
-	Custom Lore Line 4
-
-You can edit the custom Glint combination applied to an item in either of the following ways. Of course, you are also free to use any other method you prefer (such as directly editing the data or using a compatible mod).
-
-1. Rename the item using an **Anvil**. You can also change the item's name using **commands** or an **NBT editor**.
-
-2. Add custom **Lore** to the item using **commands** or an **NBT editor**.
+	Custom Lore#azure# Line 4
 
 </details>
 
@@ -136,6 +136,12 @@ You can edit the custom Glint combination applied to an item in either of the fo
 这是一个例子，可以为物品增加**湛蓝色**的光效颜色纹理，并同时为它添加**泡泡**图案纹理和**流沙**装饰纹理：
 
 	#azure#bubble#dust#
+
+你可以通过以下两种方式来编辑想要在物品上使用的自定义光效组合，当然，你也可以用其他你喜欢的方式（例如直接编辑或使用特定的模组）去编辑。
+
+1. 可以通过直接将物品放置在**铁砧**上以物品重命名的方式来为物品修改名称。此外，你还可以使用**指令**或**NBT编辑器**为物品修改名称。
+
+2. 使用**指令**或**NBT编辑器**便可以为物品添加自定义文本信息。
 
 这些命名规则对大小写和所处位置不敏感，你可以将其放置在想要的任何位置，比如物品名称的最前方或最后方，又或者描述信息的任意一行等，例如：
 
@@ -158,15 +164,9 @@ You can edit the custom Glint combination applied to an item in either of the fo
 ***
 
 	自定义文本信息行1
-	#azure#bubble#dust#
+	bubble#dust#
 	自定义文本信息行3
-	自定义文本信息行4
-
-你可以通过以下两种方式来编辑想要在物品上使用的自定义光效组合，当然，你也可以用其他你喜欢的方式（例如直接编辑或使用特定的模组）去编辑。
-
-1. 可以通过直接将物品放置在**铁砧**上以物品重命名的方式来为物品修改名称。此外，你还可以使用**指令**或**NBT编辑器**为物品修改名称。
-
-2. 使用**指令**或**NBT编辑器**便可以为物品添加自定义文本信息。
+	自定义#azure#文本信息行4
 
 </details>
 
