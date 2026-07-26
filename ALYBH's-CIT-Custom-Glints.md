@@ -1,6 +1,6 @@
 # SUMMARY (概要)
 
-**✨ALYBH's CIT Custom Glints (ALYHB的 CIT 自定义附魔光效)**
+**✨ALYBH's CIT Custom Glints (ALYBH的 CIT 自定义附魔光效)**
 
 Customize your Glint effect with CIT (Custom Item Textures)! Adapted form ALYBH-REnchantment Glints! Compatible with Minecraft: Java Edition 1.13 and newer!
 
