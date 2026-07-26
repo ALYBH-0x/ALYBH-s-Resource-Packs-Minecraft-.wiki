@@ -81,7 +81,7 @@ For users of **commands** or **NBT editors,** these naming conventions that chan
 
 **Before enabling this resource pack, make sure you have installed all prerequisites listed in the _COMPATIBILITY_ section of this page.**
 
-This resource pack applies custom Glint effects by detecting specific naming rules. Therefore, you should first familiarize yourself with the available naming rules and what they represent. The **CONTENTS LISTS** section of this page lists all available components, such as colors, patterns, and more. When using the pack for the first time, you may want to keep this Wiki handy for reference.
+This resource pack applies custom Glint effects by detecting specific naming rules. Therefore, you should first familiarize yourself with the available naming rules and what they represent. The **CONTENTS LIST** section of this page lists all available components, such as colors, patterns, and more. When using the pack for the first time, you may want to keep this Wiki handy for reference.
 
 In addition to using individual components, you can freely combine multiple available components to create your own Glint effects. However, keep in mind that **only one texture from the same layer can take effect** (its priority depends on its position within the file structure). Textures from **different layers** can all be applied simultaneously, with no restriction on their order or quantity, and **textures on higher layers will always be rendered above those on lower layers**.
 
@@ -133,7 +133,7 @@ You can edit the custom Glint combination applied to an item in either of the fo
 
 除了单独使用，你还可以从可用的内容中挑选出需要的部分来进行组合。但需要注意的是：相同层的纹理只能有**其中一个**生效（优先级取决于它在文件结构中的位置）；不同层的纹理可以同时生效，顺序和数量都不受限制，且**层越高的纹理显示越靠前**。		
 
-这是一个例子，可以为物品增加湛蓝色的光效颜色纹理，并同时为它添加泡泡图案纹理和流沙装饰纹理：
+这是一个例子，可以为物品增加**湛蓝色**的光效颜色纹理，并同时为它添加**泡泡**图案纹理和**流沙**装饰纹理：
 
 	#azure#bubble#dust#
 
