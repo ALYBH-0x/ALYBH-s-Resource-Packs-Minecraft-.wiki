@@ -57,18 +57,18 @@ The list below shows each Glint color and the enchantments associated with it. I
 <summary>English </summary>
 
 | Color | Enchantments | Comments |
-| Red | - | - |
-| Orange | - | - |
-| Lime | - | - |
-| Turquoise | - | - |
-| Azure | - | - |
-| Lavender | - | - |
-| Magenta | - | - |
-| LightGray | - | - |
-| Gold | - | - |
-| Rainbow | - | - |
-| Gray | - | - |
-
+| - | - | - |
+| Red | Sharpness, Smite, Bane of Arthropods, Knockback, Fire Aspect, Looting, Sweeping Edge, Lunge | - |
+| Orange | Density, Breach, Wind Burst | - |
+| Lime | Unbreaking, Efficiency, Fortune, Silk Touch | - |
+| Turquoise | Loyalty, Channeling, Riptide, Impaling | - |
+| Azure | Luck of the Sea, Lure | - |
+| Lavender | Quick Charge, Multishot, Piercing | - |
+| Magenta | Power, Punch, Flame, Infinity | - |
+| Light Gray | Protection, Fire Protection, Feather Falling, Blast Protection, Projectile Protection, Thorns, Respiration, Aqua Affinity, Depth Strider, Frost Walker, Soul Speed, Swift Sneak | - |
+| Gold | Any enchantment at level V or higher, Efficiency IV, Protection IV, Piercing IV | Applied on top of all Glint textures above, making the Glint appear brighter. |
+| Rainbow | Mending | Applied on top of all Glint textures above, adding a color-shifting effect to the Glint. |
+| Gray | Curse of Vanishing, Curse of Binding | Applied on top of all Glint textures above, making the Glint appear darker. |
 
 </details>
 
@@ -77,6 +77,17 @@ The list below shows each Glint color and the enchantments associated with it. I
 
 | 颜色 | 附魔 | 注释信息 |
 | - | - | - |
+| 红 | 锋利、亡灵杀手、节肢杀手、击退、火焰附加、抢夺、横扫之刃、突刺 | - |
+| 橙 | 致密、破甲、风爆 | - |
+| 黄绿 | 耐久、效率、时运、精准采集 | - |
+| 松石绿 | 忠诚、引雷、激流、穿刺 | - |
+| 湛蓝 | 海之眷顾、饵钓 | - |
+| 薰衣草紫 | 快速装填、多重射击、穿透 | - |
+| 洋红 | 力量、冲击、火矢、无限 | - |
+| 淡灰 | 保护、火焰保护、摔落缓冲、爆炸保护、弹射物保护、荆棘、水下呼吸、水下速掘、深海探索者、冰霜行者、灵魂疾行、迅捷潜行 | - |
+| 金 | 任何等级不低于5的附魔、效率4、保护4、穿透4 | 叠加于以上所有纹理之上，会使光效变成亮色 |
+| 彩虹 | 经验修补 | 叠加于以上所有纹理之上，会使光效附带变色效果 |
+| 灰 | 消失诅咒、绑定诅咒 | 叠加于以上所有纹理之上，会使光效变成深色 |
 
 </details>
 
