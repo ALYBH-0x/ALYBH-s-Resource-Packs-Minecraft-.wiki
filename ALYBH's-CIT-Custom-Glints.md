@@ -36,7 +36,7 @@ With support for **multiple combination modes** and **advanced customization twe
 
 资源包支持**多种组合模式**以及**高级自定义微调设置**，非常适合喜爱装备个性化改造、偏好以审美观点为中心的资源包，或是单纯希望装备呈现出自己设想中理想光效效果的玩家。
 
-> 本资源包内的光效基于 [ALYBH-REnchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH%E2%80%90REnchantment-Glints) 系列资源包制作而成，视觉风格与整体品质和该系列高度相近。如果你不想使用依赖模组的资源包，或是希望将默认光效纹理替换成本包可实现的同类效果，该系列都可以满足你的需求。
+> 本资源包中的光效效果改编自 [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) 系列资源包，因此在视觉风格和整体品质上都与该系列保持高度一致。如果你不希望使用依赖模组的资源包，或想为原版默认光效替换成与本资源包类似的效果，那么该系列资源包会是一个不错的选择。
 
 </details>
 
