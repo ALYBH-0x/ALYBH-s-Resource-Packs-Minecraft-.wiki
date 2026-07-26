@@ -74,6 +74,104 @@ For users of **commands** or **NBT editors,** these naming conventions that chan
 
 
 
+# TUTORIAL  (使用教程)
+
+<details>
+<summary>English</summary>
+
+**Before enabling this resource pack, make sure you have installed all prerequisites listed in the _Compatibility_ section of this page.**
+
+This resource pack applies custom Glint effects by detecting specific naming rules. Therefore, you should first familiarize yourself with the available naming rules and what they represent. The **Contents** section of this page lists all available components, such as colors, patterns, and more. When using the pack for the first time, you may want to keep this Wiki handy for reference.
+
+In addition to using individual components, you can freely combine multiple available components to create your own Glint effects. However, keep in mind that **only one texture from the same layer can take effect** (its priority depends on its position within the file structure). Textures from **different layers** can all be applied simultaneously, with no restriction on their order or quantity, and **textures on higher layers will always be rendered above those on lower layers**.
+
+For example, the following naming rule applies an **Azure** Glint color texture together with the **Bubble** pattern texture and the **Dust** decorative texture:
+
+	#azure#bubble#dust#
+
+These naming rules are **case-insensitive** and **position-independent**. You can place them anywhere you like, such as at the beginning or end of the item's name, or on any line of its Lore, for example:
+
+	Item Name#azure#bubble#dust#
+
+***
+
+	#bubble##dust#Item Name#azure#
+
+***
+
+	#dust#Item#bubble# Name#azure#
+
+***
+
+	Custom Lore Line 1
+	Custom Lore Line 2
+	#azure#bubble#dust#
+
+***
+
+	Custom Lore Line 1
+	#azure#bubble#dust#
+	Custom Lore Line 3
+	Custom Lore Line 4
+
+You can edit the custom Glint combination applied to an item in either of the following ways. Of course, you are also free to use any other method you prefer (such as directly editing the data or using a compatible mod).
+
+1. Rename the item using an **Anvil**. You can also change the item's name using **commands** or an **NBT editor**.
+
+2. Add custom **Lore** to the item using **commands** or an **NBT editor**.
+
+</details>
+
+
+
+<details>
+<summary>中文（简体）</summary>
+
+**在启用该资源包之前，请确保你已经安装了在本页面的 兼容性 章节中提到的前置需求。**
+
+本资源包通过识别特定的命名规则来赋予光效效果。因此，你需要先了解可用的命名规则以及它们对应的内容：在本页面的 **内容列表** 章节中，记述了本资源包可用的颜色、图案等部件。初次使用时，你可能需要随时参考本 Wiki。
+
+除了单独使用，你还可以从可用的内容中挑选出需要的部分来进行组合。但需要注意的是：相同层的纹理只能有**其中一个**生效（优先级取决于它在文件结构中的位置）；不同层的纹理可以同时生效，顺序和数量都不受限制，且**层越高的纹理显示越靠前**。		
+
+这是一个例子，可以为物品增加湛蓝色的光效颜色纹理，并同时为它添加泡泡图案纹理和流沙装饰纹理：
+
+	#azure#bubble#dust#
+
+这些命名规则对大小写和所处位置不敏感，你可以将其放置在想要的任何位置，比如物品名称的最前方或最后方，又或者描述信息的任意一行等，例如：
+
+	物品名称#azure#bubble#dust#
+
+***
+
+	#bubble##dust#物品名称#azure#
+
+***
+
+	#dust#物品#bubble#名称#azure#
+
+***
+
+	自定义文本信息行1
+	自定义文本信息行2
+	#azure#bubble#dust#
+
+***
+
+	自定义文本信息行1
+	#azure#bubble#dust#
+	自定义文本信息行3
+	自定义文本信息行4
+
+你可以通过以下两种方式来编辑想要在物品上使用的自定义光效组合，当然，你也可以用其他你喜欢的方式（例如直接编辑或使用特定的模组）去编辑。
+
+1. 可以通过直接将物品放置在**铁砧**上以物品重命名的方式来为物品修改名称。此外，你还可以使用**指令**或**NBT编辑器**为物品修改名称。
+
+2. 使用**指令**或**NBT编辑器**便可以为物品添加自定义文本信息。
+
+</details>
+
+
+
 # CONTENT LIST (内容列表)
 
 Below is the list of available Glint effects in this resource pack, including their IDs, names, layers, applicable specific naming conventions and comments. 
@@ -248,8 +346,6 @@ Below is the list of available Glint effects in this resource pack, including th
 <details>
 <summary>中文（简体）</summary>
 
-</details>
-
 | 部件编号 | 名称 | 层 | 命名规则 | 注释信息 |
 | ---- | ------------------ | -- | -------------------------- | ---------------------- |
 | p0 | 二进制 | 15 | #binary#, #binarycode#, #code# | - |
@@ -258,6 +354,10 @@ Below is the list of available Glint effects in this resource pack, including th
 | p3 | 心形 | 15 | #heart#, #love# | - |
 | p4 | PCB 走线 | 15 | #pcb#, #pcbtrace#, #pcbtraces# | - |
 | p5 | SGA 符号 | 15 | #sga#, #standardgalacticalphabet# | - |
+
+</details>
+
+
 
 ## DECORATION LIST (装饰列表)
 
