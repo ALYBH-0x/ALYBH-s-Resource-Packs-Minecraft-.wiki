@@ -8,6 +8,8 @@ Customize your Glint effect with CIT (Custom Item Textures)! Adapted form ALYBH-
 
 - Modrinth: https://modrinth.com/project/G4hTOm0P
 
+![Preview](https://cdn.modrinth.com/data/G4hTOm0P/images/d8c9bb51886f91c74e16ee7bea4c8b0a0d90863e_350.webp)
+
 
 
 # INTRODUCTION (介绍)
