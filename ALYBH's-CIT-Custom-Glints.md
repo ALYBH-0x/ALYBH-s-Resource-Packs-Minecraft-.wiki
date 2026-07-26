@@ -74,7 +74,7 @@ For users of **commands** or **NBT editors,** these naming conventions that chan
 
 
 
-# TUTORIAL  (使用教程)
+## TUTORIAL  (使用教程)
 
 <details>
 <summary>English</summary>
