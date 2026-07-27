@@ -44,7 +44,7 @@ Ideal for players who want cleaner inventory sorting or just want more colors.
 
 
 
-## COLOR LIST (颜色列表)
+# COLOR LIST (颜色列表)
 
 The list below shows each Glint color and the enchantments associated with it. If an enchantment is not assigned a specific color, it will use the vanilla Glint texture instead (the default purple Glint).
 
