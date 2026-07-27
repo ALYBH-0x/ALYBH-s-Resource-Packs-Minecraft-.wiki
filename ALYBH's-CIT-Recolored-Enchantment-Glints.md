@@ -7,6 +7,7 @@ This pack uses CIT (Custom Item Textures) to assign Glint colors. It helps you q
 > 本资源包利用 CIT（Custom Item Textures，自定义物品纹理）为物品赋予不同的光效颜色，帮助你快速辨别附魔物品和附魔书，让整理与分类更加方便。改编自 ALYBH-REnchantment Glints！兼容《Minecraft》Java版 1.13 及以上的版本！
 
 - Modrinth: https://modrinth.com/project/1gDvF76D
+- PlanetMinecraft: https://www.planetminecraft.com/texture-pack/alybh-s-cit-recolored-enchantment-glints/
 
 ![Preview](https://cdn.modrinth.com/data/1gDvF76D/images/a17f7449f576d412d67b0b9e8243fb6e3dc2b504_350.webp)
 
