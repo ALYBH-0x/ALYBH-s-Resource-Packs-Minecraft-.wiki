@@ -7,7 +7,6 @@ Customize your Glint effect with CIT (Custom Item Textures)! Adapted form ALYBH-
 > 通过 CIT (Custom Item Textures，自定义物品纹理) 来提供可自定义光效的资源包！改编自 ALYBH-REnchantment Glints！兼容《Minecraft》Java版 1.13 及以上的版本！
 
 - Modrinth: https://modrinth.com/project/G4hTOm0P
-
 - PlanetMinecraft: https://www.planetminecraft.com/texture-pack/alybh-s-cit-custom-enchantment-glints/
 
 ![Preview](https://cdn.modrinth.com/data/G4hTOm0P/images/d8c9bb51886f91c74e16ee7bea4c8b0a0d90863e_350.webp)
