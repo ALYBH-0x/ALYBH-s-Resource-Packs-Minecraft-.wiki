@@ -22,7 +22,7 @@ This is a Minecraft resource pack that assigns unique Glint colors to different 
 
 Instead of settling for the same default Glint on every enchantment, each enchantment type (Distinguished by how it's used) gets its own distinct color — so you can tell enchanted items and enchanted books apart at a glance. It works not only on held items and inventory icons, but also on armor. In addition, items will display additional colored Glint effects once they receive specific enchantments or reach certain enchantment levels.
 
-Ideal for players who want cleaner inventory sorting or just want more colors.
+Ideal for players who want cleaner inventory sorting or just want more colors without massive textures alternatives.
 
 > The Glint effects in this pack are adapted from the [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) resource pack series, which means the visual style and overall quality are very close to that collection. If you prefer not to use a mod-dependent resource pack, or if you'd like to replace the default Glint textures with something similar to what this pack can achieve, the series has you covered.
 
@@ -37,7 +37,7 @@ Ideal for players who want cleaner inventory sorting or just want more colors.
 
 不同于所有附魔都使用相同的默认光效，本资源包会根据附魔的**用途分类**，为每一类附魔赋予独立的光效颜色，让你能够一眼区分不同的附魔物品与附魔书。光效不仅适用于手持物品和物品栏图标，同样也会显示在盔甲上。此外，当物品获得特定附魔或附魔等级达到一定条件时，还会额外叠加对应的彩色光效效果。
 
-无论是希望让物品栏整理更加井然有序，还是单纯想为游戏增添更多色彩，本资源包都非常适合你。
+无论是希望让物品栏整理更加井然有序，还是单纯想为游戏增添更多色彩，或者不希望有大量纹理替代，本资源包都非常适合你。
 
 > 本资源包中的光效效果改编自 [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) 系列资源包，因此在视觉风格和整体品质上都与该系列保持高度一致。如果你不希望使用依赖模组的资源包，或想为原版默认光效替换成与本资源包类似的效果，那么该系列资源包会是一个不错的选择。
 
