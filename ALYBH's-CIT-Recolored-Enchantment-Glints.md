@@ -69,7 +69,7 @@ The list below shows each Glint color and the enchantments associated with it. I
 | Light Gray | Protection, Fire Protection, Feather Falling, Blast Protection, Projectile Protection, Thorns, Respiration, Aqua Affinity, Depth Strider, Frost Walker, Soul Speed, Swift Sneak | - |
 | Gold | Any enchantment at level V or higher, Efficiency IV, Protection IV, Piercing IV | Applied on top of all Glint textures above, making the Glint appear brighter. |
 | Rainbow | Mending | Applied on top of all Glint textures above, making the Glint appear brighter. |
-| Gray | Curse of Vanishing, Curse of Binding | Applied on top of all Glint textures above, making the Glint appear darker. |
+| Dark Gray | Curse of Vanishing, Curse of Binding | Applied on top of all Glint textures above, making the Glint appear darker. |
 
 </details>
 
@@ -88,7 +88,7 @@ The list below shows each Glint color and the enchantments associated with it. I
 | 淡灰 | 保护、火焰保护、摔落缓冲、爆炸保护、弹射物保护、荆棘、水下呼吸、水下速掘、深海探索者、冰霜行者、灵魂疾行、迅捷潜行 | - |
 | 金 | 任何等级不低于5的附魔、效率4、保护4、穿透4 | 叠加于以上所有纹理之上，会使光效变成亮色 |
 | 彩虹 | 经验修补 | 叠加于以上所有纹理之上，会使光效变成亮色 |
-| 灰 | 消失诅咒、绑定诅咒 | 叠加于以上所有纹理之上，会使光效变成深色 |
+| 灰黑 | 消失诅咒、绑定诅咒 | 叠加于以上所有纹理之上，会使光效变成深色 |
 
 </details>
 
