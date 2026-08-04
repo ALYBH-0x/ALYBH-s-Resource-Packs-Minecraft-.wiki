@@ -190,7 +190,7 @@ Suggested format:
 
 > "Title" by Author Name \| Source: Official Source URL
 
-All modified or derivative versions must retain a complete attribution chain, ensuring that users can identify who made each subsequent modification to the Work.
+All modified or derivative versions must retain a complete attribution chain, ensuring that users can identify **who made each subsequent modification to the Work**. Where it is impracticable to reproduce the complete attribution chain, it is sufficient to identify only the author of the **original version** and the author of the **current modified version**.
 
 For livestreams or other Continuously Distributed Content, attribution displayed once in a persistent location (such as the stream title, description, or pinned message) is generally sufficient.
 
@@ -227,7 +227,7 @@ CC-BY-NC-SA 4.0
 
 **一句话概括**
 
-> 你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。
+> **你可以自由使用、修改和分享本作品，但前提是：必须署名原作者（建议附带来源链接），不得用于任何商业用途，并且你所创作的衍生作品必须以相同的许可协议发布。**
 
 ---
 
@@ -237,7 +237,7 @@ CC-BY-NC-SA 4.0
 
 > "资源包名称" by 作者名称 \| 来源: 官方发布链接
 
-所有衍生修改版本，必须保留完整署名链，告知使用者 “这份作品经过谁二次修改”。
+所有衍生修改版本，应当保留完整署名链，告知使用者 **“这份作品经过谁二次修改”** 。在不便于将署名链完整写下的情况下，可以仅署名**当前修改版本**以及**原始版本**的作者。
 
 对于直播等持续发布内容，一般可将署名放置于直播标题、简介、固定评论等持续可见的位置。
 
