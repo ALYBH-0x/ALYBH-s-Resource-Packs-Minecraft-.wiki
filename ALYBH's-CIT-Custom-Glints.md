@@ -426,6 +426,23 @@ Since this pack **doesn't modify any original textures and only leverages CIT mo
 
 Also, its file structures and textures properties are designd to compatible with [ALYBH's CIT Recolored Enchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH's-CIT-Recolored-Enchantment-Glints).
 
+---
+
+**Known Compatibility Issue: Iris Shaders and CIT Enchantment Glints**
+
+When **Iris Shaders** are enabled, custom `type=enchantment` CIT Glints may not render correctly on held items. The custom Glint works normally in inventory GUI rendering, but first-person and third-person held item rendering may fall back to the shader/default enchantment Glint or just nothing.
+
+This issue does not occur when shaders are disabled and appears to be related to differences in the shader rendering pipeline.
+
+**Affected:**
+- Iris Shaders enabled
+- Held item rendering (first-person / third-person)
+- `type=enchantment` CIT glints
+
+**Working:**
+- Inventory GUI rendering
+- Rendering without Shaders
+
 </details>
 
 
@@ -441,6 +458,22 @@ Also, its file structures and textures properties are designd to compatible with
 
 同时，其文件结构与纹理属性经过设计，可兼容 [ALYBH's CIT Recolored Enchantment Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH's-CIT-Recolored-Enchantment-Glints)。
 
+---
+
+**已知兼容性问题：Iris Shader 与 CIT 附魔光效**
+
+当启用 **Iris Shader** 时，自定义的 `type=enchantment` CIT 附魔光效可能无法正确应用到手持物品上。自定义光效在物品栏 GUI 中可以正常显示，但在第一人称和第三人称手持物品渲染中，可能会回退为 Shader 自带的默认附魔光效，或者什么都不显示。
+
+该问题在关闭 Shader 时不会出现，推测与 Shader 渲染管线的差异有关。
+
+**受影响情况：**
+- 启用 Iris Shader
+- 手持物品渲染（第一人称 / 第三人称）
+- `type=enchantment` CIT 附魔光效
+
+**正常情况：**
+- 物品栏 GUI 渲染
+- 未启用 Shader 时的渲染
 
 </details>
 
