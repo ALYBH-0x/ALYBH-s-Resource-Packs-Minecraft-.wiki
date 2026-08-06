@@ -109,6 +109,23 @@ Since this pack **doesn't modify any original textures and only leverages CIT mo
 
 Also, its file structures and textures properties are designd to compatible with [ALYBH's CIT Custom Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH's-CIT-Custom-Glints).
 
+---
+
+**Known Compatibility Issue: Iris Shaders and CIT Enchantment Glints**
+
+When **Iris Shaders** are enabled, custom `type=enchantment` CIT Glints may not render correctly on held items. The custom Glint works normally in inventory GUI rendering, but first-person and third-person held item rendering may fall back to the shader/default enchantment Glint or just nothing.
+
+This issue does not occur when shaders are disabled and appears to be related to differences in the shader rendering pipeline.
+
+**Affected:**
+- Iris Shaders enabled
+- Held item rendering (first-person / third-person)
+- `type=enchantment` CIT glints
+
+**Working:**
+- Inventory GUI rendering
+- Rendering without Shaders
+
 </details>
 
 
@@ -123,6 +140,23 @@ Also, its file structures and textures properties are designd to compatible with
 由于本资源包**未修改任何原版纹理，仅调用CIT模组的功能** ，因此可与 [ALYBH-REnchantment Glints](https://modrinth.com/collection/lR5x3kC0) 以及其他同类替换光效的资源包完全兼容。各资源包不会共用或互相覆盖文件结构，能够共存并流畅协同运行。
 
 同时，其文件结构与纹理属性经过设计，可兼容 [ALYBH's CIT Custom Glints](https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/wiki/ALYBH's-CIT-Custom-Glints)。
+
+---
+
+**已知兼容性问题：Iris Shader 与 CIT 附魔光效**
+
+当启用 **Iris Shader** 时，自定义的 `type=enchantment` CIT 附魔光效可能无法正确应用到手持物品上。自定义光效在物品栏 GUI 中可以正常显示，但在第一人称和第三人称手持物品渲染中，可能会回退为 Shader 自带的默认附魔光效，或者什么都不显示。
+
+该问题在关闭 Shader 时不会出现，推测与 Shader 渲染管线的差异有关。
+
+**受影响情况：**
+- 启用 Iris Shader
+- 手持物品渲染（第一人称 / 第三人称）
+- `type=enchantment` CIT 附魔光效
+
+**正常情况：**
+- 物品栏 GUI 渲染
+- 未启用 Shader 时的渲染
 
 </details>
 
