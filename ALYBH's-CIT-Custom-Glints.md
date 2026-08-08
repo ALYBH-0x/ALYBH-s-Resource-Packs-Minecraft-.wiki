@@ -167,7 +167,7 @@ These naming conventions are **case-insensitive** and **position-independent**. 
 ***
 
 	自定义文本信息行1
-	bubble#dust#
+	#bubble#dust#
 	自定义文本信息行3
 	自定义#azure#文本信息行4
 
