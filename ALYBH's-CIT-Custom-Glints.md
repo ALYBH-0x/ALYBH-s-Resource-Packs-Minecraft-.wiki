@@ -428,20 +428,23 @@ Also, its file structures and textures properties are designd to compatible with
 
 ---
 
-**Known Compatibility Issue: Iris Shaders and CIT Enchantment Glints**
+**Known Compatibility Issue: Iris and CIT Enchantment Glints**
 
-When **Iris Shaders** are enabled, custom `type=enchantment` CIT Glints may not render correctly on held items. The custom Glint works normally in inventory GUI rendering, but first-person and third-person held item rendering may fall back to the shader/default enchantment Glint or just nothing.
+When **Iris** is enabled, custom `type=enchantment` CIT enchantment glints may not render correctly. The custom glints display normally in the inventory GUI, but rendering scenarios such as holding items in first-person or third-person view may fall back to the default enchantment glint, or show no glint effect whatsoever.
 
-This issue does not occur when shaders are disabled and appears to be related to differences in the shader rendering pipeline.
+**Important Reminder**: Technically speaking, this is not a problem with the resource pack's configuration files or texture assets. It is caused by imperfect compatibility between this optimization mod and the CIT enchantment glint feature. **Do not submit issues regarding this problem to resource pack authors, as this issue cannot be fixed merely by modifying the resource pack.**
 
-**Affected:**
-- Iris Shaders enabled
-- Held item rendering (first-person / third-person)
-- `type=enchantment` CIT glints
+This issue vanishes when Iris is turned off, which is presumed to relate to differences in Iris's rendering pipeline.
 
-**Working:**
+**Potentially Affected Cases**
+- CIT enchantment glints with `type=enchantment`
+- Held item rendering (first-person / third-person) and items inside item frames
+- Armor pieces with CIT enchantment glint effects
+- Additional note: Such rendering abnormalities become far more obvious when **Shader (shader pack)** is enabled
+
+**Normal Unaffected Scenarios**
 - Inventory GUI rendering
-- Rendering without Shaders
+- Held item rendering when no shaders are active
 
 </details>
 
@@ -460,20 +463,23 @@ This issue does not occur when shaders are disabled and appears to be related to
 
 ---
 
-**已知兼容性问题：Iris Shader 与 CIT 附魔光效**
+**已知兼容性问题：Iris 与 CIT 附魔光效**
 
-当启用 **Iris Shader** 时，自定义的 `type=enchantment` CIT 附魔光效可能无法正确应用到手持物品上。自定义光效在物品栏 GUI 中可以正常显示，但在第一人称和第三人称手持物品渲染中，可能会回退为 Shader 自带的默认附魔光效，或者什么都不显示。
+当启用 **Iris** 时，自定义的 `type=enchantment` CIT 附魔光效可能无法正确应用。自定义光效在物品栏 GUI 中可以正常显示，但在第一人称和第三人称手持物品等渲染中，可能会回退为默认附魔光效，甚至什么光效都不显示。
 
-该问题在关闭 Shader 时不会出现，推测与 Shader 渲染管线的差异有关。
+**请注意：** 技术上来说这不是资源包本身配置文件或纹理贴图的问题，而是此类优化模组与 CIT 附魔光效功能不能完美兼容。**请勿向资源包作者发送关于此类问题的 Issue ，因为仅通过修改资源包无法解决此类问题。**
 
-**受影响情况：**
-- 启用 Iris Shader
-- 手持物品渲染（第一人称 / 第三人称）
+此类问题在关闭 Iris 时不会出现，推测与 Iris 渲染管线的差异有关。
+
+**可能受影响情况**
 - `type=enchantment` CIT 附魔光效
+- 手持物品渲染（第一人称 / 第三人称）以及物品展示框上的物品
+- 穿戴受 CIT 附魔光效影响的盔甲
+- 另外：启用 **Shader（光影包）** 时这些问题会更加明显
 
-**正常情况：**
+**正常情况**
 - 物品栏 GUI 渲染
-- 未启用 Shader 时的渲染
+- 未启用 Shader 时的手持物品渲染
 
 </details>
 
