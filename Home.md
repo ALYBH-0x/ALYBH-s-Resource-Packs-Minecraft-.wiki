@@ -128,7 +128,9 @@ _Requirement: The launcher supports built-in Modrinth resource library retrieval
 ---
 
 **通过 PCL2 或其他支持 Modrinth 检索的启动器安装**
+
 _前提：启动器内置 Modrinth 资源库检索功能，此处以PCL2为例。_
+
 1. 打开 PCL2。
 2. 在主页点击【下载】标签页。
 3. 进入资源包分类。
