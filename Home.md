@@ -77,7 +77,7 @@ _Requirement: The launcher supports built-in Modrinth resource library retrieval
 
 1. Download the resource pack and keep it in **.zip** format.
 2. Open the resource pack folder by either:
-   - **Options → Resource Packs → Open Pack Folder**
+   - In-game **Options → Resource Packs → Open Pack Folder**
    - Or manually locating:
 
    **Windows**
@@ -129,7 +129,7 @@ _Requirement: The launcher supports built-in Modrinth resource library retrieval
 
 **通过 PCL2 或其他支持 Modrinth 检索的启动器安装**
 
-_前提：启动器内置 Modrinth 资源库检索功能，此处以PCL2为例。_
+_前提：启动器内置 Modrinth 资源库检索功能，此处以 PCL2 为例。_
 
 1. 打开 PCL2。
 2. 在主页点击【下载】标签页。
@@ -146,7 +146,7 @@ _前提：启动器内置 Modrinth 资源库检索功能，此处以PCL2为例�
 
 1. 下载资源包，并保持 **.zip** 格式。
 2. 使用以下任意一种方式打开资源包文件夹：
-   - **选项 → 资源包 → 打开资源包文件夹**
+   - 在游戏中进入**选项 → 资源包 → 打开资源包文件夹**
    - 或手动定位：
 
    **Windows**
