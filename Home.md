@@ -6,7 +6,7 @@
 **Welcome!**  
 This wiki provides detailed information about the contents of the resource packs.
 
-Currently, it supports two languages. English content is displayed normally, while Simplified Chinese content is presented in the format shown below.
+Currently, it supports two languages. In some case, English content is displayed normally, while Simplified Chinese content is presented in the format shown below.
 In the event of any discrepancy or ambiguity in the documentation, the Simplified Chinese version shall take precedence **(except for the license, for which the English version prevails)**.
 
 > SAMPLE TEXT 这是一段中文
@@ -26,7 +26,7 @@ Also, **THESE RESOURCE PACKS ARE FREE! If you have paid for this resource pack, 
 
 欢迎访问！本wiki用于介绍资源包们的具体内容。
 
-目前支持两种语言。英文文本会直接显示，中文（简体）文本会以如下格式呈现。如果对记述内容的理解存在分歧，请以简体中文文本为准（许可证除外，请以英文为准）！
+目前支持两种语言。部分情况下，英文文本会直接显示，中文（简体）文本会以如下格式呈现。如果对记述内容的理解存在分歧，请以简体中文文本为准（许可证除外，请以英文为准）！
 
 > SAMPLE TEXT 这是一段中文
 
@@ -55,6 +55,21 @@ Also, **THESE RESOURCE PACKS ARE FREE! If you have paid for this resource pack, 
    - Dragging the downloaded **.zip** file directly into the Resource Packs page.
 5. Launch the instance.
 6. In Minecraft, open **Options → Resource Packs**, move the resource pack to **Selected**, then click **Done**.
+
+---
+
+**Installation (PCL2 / Other supported launchers with Modrinth search)**
+
+_Requirement: The launcher supports built-in Modrinth resource library retrieval. PCL2 is used as example here._
+
+1. Open PCL2.
+2. Click the Download tab on the main page.
+3. Enter the Resource Packs category.
+4. Search the **English name** of this resource pack in the search box.
+5. Locate the resource pack, select the release version matching your Minecraft instance.
+6. Download it; PCL2 will automatically install it into the target instance.
+7. Launch the instance.
+8. In Minecraft, open **Options → Resource Packs**, move the resource pack to **Selected**, then click **Done**.
 
 ---
 
@@ -109,6 +124,19 @@ Also, **THESE RESOURCE PACKS ARE FREE! If you have paid for this resource pack, 
    - 将下载好的 **.zip** 文件直接拖放到 **Resource Packs（资源包）** 页面。
 5. 启动游戏实例。
 6. 在游戏中进入 **选项 → 资源包**，将资源包移动到**已选资源包**，然后点击**完成**。
+
+---
+
+**通过 PCL2 或其他支持 Modrinth 检索的启动器安装**
+_前提：启动器内置 Modrinth 资源库检索功能，此处以PCL2为例。_
+1. 打开 PCL2。
+2. 在主页点击【下载】标签页。
+3. 进入资源包分类。
+4. 在搜索框输入该资源包的**英文名称**进行搜索。
+5. 找到资源包，选择与你的 Minecraft 实例匹配的发布版本。
+6. 下载；PCL2将自动把它安装至目标实例。
+7. 启动游戏实例。
+8. 在游戏中进入 **选项 → 资源包**，将资源包移动到**已选资源包**，然后点击**完成**。
 
 ---
 
