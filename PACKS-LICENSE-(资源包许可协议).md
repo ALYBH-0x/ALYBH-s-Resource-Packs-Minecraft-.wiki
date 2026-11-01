@@ -4,7 +4,7 @@
 
 > This page is kept for legacy links and **will no longer be updated**. The latest docs have moved to the `/doc` folder in the repository.
 
-> 🔗 前往新地址｜Go to new location：https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/tree/main/docs
+> 🔗 前往新地址｜Go to new location：https://github.com/ALYBH-0x/ALYBH-s-Resource-Packs-Minecraft-/blob/main/README.md
 
 # LICENSE (许可协议)
 
